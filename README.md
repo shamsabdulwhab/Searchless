@@ -2,6 +2,8 @@
 
 An early prototype for Bibliotheek Eindhoven with two ways to explore the collection.
 
+Live website: https://searchlesslibrary.netlify.app/
+
 ## Pages
 
 - `/` is the free-scrolling map. Drag to move, scroll to travel, and hold Ctrl while scrolling to zoom. The pictures sit in clusters named Technology, Planting, Languages, History, and Community.
