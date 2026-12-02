@@ -30,7 +30,6 @@
 }
 
 .scroll-top a,
-.scroll-hint,
 .scroll-detail,
 .scroll-sheet button {
   pointer-events: auto;
@@ -114,6 +113,61 @@
   font-size: 2.4rem;
   font-weight: 500;
   letter-spacing: -0.03em;
+}
+
+.planting-caption {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin: 0;
+  color: #3e5c49;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1.45rem;
+  line-height: 1.35;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.planting-caption span {
+  display: block;
+  margin-bottom: 0;
+  color: #234838;
+  font-size: 4.6rem;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 0.92;
+}
+
+.planting-ornament {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.scroll-picture.planting-hero,
+.scroll-picture.planting-cover,
+.scroll-picture.planting-poster {
+  z-index: 1;
+  border-width: 0;
+  border-radius: var(--radius, 18px);
+  background: transparent;
+  box-shadow: 0 16px 34px rgba(47, 74, 52, 0.16);
+  transform: rotate(var(--tilt, 0deg));
+}
+
+.scroll-picture.planting-hero:hover,
+.scroll-picture.planting-cover:hover,
+.scroll-picture.planting-poster:hover,
+.scroll-picture.planting-hero:focus-within,
+.scroll-picture.planting-cover:focus-within,
+.scroll-picture.planting-poster:focus-within {
+  z-index: 4;
+  transform: rotate(var(--tilt, 0deg)) scale(1.06);
 }
 
 .scroll-picture,
@@ -338,19 +392,6 @@
 .scroll-close:hover,
 .scroll-close:focus-visible {
   background: #26344d;
-}
-
-.scroll-hint {
-  position: absolute;
-  z-index: 3;
-  left: 18px;
-  bottom: 22px;
-  margin: 0;
-  max-width: 36ch;
-  color: #929ca6;
-  font-family: "Inter", "Segoe UI", sans-serif;
-  font-size: 0.78rem;
-  pointer-events: none;
 }
 
 .scroll-legend {

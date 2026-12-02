@@ -236,22 +236,115 @@ const gapPictures = fillVerticalGaps(
   [...clusteredPlanting, ...rowCards, ...betweenImages, plantingText, languagesText, historyText],
   gap
 );
+const PLANTING_SPOTS = [
+  { id: "plant-01", role: "hero", x: 860, y: 20, w: 580, h: 560, tilt: "-1deg", radius: "34px 88px 42px 72px" },
+  { id: "plant-02", role: "cover", x: 28, y: 28, w: 280, h: 200, tilt: "1.2deg", radius: "28px 14px 32px 12px" },
+  { id: "plant-03", role: "cover", x: 348, y: 36, w: 470, h: 236, tilt: "-1.5deg", radius: "14px 40px 16px 28px" },
+  { id: "plant-04", role: "cover", x: 32, y: 268, w: 280, h: 190, tilt: "1deg", radius: "36px 12px 24px 18px" },
+  { id: "plant-16", role: "cover", x: 416, y: 312, w: 400, h: 280, tilt: "1.6deg", radius: "42px 16px 30px 14px" },
+  { id: "plant-09", role: "cover", x: 1488, y: 24, w: 370, h: 260, tilt: "1.4deg", radius: "22px 48px 18px 40px" },
+  { id: "plant-10", role: "cover", x: 1904, y: 40, w: 352, h: 216, tilt: "-1.6deg", radius: "46px 16px 38px 14px" },
+  { id: "plant-12", role: "cover", x: 1488, y: 328, w: 352, h: 236, tilt: "0.8deg", radius: "18px 36px 28px 14px" },
+  { id: "plant-18", role: "cover", x: 1888, y: 300, w: 368, h: 268, tilt: "-0.6deg", radius: "40px 18px 46px 16px" },
+  { id: "plant-05", role: "cover", x: 348, y: 632, w: 412, h: 240, tilt: "-1deg", radius: "18px 44px 20px 36px" },
+  { id: "plant-06", role: "cover", x: 28, y: 792, w: 270, h: 268, tilt: "-0.8deg", radius: "16px 28px 40px 12px" },
+  { id: "plant-08", role: "cover", x: 1548, y: 604, w: 330, h: 236, tilt: "0.5deg", radius: "20px 46px 24px 38px" },
+  { id: "plant-11", role: "cover", x: 1936, y: 612, w: 320, h: 300, tilt: "0.7deg", radius: "24px 52px 18px 44px" },
+  { id: "plant-13", role: "cover", x: 1556, y: 892, w: 340, h: 248, tilt: "-1.3deg", radius: "48px 14px 36px 16px" },
+  { id: "plant-14", role: "poster", x: 750, y: 1012, w: 246, h: 320, tilt: "-1.1deg", radius: "12px 12px 36px 36px" },
+  { id: "plant-17", role: "poster", x: 1036, y: 1048, w: 228, h: 284, tilt: "1.3deg", radius: "14px 14px 32px 32px" },
+  { id: "plant-15", role: "poster", x: 1304, y: 1008, w: 210, h: 336, tilt: "-0.7deg", radius: "10px 10px 28px 28px" },
+];
+
+const PLANTING_MARKS = [
+  { id: "halo", kind: "wash", x: 820, y: 0, w: 660, h: 500 },
+  { id: "wash", kind: "wash", x: 700, y: 1120, w: 880, h: 380 },
+  { id: "leaf-a", kind: "leaf", x: 470, y: 1300, w: 190, h: 140, tilt: "-18deg" },
+  { id: "leaf-b", kind: "leaf", x: 36, y: 1496, w: 160, h: 90, tilt: "12deg" },
+  { id: "sprig", kind: "sprig", x: 2040, y: 1188, w: 150, h: 176, tilt: "8deg" },
+];
+
 const typedOfferings = assignContentTypes(offerings, "technology");
-const typedPlanting = assignContentTypes(clusteredPlanting, "planting");
+const plantingCollage = layoutPlantingCollage(assignContentTypes(clusteredPlanting, "planting"));
+const typedPlanting = plantingCollage.items;
 const typedLanguages = assignContentTypes(clusteredLanguages, "languages");
 const typedHistory = assignContentTypes(clusteredPictures, "history");
 const typedCommunity = assignContentTypes(clusteredCommunity, "community");
 const typedGaps = assignContentTypes(gapPictures, "nature");
 const typedBridges = assignContentTypes([...betweenImages, emptySpot, emptySpot2], "bridges");
 
+function layoutPlantingCollage(items) {
+  const box = groupBounds(items);
+  const byId = new Map(items.map((item) => [item.id, item]));
+  const placed = PLANTING_SPOTS.filter((spot) => byId.has(spot.id)).map((spot) => ({
+    ...byId.get(spot.id),
+    role: spot.role,
+    tilt: spot.tilt,
+    radius: spot.radius,
+    x: box.left + spot.x,
+    y: box.top + spot.y,
+    w: spot.w,
+    h: spot.h,
+  }));
+  return {
+    items: placed,
+    caption: { x: box.left + 830, y: box.top + 685, w: 640, h: 240 },
+    marks: PLANTING_MARKS.map((mark) => ({
+      ...mark,
+      x: box.left + mark.x,
+      y: box.top + mark.y,
+    })),
+  };
+}
+
+function PlantingMark({ mark }) {
+  const style = {
+    left: mark.x,
+    top: mark.y,
+    width: mark.w,
+    height: mark.h,
+    transform: mark.tilt ? `rotate(${mark.tilt})` : undefined,
+  };
+  if (mark.kind === "leaf") {
+    return (
+      <svg className="planting-ornament" style={style} viewBox="0 0 120 80" aria-hidden="true">
+        <path d="M8 48 C30 10 82 4 114 30 C84 36 68 50 60 74 C38 58 20 56 8 48 Z" fill="#6d8c55" fillOpacity="0.42" />
+        <path d="M18 46 C50 38 78 30 106 28" fill="none" stroke="#3e5c38" strokeWidth="1.4" strokeOpacity="0.4" />
+      </svg>
+    );
+  }
+  if (mark.kind === "sprig") {
+    return (
+      <svg className="planting-ornament" style={style} viewBox="0 0 80 140" aria-hidden="true">
+        <path d="M40 132 C38 92 44 58 34 16" fill="none" stroke="#5d7a49" strokeWidth="1.6" strokeOpacity="0.45" />
+        <path d="M36 86 C14 76 6 54 14 40 C30 50 36 68 36 86 Z" fill="#7ea06a" fillOpacity="0.46" />
+        <path d="M38 52 C60 40 74 22 66 12 C50 24 40 38 38 52 Z" fill="#6e9158" fillOpacity="0.5" />
+      </svg>
+    );
+  }
+  return (
+    <svg className="planting-ornament" style={style} viewBox="0 0 200 140" aria-hidden="true">
+      <ellipse cx="104" cy="74" rx="92" ry="54" fill="#8eaa6e" fillOpacity="0.16" />
+      <ellipse cx="78" cy="66" rx="46" ry="30" fill="#d5e3bc" fillOpacity="0.34" />
+    </svg>
+  );
+}
+
 function PictureCard({ picture, note, onSelect }) {
   const kind = picture.contentType || "book";
   const label = KIND_LABEL[kind];
+  const role = picture.role ? ` planting-${picture.role}` : "";
   return (
     <article
-      className="scroll-picture"
+      className={`scroll-picture${role}`}
       data-kind={kind}
-      style={{ width: picture.w, height: picture.h, left: picture.x, top: picture.y }}
+      style={{
+        width: picture.w,
+        height: picture.h,
+        left: picture.x,
+        top: picture.y,
+        ...(picture.role ? { "--tilt": picture.tilt, "--radius": picture.radius } : null),
+      }}
     >
       <button
         type="button"
@@ -276,21 +369,40 @@ function PictureCard({ picture, note, onSelect }) {
   );
 }
 
-const MIN_SCALE = 0.18;
+const MIN_SCALE = 0.08;
 const MAX_SCALE = 6;
 const WHEEL_ZOOM = 0.016;
 const focus = openingFocus(offerings);
+
+const VIEW_KEY = "searchless-scroll-view";
 
 function clampScale(value) {
   return Math.min(MAX_SCALE, Math.max(MIN_SCALE, value));
 }
 
+function readSavedView() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(VIEW_KEY) || "null");
+    if (!saved || !Number.isFinite(saved.x) || !Number.isFinite(saved.y) || !Number.isFinite(saved.scale)) return null;
+    return { x: saved.x, y: saved.y, scale: clampScale(saved.scale) };
+  } catch {
+    return null;
+  }
+}
+
 export default function FreeScrolling() {
   const stageRef = useRef(null);
   const dragRef = useRef(null);
-  const [view, setView] = useState({ x: 0, y: 0, scale: 0.9 });
+  const keptPlace = useRef(false);
+  const [view, setView] = useState(() => {
+    const saved = readSavedView();
+    keptPlace.current = Boolean(saved);
+    return saved || { x: 0, y: 0, scale: 0.9 };
+  });
   const [dragging, setDragging] = useState(false);
   const [selected, setSelected] = useState(null);
+  const viewRef = useRef(view);
+  viewRef.current = view;
 
   useEffect(() => {
     const previous = document.title;
@@ -301,15 +413,28 @@ export default function FreeScrolling() {
   }, []);
 
   useEffect(() => {
+    function savePlace() {
+      localStorage.setItem(VIEW_KEY, JSON.stringify(viewRef.current));
+    }
+    const saveTimer = setTimeout(savePlace, 200);
+    window.addEventListener("pagehide", savePlace);
+    return () => {
+      clearTimeout(saveTimer);
+      window.removeEventListener("pagehide", savePlace);
+    };
+  }, [view]);
+
+  useEffect(() => {
     const stage = stageRef.current;
     if (!stage) return undefined;
-    const rect = stage.getBoundingClientRect();
-    const start = {
-      x: rect.width / 2 - focus.cx * 0.9,
-      y: rect.height / 2 - focus.cy * 0.9,
-      scale: 0.9,
-    };
-    setView(start);
+    if (!keptPlace.current) {
+      const rect = stage.getBoundingClientRect();
+      setView({
+        x: rect.width / 2 - focus.cx * 0.9,
+        y: rect.height / 2 - focus.cy * 0.9,
+        scale: 0.9,
+      });
+    }
 
     function onWheel(event) {
       event.preventDefault();
@@ -388,11 +513,6 @@ export default function FreeScrolling() {
         <div>
           <p className="scroll-kicker">Searchless Library</p>
         </div>
-        <nav className="scroll-nav">
-          <a className="scroll-link" href="/branching">
-            Branching Discovery
-          </a>
-        </nav>
       </header>
 
       <div
@@ -420,13 +540,16 @@ export default function FreeScrolling() {
           >
             <span>Technology</span>
           </p>
+          {plantingCollage.marks.map((mark) => (
+            <PlantingMark key={mark.id} mark={mark} />
+          ))}
           <p
-            className="scroll-history"
+            className="planting-caption"
             style={{
-              left: plantingText.x,
-              top: plantingText.y,
-              width: plantingText.w,
-              height: plantingText.h,
+              left: plantingCollage.caption.x,
+              top: plantingCollage.caption.y,
+              width: plantingCollage.caption.w,
+              height: plantingCollage.caption.h,
             }}
           >
             <span>Planting</span>
@@ -538,9 +661,6 @@ export default function FreeScrolling() {
         </div>
       </div>
 
-      <p className="scroll-ui scroll-hint">
-        Drag to move. Scroll to travel. Ctrl and scroll to zoom.
-      </p>
       <ul className="scroll-ui scroll-legend" aria-label="Content types">
         <li>
           <i data-kind="book" />
