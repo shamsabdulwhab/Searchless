@@ -4,7 +4,9 @@ import { gap } from "../collection/gap";
 import { languages } from "../collection/languages";
 import { pictures } from "../collection/pictures";
 import { planting } from "../collection/planting";
-import { fillVerticalGaps, offerings, openingFocus, place, technologyHole } from "../scrolling/offerings";
+import { fillVerticalGaps, offerings, openingFocus, place } from "../scrolling/offerings";
+import { THEMES, layoutThemeCollage } from "../scrolling/themeCollage";
+import ThemeMark from "./ThemeMark";
 import "./FreeScrolling.css";
 
 const PICTURE_SIZE = { w: 300, h: 220 };
@@ -203,12 +205,6 @@ const clusteredCommunity = placedCommunity.map((item) => ({
   x: item.x + communityShift.x,
   y: item.y + communityShift.y,
 }));
-const communityText = {
-  x: communityHole.x + communityShift.x,
-  y: communityHole.y + communityShift.y,
-  w: communityHole.w,
-  h: communityHole.h,
-};
 const brushCard = clusteredLanguages.find((item) => item.id === "lang-38");
 const emptySpot = {
   id: "spot-1",
@@ -264,14 +260,104 @@ const PLANTING_MARKS = [
   { id: "sprig", kind: "sprig", x: 2040, y: 1188, w: 150, h: 176, tilt: "8deg" },
 ];
 
-const typedOfferings = assignContentTypes(offerings, "technology");
+function clusterObstacle(items, pad = 56) {
+  const box = groupBounds(items);
+  return {
+    x: box.left - pad,
+    y: box.top - pad,
+    w: box.right - box.left + pad * 2,
+    h: box.bottom - box.top + pad * 2,
+  };
+}
+
 const plantingCollage = layoutPlantingCollage(assignContentTypes(clusteredPlanting, "planting"));
 const typedPlanting = plantingCollage.items;
-const typedLanguages = assignContentTypes(clusteredLanguages, "languages");
-const typedHistory = assignContentTypes(clusteredPictures, "history");
-const typedCommunity = assignContentTypes(clusteredCommunity, "community");
+const technologyCollage = layoutThemeCollage(
+  assignContentTypes(
+    offerings.map((card) => ({ ...card, src: card.image })),
+    "technology"
+  ),
+  THEMES.technology,
+  [clusterObstacle(clusteredCommunity), clusterObstacle(clusteredPlanting)]
+);
+const languageCollage = layoutThemeCollage(assignContentTypes(clusteredLanguages, "languages"), THEMES.languages, [
+  clusterObstacle(clusteredPlanting),
+  clusterObstacle(offerings),
+  clusterObstacle(clusteredPictures),
+]);
+const historyCollage = layoutThemeCollage(assignContentTypes(clusteredPictures, "history"), THEMES.history, [
+  clusterObstacle(clusteredPlanting),
+  clusterObstacle(clusteredLanguages),
+]);
+const communityCollage = layoutThemeCollage(assignContentTypes(clusteredCommunity, "community"), THEMES.community, [
+  clusterObstacle(offerings),
+  clusterObstacle(clusteredPlanting),
+]);
 const typedGaps = assignContentTypes(gapPictures, "nature");
 const typedBridges = assignContentTypes([...betweenImages, emptySpot, emptySpot2], "bridges");
+
+const TYPE_LABELS = {
+  book: "Books",
+  workshop: "Workshops",
+  event: "Events & Activities",
+};
+
+function layoutByType(items) {
+  const groups = ["book", "workshop", "event"].flatMap((key) => {
+    const members = items.filter((item) => (item.contentType || "book") === key);
+    if (!members.length) return [];
+    const hole = { x: -240, y: -70, w: 480, h: 160 };
+    const placed = place(members.map((item) => ({ ...item })), hole);
+    return [{ key, hole, placed, bounds: groupBounds(placed) }];
+  });
+  let cursor = 0;
+  const positions = new Map();
+  const captions = [];
+  groups.forEach((group) => {
+    const shiftX = cursor - group.bounds.left;
+    const shiftY = -((group.bounds.top + group.bounds.bottom) / 2);
+    group.placed.forEach((item) => {
+      positions.set(item.id, { x: item.x + shiftX, y: item.y + shiftY });
+    });
+    captions.push({
+      id: group.key,
+      label: TYPE_LABELS[group.key],
+      x: group.hole.x + shiftX,
+      y: group.hole.y + shiftY,
+      w: group.hole.w,
+      h: group.hole.h,
+    });
+    cursor += group.bounds.right - group.bounds.left + 720;
+  });
+  const themeBox = groupBounds(items);
+  const typeBox = groupBounds(
+    items.map((item) => {
+      const spot = positions.get(item.id);
+      return { x: spot.x, y: spot.y, w: item.w, h: item.h };
+    })
+  );
+  const dx = (themeBox.left + themeBox.right) / 2 - (typeBox.left + typeBox.right) / 2;
+  const dy = (themeBox.top + themeBox.bottom) / 2 - (typeBox.top + typeBox.bottom) / 2;
+  positions.forEach((spot) => {
+    spot.x += dx;
+    spot.y += dy;
+  });
+  captions.forEach((caption) => {
+    caption.x += dx;
+    caption.y += dy;
+  });
+  return { positions, captions };
+}
+
+const typeLayout = layoutByType([
+  ...communityCollage.items,
+  ...typedPlanting,
+  ...typedGaps,
+  ...typedBridges,
+  ...languageCollage.items,
+  ...historyCollage.items,
+  ...technologyCollage.items,
+]);
 
 function layoutPlantingCollage(items) {
   const box = groupBounds(items);
@@ -308,24 +394,24 @@ function PlantingMark({ mark }) {
   if (mark.kind === "leaf") {
     return (
       <svg className="planting-ornament" style={style} viewBox="0 0 120 80" aria-hidden="true">
-        <path d="M8 48 C30 10 82 4 114 30 C84 36 68 50 60 74 C38 58 20 56 8 48 Z" fill="#6d8c55" fillOpacity="0.42" />
-        <path d="M18 46 C50 38 78 30 106 28" fill="none" stroke="#3e5c38" strokeWidth="1.4" strokeOpacity="0.4" />
+        <path d="M8 48 C30 10 82 4 114 30 C84 36 68 50 60 74 C38 58 20 56 8 48 Z" fill="#6f9a88" fillOpacity="0.34" />
+        <path d="M18 46 C50 38 78 30 106 28" fill="none" stroke="#b7d4c6" strokeWidth="1.4" strokeOpacity="0.4" />
       </svg>
     );
   }
   if (mark.kind === "sprig") {
     return (
       <svg className="planting-ornament" style={style} viewBox="0 0 80 140" aria-hidden="true">
-        <path d="M40 132 C38 92 44 58 34 16" fill="none" stroke="#5d7a49" strokeWidth="1.6" strokeOpacity="0.45" />
-        <path d="M36 86 C14 76 6 54 14 40 C30 50 36 68 36 86 Z" fill="#7ea06a" fillOpacity="0.46" />
-        <path d="M38 52 C60 40 74 22 66 12 C50 24 40 38 38 52 Z" fill="#6e9158" fillOpacity="0.5" />
+        <path d="M40 132 C38 92 44 58 34 16" fill="none" stroke="#b7d4c6" strokeWidth="1.6" strokeOpacity="0.4" />
+        <path d="M36 86 C14 76 6 54 14 40 C30 50 36 68 36 86 Z" fill="#7eae98" fillOpacity="0.36" />
+        <path d="M38 52 C60 40 74 22 66 12 C50 24 40 38 38 52 Z" fill="#6f9a88" fillOpacity="0.4" />
       </svg>
     );
   }
   return (
     <svg className="planting-ornament" style={style} viewBox="0 0 200 140" aria-hidden="true">
-      <ellipse cx="104" cy="74" rx="92" ry="54" fill="#8eaa6e" fillOpacity="0.16" />
-      <ellipse cx="78" cy="66" rx="46" ry="30" fill="#d5e3bc" fillOpacity="0.34" />
+      <ellipse cx="104" cy="74" rx="92" ry="54" fill="#1c3a4e" fillOpacity="0.55" />
+      <ellipse cx="78" cy="66" rx="46" ry="30" fill="#7eb6ea" fillOpacity="0.12" />
     </svg>
   );
 }
@@ -333,7 +419,7 @@ function PlantingMark({ mark }) {
 function PictureCard({ picture, note, onSelect }) {
   const kind = picture.contentType || "book";
   const label = KIND_LABEL[kind];
-  const role = picture.role ? ` planting-${picture.role}` : "";
+  const role = picture.role ? (picture.theme ? ` collage-${picture.role}` : ` planting-${picture.role}`) : "";
   return (
     <article
       className={`scroll-picture${role}`}
@@ -349,13 +435,17 @@ function PictureCard({ picture, note, onSelect }) {
       <button
         type="button"
         onClick={() =>
-          onSelect({
-            image: picture.src,
-            type: label,
-            title: picture.title,
-            detail: `${picture.artist}. ${picture.license}. ${note}`,
-            sample: true,
-          })
+          onSelect(
+            picture.detail
+              ? { ...picture, image: picture.image || picture.src, type: label }
+              : {
+                  image: picture.src,
+                  type: label,
+                  title: picture.title,
+                  detail: `${picture.artist}. ${picture.license}. ${note}`,
+                  sample: true,
+                }
+          )
         }
         aria-label={`${picture.title}, ${label}`}
       >
@@ -372,7 +462,7 @@ function PictureCard({ picture, note, onSelect }) {
 const MIN_SCALE = 0.08;
 const MAX_SCALE = 6;
 const WHEEL_ZOOM = 0.016;
-const focus = openingFocus(offerings);
+const focus = openingFocus(technologyCollage.items);
 
 const VIEW_KEY = "searchless-scroll-view";
 
@@ -401,6 +491,7 @@ export default function FreeScrolling() {
   });
   const [dragging, setDragging] = useState(false);
   const [selected, setSelected] = useState(null);
+  const [perspective, setPerspective] = useState("theme");
   const viewRef = useRef(view);
   viewRef.current = view;
 
@@ -507,11 +598,37 @@ export default function FreeScrolling() {
     return () => window.removeEventListener("keydown", onKey);
   }, [selected]);
 
+  function atPerspective(picture) {
+    if (perspective !== "type") return picture;
+    const spot = typeLayout.positions.get(picture.id);
+    return spot ? { ...picture, x: spot.x, y: spot.y } : picture;
+  }
+
   return (
     <div className="free-scroll">
       <header className="scroll-ui scroll-top">
         <div>
           <p className="scroll-kicker">Searchless Library</p>
+        </div>
+        <div className="scroll-tabs" role="tablist" aria-label="Grouping">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={perspective === "theme"}
+            className={perspective === "theme" ? "is-active" : ""}
+            onClick={() => setPerspective("theme")}
+          >
+            Theme
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={perspective === "type"}
+            className={perspective === "type" ? "is-active" : ""}
+            onClick={() => setPerspective("type")}
+          >
+            Type
+          </button>
         </div>
       </header>
 
@@ -529,16 +646,21 @@ export default function FreeScrolling() {
             transform: `translate(${view.x}px, ${view.y}px) scale(${view.scale})`,
           }}
         >
+          <div className={`constellation-layer${perspective === "theme" ? " is-on" : ""}`}>
+          {technologyCollage.marks.map((mark) => (
+            <ThemeMark key={mark.id} mark={mark} />
+          ))}
           <p
-            className="scroll-history"
+            className="collage-caption collage-caption-technology"
             style={{
-              left: technologyHole.x,
-              top: technologyHole.y,
-              width: technologyHole.w,
-              height: technologyHole.h,
+              left: technologyCollage.caption.x,
+              top: technologyCollage.caption.y,
+              width: technologyCollage.caption.w,
+              height: technologyCollage.caption.h,
             }}
           >
-            <span>Technology</span>
+            <span>{technologyCollage.theme.name}</span>
+            {technologyCollage.theme.description}
           </p>
           {plantingCollage.marks.map((mark) => (
             <PlantingMark key={mark.id} mark={mark} />
@@ -554,39 +676,67 @@ export default function FreeScrolling() {
           >
             <span>Planting</span>
           </p>
+          {communityCollage.marks.map((mark) => (
+            <ThemeMark key={mark.id} mark={mark} />
+          ))}
           <p
-            className="scroll-history"
+            className="collage-caption collage-caption-community"
             style={{
-              left: communityText.x,
-              top: communityText.y,
-              width: communityText.w,
-              height: communityText.h,
+              left: communityCollage.caption.x,
+              top: communityCollage.caption.y,
+              width: communityCollage.caption.w,
+              height: communityCollage.caption.h,
             }}
           >
-            <span>Community</span>
+            <span>{communityCollage.theme.name}</span>
+            {communityCollage.theme.description}
           </p>
+          {languageCollage.marks.map((mark) => (
+            <ThemeMark key={mark.id} mark={mark} />
+          ))}
           <p
-            className="scroll-history"
+            className="collage-caption collage-caption-languages"
             style={{
-              left: languagesText.x,
-              top: languagesText.y,
-              width: languagesText.w,
-              height: languagesText.h,
+              left: languageCollage.caption.x,
+              top: languageCollage.caption.y,
+              width: languageCollage.caption.w,
+              height: languageCollage.caption.h,
             }}
           >
-            <span>Languages</span>
+            <span>{languageCollage.theme.name}</span>
+            {languageCollage.theme.description}
           </p>
+          {historyCollage.marks.map((mark) => (
+            <ThemeMark key={mark.id} mark={mark} />
+          ))}
           <p
-            className="scroll-history"
-            style={{ left: historyText.x, top: historyText.y, width: historyText.w, height: historyText.h }}
+            className="collage-caption collage-caption-history"
+            style={{
+              left: historyCollage.caption.x,
+              top: historyCollage.caption.y,
+              width: historyCollage.caption.w,
+              height: historyCollage.caption.h,
+            }}
           >
-            <span>History</span>
-            Pictures from earlier centuries, gathered here to be found by looking.
+            <span>{historyCollage.theme.name}</span>
+            {historyCollage.theme.description}
           </p>
-          {typedCommunity.map((picture) => (
+          </div>
+          <div className={`constellation-layer${perspective === "type" ? " is-on" : ""}`}>
+            {typeLayout.captions.map((caption) => (
+              <p
+                key={caption.id}
+                className={`collage-caption collage-caption-${caption.id}`}
+                style={{ left: caption.x, top: caption.y, width: caption.w, height: caption.h }}
+              >
+                <span>{caption.label}</span>
+              </p>
+            ))}
+          </div>
+          {communityCollage.items.map((picture) => (
             <PictureCard
               key={picture.id}
-              picture={picture}
+              picture={atPerspective(picture)}
               note="A picture in the Community collection. It is not a confirmed community programme at Bibliotheek Eindhoven."
               onSelect={setSelected}
             />
@@ -594,7 +744,7 @@ export default function FreeScrolling() {
           {typedPlanting.map((picture) => (
             <PictureCard
               key={picture.id}
-              picture={picture}
+              picture={atPerspective(picture)}
               note="A picture in the Planting collection. It is not a confirmed garden programme at Bibliotheek Eindhoven."
               onSelect={setSelected}
             />
@@ -602,7 +752,7 @@ export default function FreeScrolling() {
           {typedGaps.map((picture) => (
             <PictureCard
               key={picture.id}
-              picture={picture}
+              picture={atPerspective(picture)}
               note="A picture in the open space between Planting and the collections beside it. It is not a confirmed programme at Bibliotheek Eindhoven."
               onSelect={setSelected}
             />
@@ -610,53 +760,34 @@ export default function FreeScrolling() {
           {typedBridges.map((picture) => (
             <PictureCard
               key={picture.id}
-              picture={picture}
+              picture={atPerspective(picture)}
               note="A picture placed in the space between two collections."
               onSelect={setSelected}
             />
           ))}
-          {typedLanguages.map((picture) => (
+          {languageCollage.items.map((picture) => (
             <PictureCard
               key={picture.id}
-              picture={picture}
+              picture={atPerspective(picture)}
               note="A picture in the Languages collection. It is not a confirmed language course at Bibliotheek Eindhoven."
               onSelect={setSelected}
             />
           ))}
-          {typedHistory.map((picture) => (
+          {historyCollage.items.map((picture) => (
             <PictureCard
               key={picture.id}
-              picture={picture}
+              picture={atPerspective(picture)}
               note="A picture in the History collection. It is not a book or event at Bibliotheek Eindhoven."
               onSelect={setSelected}
             />
           ))}
-          {typedOfferings.map((card, index) => (
-            <article
+          {technologyCollage.items.map((card) => (
+            <PictureCard
               key={card.id}
-              className="scroll-card"
-              data-kind={card.contentType}
-              style={{ width: card.w, height: card.h, left: card.x, top: card.y }}
-            >
-              <button type="button" className="scroll-card-hit" onClick={() => setSelected(card)}>
-                <img
-                  src={card.image}
-                  alt=""
-                  width={card.w}
-                  height={card.h}
-                  loading={index < 8 ? "eager" : "lazy"}
-                  decoding="async"
-                />
-                <div className="scroll-card-copy">
-                  <p className="scroll-type">
-                    {KIND_LABEL[card.contentType]}
-                    {card.sample ? " · Sample" : ""}
-                  </p>
-                  <h2>{card.title}</h2>
-                  <p className="scroll-teaser">{card.teaser}</p>
-                </div>
-              </button>
-            </article>
+              picture={atPerspective(card)}
+              note={card.teaser || ""}
+              onSelect={setSelected}
+            />
           ))}
         </div>
       </div>
