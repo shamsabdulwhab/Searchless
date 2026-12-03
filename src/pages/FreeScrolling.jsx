@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { CanvasZoomControls, useCanvasZoom } from "../scrolling/canvasZoom";
 import { community } from "../collection/community";
 import { gap } from "../collection/gap";
 import { languages } from "../collection/languages";
@@ -359,6 +360,280 @@ const typeLayout = layoutByType([
   ...technologyCollage.items,
 ]);
 
+const PRESENT_YEAR = 2026;
+
+function yearFromTitle(title) {
+  const text = String(title || "");
+  const stamp = text.match(/(?:^|[^\d])(1[5-9]\d{2}|20[0-2]\d)(0[1-9]|1[0-2])([0-3]\d)(?!\d)/);
+  if (stamp) return Number(stamp[1]);
+  const paren = text.match(/\((1[5-9]\d{2}|20[0-2]\d)(?:\s*[-–]\s*\d{2,4})?\)/);
+  if (paren) return Number(paren[1]);
+  const circa = text.match(/\b(?:circa|c\.)\s*(1[5-9]\d{2}|20[0-2]\d)/i);
+  if (circa) return Number(circa[1]);
+  const range = text.match(/\b(1[5-9]\d{2}|20[0-2]\d)\s*[-–]\s*\d{2,4}\b/);
+  if (range) return Number(range[1]);
+  const years = [...text.matchAll(/(?:^|[^\d])(1[5-9]\d{2}|20[0-2]\d)(?!\d)/g)].map((match) => Number(match[1]));
+  return years.length ? years[years.length - 1] : null;
+}
+
+function timelineGroups(items, note, present) {
+  const dated = [];
+  const undated = [];
+  for (const picture of items) {
+    const parsed = yearFromTitle(picture.title);
+    const year = parsed ?? (present && picture.verified ? PRESENT_YEAR : null);
+    const typeNote = picture.teaser || note;
+    if (year) dated.push({ ...picture, year, typeNote });
+    else undated.push({ ...picture, typeNote });
+  }
+  return { dated, undated };
+}
+
+function interleaveKinds(items) {
+  const buckets = { book: [], workshop: [], event: [] };
+  for (const picture of items) {
+    const kind = buckets[picture.contentType] ? picture.contentType : "book";
+    buckets[kind].push(picture);
+  }
+  for (const list of Object.values(buckets)) list.sort((a, b) => String(a.id).localeCompare(String(b.id)));
+  const mixed = [];
+  const length = Math.max(buckets.book.length, buckets.workshop.length, buckets.event.length);
+  for (let index = 0; index < length; index += 1) {
+    if (buckets.book[index]) mixed.push(buckets.book[index]);
+    if (buckets.workshop[index]) mixed.push(buckets.workshop[index]);
+    if (buckets.event[index]) mixed.push(buckets.event[index]);
+  }
+  return mixed;
+}
+
+function spreadAcrossYears(dated, undated) {
+  const start = Math.min(...dated.map((picture) => picture.year));
+  const end = Math.max(...dated.map((picture) => picture.year));
+  const counts = new Map();
+  for (let year = start; year <= end; year += 1) counts.set(year, 0);
+  for (const picture of dated) counts.set(picture.year, counts.get(picture.year) + 1);
+  const placed = interleaveKinds(undated).map((picture) => {
+    let year = start;
+    let least = Infinity;
+    for (let candidate = start; candidate <= end; candidate += 1) {
+      const count = counts.get(candidate);
+      if (count < least) {
+        least = count;
+        year = candidate;
+      }
+    }
+    counts.set(year, least + 1);
+    return { ...picture, year, mockYear: true };
+  });
+  return [...dated, ...placed];
+}
+
+const timelineSources = [
+  timelineGroups(communityCollage.items, "A picture in the Community collection. It is not a confirmed community programme at Bibliotheek Eindhoven."),
+  timelineGroups(typedPlanting, "A picture in the Planting collection. It is not a confirmed garden programme at Bibliotheek Eindhoven."),
+  timelineGroups(typedGaps, "A picture in the open space between Planting and the collections beside it. It is not a confirmed programme at Bibliotheek Eindhoven."),
+  timelineGroups(typedBridges, "A picture placed in the space between two collections."),
+  timelineGroups(languageCollage.items, "A picture in the Languages collection. It is not a confirmed language course at Bibliotheek Eindhoven."),
+  timelineGroups(historyCollage.items, "A picture in the History collection. It is not a book or event at Bibliotheek Eindhoven."),
+  timelineGroups(technologyCollage.items, "", true),
+];
+const seenTimelineIds = new Set();
+const datedTimeline = [];
+const undatedTimeline = [];
+for (const group of timelineSources) {
+  for (const picture of [...group.dated, ...group.undated]) {
+    if (seenTimelineIds.has(picture.id)) continue;
+    seenTimelineIds.add(picture.id);
+    if (picture.year) datedTimeline.push(picture);
+    else undatedTimeline.push(picture);
+  }
+}
+const periodHidden = new Set(["c005", "c055", "community-20", "exhibition"]);
+const timePictures = spreadAcrossYears(datedTimeline, undatedTimeline).filter((picture) => !periodHidden.has(picture.id));
+
+const timeStart = Math.min(...timePictures.map((picture) => picture.year));
+const timeEnd = Math.max(...timePictures.map((picture) => picture.year));
+const PERIOD_GAP = 8;
+
+function periodTile(id) {
+  let hash = 0;
+  const text = String(id);
+  for (let index = 0; index < text.length; index += 1) hash = (hash * 33 + text.charCodeAt(index)) >>> 0;
+  const widths = [74, 92, 108, 128, 152];
+  const aspects = [0.68, 0.84, 1, 1.16, 1.38, 0.76];
+  const w = widths[hash % widths.length];
+  const h = Math.round(w * aspects[(hash >>> 4) % aspects.length]);
+  return { w, h };
+}
+
+function periodSpotsOverlap(a, b, gap) {
+  return !(a.x + a.w + gap <= b.x || b.x + b.w + gap <= a.x || a.bottom + a.h + gap <= b.bottom || b.bottom + b.h + gap <= a.bottom);
+}
+
+function packPeriodTiles(tiles, widthBudget) {
+  const placed = [];
+  tiles.forEach((tile) => {
+    let best = null;
+    const limit = Math.max(widthBudget, tile.w);
+    for (let x = 0; x <= limit - tile.w; x += 14) {
+      let bottom = 0;
+      for (let guard = 0; guard < 28; guard += 1) {
+        const blocker = placed.find((other) => periodSpotsOverlap({ x, bottom, w: tile.w, h: tile.h }, other, PERIOD_GAP));
+        if (!blocker) break;
+        bottom = blocker.bottom + blocker.h + PERIOD_GAP;
+      }
+      const score = bottom * 12 + x * 0.15;
+      if (!best || score < best.score) best = { x, bottom, score };
+    }
+    placed.push({ picture: tile.picture, x: best.x, bottom: best.bottom, w: tile.w, h: tile.h });
+  });
+  return placed;
+}
+
+function periodBounds(placed) {
+  let width = 0;
+  let height = 0;
+  placed.forEach((spot) => {
+    width = Math.max(width, spot.x + spot.w);
+    height = Math.max(height, spot.bottom + spot.h);
+  });
+  return { width, height };
+}
+
+function stackWidth(count) {
+  if (count <= 5) return 168;
+  if (count <= 10) return 200;
+  if (count <= 16) return 240;
+  return 280;
+}
+
+function layoutDecade(items, maxHeight) {
+  const width = stackWidth(items.length);
+  let tiles = items.map((picture) => ({ picture, ...periodTile(picture.id) }));
+  let placed = packPeriodTiles(tiles, width);
+  let bounds = periodBounds(placed);
+  for (let pass = 0; pass < 3; pass += 1) {
+    if (bounds.height <= 0) break;
+    const factor = (maxHeight * 0.92) / bounds.height;
+    if (factor > 0.94 && factor < 1.06) break;
+    tiles = tiles.map((tile) => ({
+      picture: tile.picture,
+      w: Math.max(14, Math.round(tile.w * factor)),
+      h: Math.max(14, Math.round(tile.h * factor)),
+    }));
+    placed = packPeriodTiles(tiles, Math.max(64, Math.round(bounds.width * factor)));
+    bounds = periodBounds(placed);
+  }
+  return { placed, width: bounds.width, height: bounds.height };
+}
+
+function layoutPeriodBands(pictures, maxHeight) {
+  const byDecade = new Map();
+  pictures.forEach((picture) => {
+    const decade = Math.floor(picture.year / 10) * 10;
+    if (!byDecade.has(decade)) byDecade.set(decade, []);
+    byDecade.get(decade).push(picture);
+  });
+  return [...byDecade.keys()].sort((a, b) => a - b).map((decade) => {
+    const items = byDecade.get(decade).slice().sort((a, b) => a.year - b.year || String(a.id).localeCompare(String(b.id)));
+    return { year: decade, ...layoutDecade(items, maxHeight) };
+  });
+}
+
+const themeClusters = [
+  technologyCollage,
+  { items: typedPlanting, caption: plantingCollage.caption },
+  communityCollage,
+  languageCollage,
+  historyCollage,
+];
+
+function rectsOverlap(a, b, gap) {
+  return !(a.x + a.w + gap <= b.x || b.x + b.w + gap <= a.x || a.y + a.h + gap <= b.y || b.y + b.h + gap <= a.y);
+}
+
+function packCluster(items, box, holes) {
+  const gap = 12;
+  const cx = (box.left + box.right) / 2;
+  const cy = (box.top + box.bottom) / 2;
+  const placed = items.map((item) => ({ id: item.id, x: item.x, y: item.y, w: item.w, h: item.h }));
+  const blockedByHole = (rect) => holes.some((hole) => rectsOverlap(hole, rect, gap));
+  for (let pass = 0; pass < 28; pass += 1) {
+    const order = [...placed].sort((a, b) => {
+      const da = (a.x + a.w / 2 - cx) ** 2 + (a.y + a.h / 2 - cy) ** 2;
+      const db = (b.x + b.w / 2 - cx) ** 2 + (b.y + b.h / 2 - cy) ** 2;
+      return da - db;
+    });
+    order.forEach((item) => {
+      const dx = cx - (item.x + item.w / 2);
+      const dy = cy - (item.y + item.h / 2);
+      const distance = Math.hypot(dx, dy);
+      if (distance < 8) return;
+      const step = Math.min(42, distance);
+      const rect = {
+        x: Math.round(item.x + (dx / distance) * step),
+        y: Math.round(item.y + (dy / distance) * step),
+        w: item.w,
+        h: item.h,
+      };
+      if (rect.x < box.left || rect.y < box.top || rect.x + rect.w > box.right || rect.y + rect.h > box.bottom) return;
+      if (blockedByHole(rect)) return;
+      if (placed.some((other) => other !== item && rectsOverlap(other, rect, gap))) return;
+      item.x = rect.x;
+      item.y = rect.y;
+    });
+  }
+  const spots = new Map();
+  placed.forEach((item) => spots.set(item.id, { x: item.x, y: item.y }));
+  return spots;
+}
+
+function buildKindLayouts() {
+  const floaters = [...typedGaps, ...typedBridges];
+  const layouts = { book: new Map(), workshop: new Map(), event: new Map() };
+  ["book", "workshop", "event"].forEach((kind) => {
+    themeClusters.forEach((cluster) => {
+      const box = groupBounds(cluster.items);
+      const members = cluster.items.filter((item) => (item.contentType || "book") === kind);
+      if (!members.length) return;
+      const clusterRect = { x: box.left, y: box.top, w: box.right - box.left, h: box.bottom - box.top };
+      const holes = [
+        {
+          x: cluster.caption.x - 36,
+          y: cluster.caption.y - 24,
+          w: cluster.caption.w + 72,
+          h: cluster.caption.h + 48,
+        },
+      ];
+      themeClusters.forEach((other) => {
+        if (other === cluster) return;
+        const bounds = groupBounds(other.items);
+        holes.push({
+          x: bounds.left,
+          y: bounds.top,
+          w: bounds.right - bounds.left,
+          h: bounds.bottom - bounds.top,
+        });
+      });
+      floaters.forEach((item) => {
+        if ((item.contentType || "book") !== kind) return;
+        const rect = { x: item.x, y: item.y, w: item.w, h: item.h };
+        if (!rectsOverlap(rect, clusterRect, 0)) return;
+        holes.push(rect);
+      });
+      packCluster(members, box, holes).forEach((spot, id) => layouts[kind].set(id, spot));
+    });
+  });
+  return layouts;
+}
+
+const themeFilterLayouts = buildKindLayouts();
+const LEGEND_FILTERS = [
+  { kind: "book", label: "Books" },
+  { kind: "workshop", label: "Workshops" },
+  { kind: "event", label: "Events & Activities" },
+];
+
 function layoutPlantingCollage(items) {
   const box = groupBounds(items);
   const byId = new Map(items.map((item) => [item.id, item]));
@@ -384,6 +659,7 @@ function layoutPlantingCollage(items) {
 }
 
 function PlantingMark({ mark }) {
+  if (mark.kind === "wash") return null;
   const style = {
     left: mark.x,
     top: mark.y,
@@ -408,11 +684,247 @@ function PlantingMark({ mark }) {
       </svg>
     );
   }
+  return null;
+}
+
+function openTimedPicture(picture, onSelect) {
+  const label = KIND_LABEL[picture.contentType || "book"];
+  const placement = picture.mockYear
+    ? ` Placed in ${picture.year} as sample timeline metadata. That year is not printed on the picture.`
+    : "";
+  onSelect(
+    picture.detail && !picture.mockYear
+      ? { ...picture, image: picture.image || picture.src, type: label }
+      : {
+          image: picture.image || picture.src,
+          type: label,
+          title: picture.title,
+          detail: `${picture.detail || `${picture.artist}. ${picture.license}. ${picture.typeNote || ""}`}${placement}`,
+          sample: true,
+        }
+  );
+}
+
+const FLIGHT_MS = 880;
+const FLIGHT_EASE = "cubic-bezier(0.22, 1, 0.36, 1)";
+
+function flightImageStyle(item, phase) {
+  const atStart = phase !== "go";
+  const scaleX = item.to.w ? item.from.w / item.to.w : 1;
+  const scaleY = item.to.h ? item.from.h / item.to.h : 1;
+  return {
+    left: item.to.x,
+    top: item.to.y,
+    width: item.to.w,
+    height: item.to.h,
+    opacity: atStart && item.from.hidden ? 0 : 1,
+    transformOrigin: "0 0",
+    transform: atStart
+      ? `translate(${item.from.x - item.to.x}px, ${item.from.y - item.to.y}px) scale(${scaleX}, ${scaleY})`
+      : "translate(0px, 0px) scale(1, 1)",
+    transition: atStart ? "none" : `transform ${FLIGHT_MS}ms ${FLIGHT_EASE} ${item.delay}ms, opacity ${FLIGHT_MS}ms ease ${item.delay}ms`,
+  };
+}
+
+function TimeExplore({ onSelect, origins }) {
+  const axisRef = useRef(null);
+  const flightReady = useRef(false);
+  const [band, setBand] = useState(0);
+  const [hovered, setHovered] = useState(null);
+  const [settled, setSettled] = useState(false);
+  const [motion, setMotion] = useState({ phase: "from", items: [], labels: [] });
+  const zoom = useCanvasZoom({ min: 0.5, max: 4, step: 0.012, buttonFactor: 1.65 });
+  const periodColumns = useMemo(() => (band ? layoutPeriodBands(timePictures, band) : []), [band]);
+
+  useLayoutEffect(() => {
+    const viewport = zoom.viewportRef.current;
+    if (!viewport) return undefined;
+    const measure = () => {
+      const room = Math.max(220, Math.round((viewport.clientHeight - 72) / 8) * 8);
+      setBand((current) => (current === room ? current : room));
+    };
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(viewport);
+    return () => observer.disconnect();
+  }, [zoom.viewportRef]);
+
+  useLayoutEffect(() => {
+    const axis = axisRef.current;
+    if (!axis || flightReady.current || !band) return;
+    flightReady.current = true;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!origins || reduce) {
+      setSettled(true);
+      return;
+    }
+    const span = Math.max(1, timeEnd - timeStart);
+    const items = [];
+    axis.querySelectorAll(".time-dot").forEach((node) => {
+      const picture = timePictures.find((item) => item.id === node.dataset.id);
+      const to = node.getBoundingClientRect();
+      if (!picture || to.width < 1) return;
+      const from = origins[picture.id];
+      const year = Number(node.dataset.year);
+      const stack = Number(node.dataset.stack || 0);
+      const delay = ((year - timeStart) / span) * 380 + stack * 28;
+      items.push({
+        id: picture.id,
+        src: picture.src || picture.image,
+        delay,
+        to: { x: to.left, y: to.top, w: to.width, h: to.height },
+        from: from
+          ? { x: from.x, y: from.y, w: from.w, h: from.h, hidden: from.hidden }
+          : { x: to.left, y: to.top - 28, w: to.width, h: to.height, hidden: false },
+      });
+    });
+    const labels = [];
+    axis.querySelectorAll(".time-year-label").forEach((node) => {
+      const text = node.textContent.trim();
+      if (!text) return;
+      const rect = node.getBoundingClientRect();
+      const year = Number(text);
+      labels.push({
+        id: text,
+        text,
+        end: node.classList.contains("is-end"),
+        x: rect.left,
+        y: rect.top,
+        w: Math.max(rect.width, 36),
+        delay: ((year - timeStart) / span) * 380 + 180,
+      });
+    });
+    setMotion({ phase: "from", items, labels });
+  }, [band, origins]);
+
+  useLayoutEffect(() => {
+    if (motion.phase !== "from" || motion.items.length === 0) return undefined;
+    let second = 0;
+    const first = requestAnimationFrame(() => {
+      second = requestAnimationFrame(() => setMotion((current) => (current.phase === "from" ? { ...current, phase: "go" } : current)));
+    });
+    return () => {
+      cancelAnimationFrame(first);
+      cancelAnimationFrame(second);
+    };
+  }, [motion.phase, motion.items.length]);
+
+  useEffect(() => {
+    if (motion.phase !== "go") return undefined;
+    const maxDelay = motion.items.reduce((max, item) => Math.max(max, item.delay), 0);
+    const timer = window.setTimeout(() => setSettled(true), maxDelay + FLIGHT_MS + 40);
+    return () => window.clearTimeout(timer);
+  }, [motion.phase, motion.items]);
+
+  useEffect(() => {
+    const root = zoom.rootRef.current;
+    if (!root || settled) return undefined;
+    const block = (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+    };
+    root.addEventListener("wheel", block, { capture: true, passive: false });
+    return () => root.removeEventListener("wheel", block, { capture: true });
+  }, [settled, zoom.rootRef]);
+
   return (
-    <svg className="planting-ornament" style={style} viewBox="0 0 200 140" aria-hidden="true">
-      <ellipse cx="104" cy="74" rx="92" ry="54" fill="#1c3a4e" fillOpacity="0.55" />
-      <ellipse cx="78" cy="66" rx="46" ry="30" fill="#7eb6ea" fillOpacity="0.12" />
-    </svg>
+    <div className={`time-explore${settled ? "" : " is-settling"}`} ref={zoom.rootRef}>
+      {!settled && motion.items.length > 0 && (
+        <div className="period-flight" aria-hidden="true">
+          {motion.items.map((item) => (
+            <img key={item.id} className="period-flight-image" src={item.src} alt="" draggable="false" style={flightImageStyle(item, motion.phase)} />
+          ))}
+          {motion.labels.map((label) => (
+            <span
+              key={label.id}
+              className={`period-flight-title${label.end ? " is-end" : ""}`}
+              style={{
+                left: label.x,
+                top: label.y,
+                width: label.w,
+                opacity: motion.phase === "go" ? 1 : 0,
+                transform: motion.phase === "go" ? "translateY(0)" : "translateY(12px)",
+                transition: motion.phase === "go" ? `opacity 560ms ease ${label.delay}ms, transform 560ms ${FLIGHT_EASE} ${label.delay}ms` : "none",
+              }}
+            >
+              {label.text}
+            </span>
+          ))}
+        </div>
+      )}
+      <CanvasZoomControls
+        onZoomIn={zoom.zoomIn}
+        onZoomOut={zoom.zoomOut}
+        onReset={zoom.reset}
+        atMin={zoom.atMin}
+        atMax={zoom.atMax}
+        atOverview={zoom.atOverview}
+      />
+      <div
+        className={`time-viewport${zoom.view.scale === 1 ? "" : " is-draggable"}${zoom.dragging ? " is-dragging" : ""}`}
+        ref={zoom.viewportRef}
+        inert={settled ? undefined : true}
+        {...zoom.viewportProps}
+      >
+        <div className={`time-canvas${zoom.smooth ? " is-smooth" : ""}`} ref={zoom.contentRef} style={zoom.contentStyle}>
+          <div className="time-axis" ref={axisRef} role="list" aria-label="Period">
+            {periodColumns.map((column) => (
+              <div className="time-year" key={column.year} role="listitem" style={{ width: column.width }}>
+                <div className="time-stack" style={{ width: column.width, height: column.height }}>
+                  {column.placed.map((spot, index) => {
+                    const kind = spot.picture.contentType || "book";
+                    const hot = hovered?.id === spot.picture.id;
+                    const roomAbove = column.height - (spot.bottom + spot.h);
+                    return (
+                      <button
+                        key={spot.picture.id}
+                        type="button"
+                        className={`time-dot${hot ? " is-hot" : ""}`}
+                        data-id={spot.picture.id}
+                        data-year={spot.picture.year}
+                        data-stack={index}
+                        data-kind={kind}
+                        style={{ left: spot.x, bottom: spot.bottom, width: spot.w, height: spot.h }}
+                        aria-label={`${spot.picture.title}, ${spot.picture.year}`}
+                        onMouseEnter={() => setHovered(spot.picture)}
+                        onMouseLeave={() => setHovered((current) => (current?.id === spot.picture.id ? null : current))}
+                        onFocus={() => setHovered(spot.picture)}
+                        onBlur={() => setHovered((current) => (current?.id === spot.picture.id ? null : current))}
+                        onClick={() => openTimedPicture(spot.picture, onSelect)}
+                      >
+                        <img src={spot.picture.src || spot.picture.image} alt="" draggable="false" />
+                        {hot && (
+                          <span className={`time-caption${roomAbove > 72 ? " is-above" : ""}`}>
+                            <span>{KIND_LABEL[kind]}</span>
+                            <strong>{spot.picture.title}</strong>
+                            <em>{spot.picture.year}</em>
+                          </span>
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
+                <span className="time-tick" aria-hidden="true" />
+                <button
+                  type="button"
+                  className="time-year-label"
+                  data-zoom-ignore
+                  onClick={(event) => {
+                    const node = event.currentTarget.parentElement.getBoundingClientRect();
+                    const canvas = zoom.contentRef.current.getBoundingClientRect();
+                    const scale = zoom.view.scale || 1;
+                    zoom.focusContent((node.left - canvas.left) / scale, node.width / scale);
+                  }}
+                >
+                  {column.year}
+                </button>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+      <span className="time-3d" aria-hidden="true">3D</span>
+    </div>
   );
 }
 
@@ -422,8 +934,10 @@ function PictureCard({ picture, note, onSelect }) {
   const role = picture.role ? (picture.theme ? ` collage-${picture.role}` : ` planting-${picture.role}`) : "";
   return (
     <article
-      className={`scroll-picture${role}`}
+      className={`scroll-picture${role}${picture.filteredOut ? " is-filtered-out" : ""}`}
+      data-id={picture.id}
       data-kind={kind}
+      aria-hidden={picture.filteredOut || undefined}
       style={{
         width: picture.w,
         height: picture.h,
@@ -434,6 +948,7 @@ function PictureCard({ picture, note, onSelect }) {
     >
       <button
         type="button"
+        tabIndex={picture.filteredOut ? -1 : undefined}
         onClick={() =>
           onSelect(
             picture.detail
@@ -459,9 +974,10 @@ function PictureCard({ picture, note, onSelect }) {
   );
 }
 
-const MIN_SCALE = 0.08;
+const MIN_SCALE = 0.04;
 const MAX_SCALE = 6;
-const WHEEL_ZOOM = 0.016;
+const WHEEL_ZOOM = 0.02;
+const WHEEL_CAP = 1.65;
 const focus = openingFocus(technologyCollage.items);
 
 const VIEW_KEY = "searchless-scroll-view";
@@ -482,8 +998,11 @@ function readSavedView() {
 
 export default function FreeScrolling() {
   const stageRef = useRef(null);
+  const worldRef = useRef(null);
   const dragRef = useRef(null);
   const keptPlace = useRef(false);
+  const paintFrame = useRef(0);
+  const publishTimer = useRef(0);
   const [view, setView] = useState(() => {
     const saved = readSavedView();
     keptPlace.current = Boolean(saved);
@@ -492,8 +1011,50 @@ export default function FreeScrolling() {
   const [dragging, setDragging] = useState(false);
   const [selected, setSelected] = useState(null);
   const [perspective, setPerspective] = useState("theme");
+  const [periodOrigins, setPeriodOrigins] = useState(null);
+  const [kindFilter, setKindFilter] = useState(null);
   const viewRef = useRef(view);
-  viewRef.current = view;
+
+  const paintWorld = () => {
+    const node = worldRef.current;
+    if (!node) return;
+    const next = viewRef.current;
+    node.style.transform = `translate3d(${next.x}px, ${next.y}px, 0) scale(${next.scale})`;
+  };
+
+  const scheduleWorld = () => {
+    if (paintFrame.current) return;
+    paintFrame.current = requestAnimationFrame(() => {
+      paintFrame.current = 0;
+      paintWorld();
+    });
+  };
+
+  const publishView = () => {
+    window.clearTimeout(publishTimer.current);
+    publishTimer.current = window.setTimeout(() => {
+      const next = viewRef.current;
+      setView((current) => (current.x === next.x && current.y === next.y && current.scale === next.scale ? current : { ...next }));
+    }, 80);
+  };
+
+  const moveWorld = (next) => {
+    viewRef.current = next;
+    scheduleWorld();
+    publishView();
+  };
+
+  useLayoutEffect(() => {
+    paintWorld();
+  });
+
+  useEffect(
+    () => () => {
+      cancelAnimationFrame(paintFrame.current);
+      window.clearTimeout(publishTimer.current);
+    },
+    []
+  );
 
   useEffect(() => {
     const previous = document.title;
@@ -520,7 +1081,7 @@ export default function FreeScrolling() {
     if (!stage) return undefined;
     if (!keptPlace.current) {
       const rect = stage.getBoundingClientRect();
-      setView({
+      moveWorld({
         x: rect.width / 2 - focus.cx * 0.9,
         y: rect.height / 2 - focus.cy * 0.9,
         scale: 0.9,
@@ -532,27 +1093,27 @@ export default function FreeScrolling() {
       const bounds = stage.getBoundingClientRect();
       const px = event.clientX - bounds.left;
       const py = event.clientY - bounds.top;
+      const current = viewRef.current;
       if (event.ctrlKey || event.metaKey) {
         let delta = event.deltaY;
         if (event.deltaMode === 1) delta *= 100;
         else if (event.deltaMode === 2) delta *= 800;
-        const factor = Math.exp(-delta * WHEEL_ZOOM);
-        setView((current) => {
-          const scale = clampScale(current.scale * factor);
-          const ratio = scale / current.scale;
-          return {
-            scale,
-            x: px - (px - current.x) * ratio,
-            y: py - (py - current.y) * ratio,
-          };
+        const raw = Math.exp(-delta * WHEEL_ZOOM);
+        const factor = Math.min(WHEEL_CAP, Math.max(1 / WHEEL_CAP, raw));
+        const scale = clampScale(current.scale * factor);
+        const ratio = current.scale ? scale / current.scale : 1;
+        moveWorld({
+          scale,
+          x: px - (px - current.x) * ratio,
+          y: py - (py - current.y) * ratio,
         });
         return;
       }
-      setView((current) => ({
+      moveWorld({
         ...current,
         x: current.x - event.deltaX,
         y: current.y - event.deltaY,
-      }));
+      });
     }
 
     stage.addEventListener("wheel", onWheel, { passive: false });
@@ -566,8 +1127,8 @@ export default function FreeScrolling() {
       id: event.pointerId,
       x: event.clientX,
       y: event.clientY,
-      vx: view.x,
-      vy: view.y,
+      vx: viewRef.current.x,
+      vy: viewRef.current.y,
     };
     event.currentTarget.setPointerCapture(event.pointerId);
     setDragging(true);
@@ -576,11 +1137,15 @@ export default function FreeScrolling() {
   function onPointerMove(event) {
     const drag = dragRef.current;
     if (!drag || drag.id !== event.pointerId) return;
-    setView((current) => ({
-      ...current,
+    if (!drag.panning) {
+      drag.panning = true;
+      setDragging(true);
+    }
+    moveWorld({
+      ...viewRef.current,
       x: drag.vx + (event.clientX - drag.x),
       y: drag.vy + (event.clientY - drag.y),
-    }));
+    });
   }
 
   function endDrag(event) {
@@ -599,13 +1164,19 @@ export default function FreeScrolling() {
   }, [selected]);
 
   function atPerspective(picture) {
-    if (perspective !== "type") return picture;
-    const spot = typeLayout.positions.get(picture.id);
-    return spot ? { ...picture, x: spot.x, y: spot.y } : picture;
+    if (perspective === "type") {
+      const spot = typeLayout.positions.get(picture.id);
+      return spot ? { ...picture, x: spot.x, y: spot.y, filteredOut: false } : { ...picture, filteredOut: false };
+    }
+    if (!kindFilter) return { ...picture, filteredOut: false };
+    const kind = picture.contentType || "book";
+    if (kind !== kindFilter) return { ...picture, filteredOut: true };
+    const spot = themeFilterLayouts[kindFilter].get(picture.id);
+    return spot ? { ...picture, x: spot.x, y: spot.y, filteredOut: false } : { ...picture, filteredOut: false };
   }
 
   return (
-    <div className="free-scroll">
+    <div className={`free-scroll${perspective === "period" ? " is-period" : ""}`}>
       <header className="scroll-ui scroll-top">
         <div>
           <p className="scroll-kicker">Searchless Library</p>
@@ -629,23 +1200,39 @@ export default function FreeScrolling() {
           >
             Type
           </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={perspective === "period"}
+            className={perspective === "period" ? "is-active" : ""}
+            onClick={() => {
+              if (perspective === "period") return;
+              const next = {};
+              document.querySelectorAll(".scroll-picture").forEach((node) => {
+                const id = node.dataset.id;
+                if (!id) return;
+                const rect = node.getBoundingClientRect();
+                next[id] = { x: rect.left, y: rect.top, w: rect.width, h: rect.height, hidden: node.classList.contains("is-filtered-out") };
+              });
+              setPeriodOrigins(next);
+              setPerspective("period");
+            }}
+          >
+            Period
+          </button>
         </div>
       </header>
 
       <div
         ref={stageRef}
         className={`scroll-stage${dragging ? " is-dragging" : ""}`}
+        aria-hidden={perspective === "period" || undefined}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
       >
-        <div
-          className="scroll-world"
-          style={{
-            transform: `translate(${view.x}px, ${view.y}px) scale(${view.scale})`,
-          }}
-        >
+        <div ref={worldRef} className="scroll-world">
           <div className={`constellation-layer${perspective === "theme" ? " is-on" : ""}`}>
           {technologyCollage.marks.map((mark) => (
             <ThemeMark key={mark.id} mark={mark} />
@@ -792,20 +1379,26 @@ export default function FreeScrolling() {
         </div>
       </div>
 
-      <ul className="scroll-ui scroll-legend" aria-label="Content types">
-        <li>
-          <i data-kind="book" />
-          Books
-        </li>
-        <li>
-          <i data-kind="workshop" />
-          Workshops
-        </li>
-        <li>
-          <i data-kind="event" />
-          Events & Activities
-        </li>
-      </ul>
+      {perspective === "period" && <TimeExplore onSelect={setSelected} origins={periodOrigins} />}
+
+      {perspective === "theme" && (
+        <ul className="scroll-ui scroll-legend is-interactive" aria-label="Content types">
+          {LEGEND_FILTERS.map((item) => (
+            <li key={item.kind}>
+              <button
+                type="button"
+                data-kind={item.kind}
+                aria-pressed={kindFilter === item.kind}
+                className={kindFilter === item.kind ? "is-selected" : ""}
+                onClick={() => setKindFilter((current) => (current === item.kind ? null : item.kind))}
+              >
+                <i data-kind={item.kind} />
+                {item.label}
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
 
       {selected && (
         <div className="scroll-detail" onClick={() => setSelected(null)}>

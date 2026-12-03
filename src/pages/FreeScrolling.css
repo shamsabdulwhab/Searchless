@@ -74,6 +74,357 @@
   box-shadow: 0 0 16px rgba(142, 196, 240, 0.5);
 }
 
+.free-scroll.is-period .scroll-stage {
+  visibility: hidden;
+}
+
+.time-explore {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 92px 36px 18px;
+}
+
+.time-explore.is-settling .time-viewport {
+  opacity: 0;
+}
+
+.canvas-zoom,
+.time-3d {
+  transition: opacity 0.35s ease;
+}
+
+.time-explore.is-settling .canvas-zoom,
+.time-explore.is-settling .time-3d {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.period-flight {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.period-flight-image {
+  position: fixed;
+  object-fit: cover;
+  border-radius: 1px;
+  pointer-events: none;
+}
+
+.period-flight-title {
+  position: fixed;
+  margin: 0;
+  overflow: visible;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-align: center;
+  color: #e7f0fa;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.period-flight-title.is-end {
+  text-align: right;
+}
+
+.time-preview {
+  position: absolute;
+  top: 84px;
+  right: 22px;
+  display: flex;
+  gap: 12px;
+  width: min(360px, calc(100% - 44px));
+  padding: 8px;
+  background: rgba(10, 20, 38, 0.88);
+  border: 1px solid rgba(158, 204, 240, 0.28);
+  box-shadow: 0 12px 28px rgba(2, 6, 16, 0.45);
+}
+
+.time-preview img {
+  width: 92px;
+  height: 72px;
+  object-fit: cover;
+}
+
+.time-preview p {
+  margin: 0;
+  color: #e7f0fa;
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.time-preview p:first-child {
+  margin-bottom: 4px;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9fd0f4;
+}
+
+.time-viewport {
+  flex: 1 1 0;
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.time-viewport.is-draggable {
+  cursor: grab;
+}
+
+.time-viewport.is-dragging {
+  cursor: grabbing;
+}
+
+.time-canvas {
+  position: relative;
+  height: 100%;
+  width: max-content;
+  transform-origin: 0 0;
+}
+
+.time-canvas.is-smooth {
+  transition: transform 0.12s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.canvas-zoom {
+  position: absolute;
+  z-index: 3;
+  top: 96px;
+  right: 28px;
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(10, 20, 38, 0.78);
+  border: 1px solid rgba(158, 204, 240, 0.28);
+  box-shadow: 0 10px 28px rgba(2, 6, 16, 0.45);
+}
+
+.canvas-zoom button {
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #e7f0fa;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  min-width: 36px;
+  height: 32px;
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.canvas-zoom button:hover,
+.canvas-zoom button:focus-visible {
+  background: #8ec4f0;
+  color: #07111e;
+  outline: none;
+}
+
+.canvas-zoom button:disabled {
+  color: rgba(155, 182, 210, 0.4);
+  cursor: default;
+  background: transparent;
+}
+
+.time-3d {
+  align-self: flex-end;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  background: #f7f7f7;
+  color: #161616;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  box-shadow: 0 6px 16px rgba(2, 6, 16, 0.28);
+}
+
+.time-axis {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+  width: max-content;
+  height: 100%;
+  overflow: visible;
+}
+
+.time-axis::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 46px;
+  height: 1px;
+  background: rgba(184, 214, 240, 0.38);
+  pointer-events: none;
+}
+
+.time-year {
+  position: relative;
+  flex: 0 0 auto;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  margin-right: 64px;
+}
+
+.time-tick {
+  width: 1px;
+  height: 16px;
+  margin-bottom: -1px;
+  background: rgba(210, 228, 246, 0.8);
+}
+
+.time-stack {
+  position: relative;
+  display: block;
+  flex: 0 0 auto;
+}
+
+.time-dot {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: #12203a;
+  overflow: visible;
+  cursor: pointer;
+}
+
+.time-dot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2px;
+  pointer-events: none;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+}
+
+.time-dot.is-hot {
+  z-index: 5;
+}
+
+.time-dot.is-hot img {
+  transform: scale(1.12);
+  box-shadow: 0 14px 28px rgba(2, 6, 16, 0.5);
+}
+
+.time-caption {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px;
+  border-radius: 2px;
+  background: rgba(7, 17, 30, 0.88);
+  color: #e7f0fa;
+  text-align: left;
+  pointer-events: none;
+}
+
+.time-caption.is-above {
+  right: auto;
+  bottom: calc(100% + 8px);
+  width: max(100%, 168px);
+}
+
+.time-caption span,
+.time-caption em {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 0.62rem;
+  font-style: normal;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9fd0f4;
+}
+
+.time-caption strong {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #e7f0fa;
+}
+
+.time-dot:hover,
+.time-dot:focus-visible {
+  z-index: 2;
+  outline: 2px solid #9fd0f4;
+  box-shadow: 0 0 10px rgba(159, 208, 244, 0.7);
+}
+
+.time-dot[data-kind="workshop"]:hover,
+.time-dot[data-kind="workshop"]:focus-visible {
+  outline-color: #e7a09e;
+  box-shadow: 0 0 10px rgba(231, 160, 158, 0.7);
+}
+
+.time-dot[data-kind="event"]:hover,
+.time-dot[data-kind="event"]:focus-visible {
+  outline-color: #f5a04a;
+  box-shadow: 0 0 10px rgba(245, 160, 74, 0.7);
+}
+
+.time-year-label {
+  height: 46px;
+  margin: 0;
+  padding: 8px 4px 0;
+  border: 0;
+  background: transparent;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-align: center;
+  color: #e7f0fa;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.time-year-label:hover,
+.time-year-label:focus-visible {
+  color: #8ec4f0;
+  outline: none;
+}
+
+.time-year-label.is-end {
+  text-align: right;
+}
+
 .constellation-layer {
   opacity: 0;
   transition: opacity 0.7s ease;
@@ -313,7 +664,12 @@
   border-width: 6px;
   border-style: solid;
   border-color: #507db0;
-  transition: transform 0.35s ease, box-shadow 0.35s ease, left 0.9s cubic-bezier(0.22, 1, 0.36, 1), top 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, opacity 0.7s ease, left 0.9s cubic-bezier(0.22, 1, 0.36, 1), top 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.scroll-picture.is-filtered-out {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .scroll-picture[data-kind="workshop"],
@@ -551,10 +907,49 @@
   pointer-events: none;
 }
 
+.scroll-legend.is-interactive {
+  pointer-events: auto;
+}
+
 .scroll-legend li {
   display: flex;
   align-items: center;
   gap: 7px;
+}
+
+.scroll-legend button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+
+.scroll-legend button:hover,
+.scroll-legend button:focus-visible {
+  background: rgba(142, 196, 240, 0.12);
+}
+
+.scroll-legend button.is-selected {
+  background: rgba(126, 182, 234, 0.22);
+  box-shadow: inset 0 0 0 1px #7eb6ea;
+}
+
+.scroll-legend button.is-selected[data-kind="workshop"] {
+  background: rgba(217, 119, 117, 0.22);
+  box-shadow: inset 0 0 0 1px #d97775;
+}
+
+.scroll-legend button.is-selected[data-kind="event"] {
+  background: rgba(242, 140, 40, 0.22);
+  box-shadow: inset 0 0 0 1px #f28c28;
 }
 
 .scroll-legend i {
@@ -621,7 +1016,13 @@
   .scroll-card,
   .scroll-caption,
   .scroll-picture img,
-  .scroll-teaser {
+  .scroll-teaser,
+  .time-canvas.is-smooth,
+  .period-flight-image,
+  .period-flight-title,
+  .canvas-zoom,
+  .time-3d,
+  .time-dot img {
     transition: none;
   }
 }
