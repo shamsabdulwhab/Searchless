@@ -25,3 +25,11 @@
 - /images/languages/lang-44.jpg — Yui Yoneda’s Calligraphy’s Goods. Mr.ちゅらさん. CC0. https://commons.wikimedia.org/wiki/File:Yui%20Yoneda%E2%80%99s%20Calligraphy%E2%80%99s%20Goods.jpg
 - /images/languages/lang-45.jpg — Compact Oxford English Dictionary 2. Cullen328. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Compact%20Oxford%20English%20Dictionary%202.jpg
 - /images/languages/lang-46.jpg — Bodleian Libraries, A B C pictures and letters 92. S. Y. [author]. Public domain. https://commons.wikimedia.org/wiki/File:Bodleian%20Libraries%2C%20A%20B%20C%20pictures%20and%20letters%2092.jpg
+
+Book images, stored apart from the KB catalogue record. The other language cards keep the licensed photographs above.
+
+- /images/languages/books/lang-03-cover.jpg — Cover of Historische grammatica van het Nederlands. Open Library. https://covers.openlibrary.org/b/isbn/9789067652681-L.jpg?default=false
+- /images/languages/books/lang-02-title.jpg — Title page of Chronologisch woordenboek. Google Books. https://books.google.com/books/content?vid=ISBN9789020420456&printsec=frontcover&img=1&zoom=1
+- /images/languages/books/lang-08-title.jpg — Title page of Letterkonst. Open Library. https://covers.openlibrary.org/b/isbn/9053830324-L.jpg?default=false
+- /images/languages/books/lang-09-title.jpg — Title page of Nederlandse grammatica. Open Library. https://covers.openlibrary.org/b/isbn/9001869971-L.jpg?default=false
+- /images/languages/books/lang-12-title.jpg — Title page of Oude zinnen. Open Library. https://covers.openlibrary.org/b/isbn/9068904132-L.jpg?default=false

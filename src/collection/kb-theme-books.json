@@ -1,0 +1,3007 @@
+{
+  "endpoint": "https://data.bibliotheken.nl/sparql",
+  "graph": "http://data.bibliotheken.nl/nbt",
+  "retrieved": "2026-12-10T22:28:19.119Z",
+  "covers": "Existing slot images were kept. The public KB records contain no cover field. Open Library had no cover for the earlier Dutch gardening ISBNs. Google Books rejected unauthenticated calls because the anonymous daily quota is 0. NBC+/Leibniz covers need a KB API key, which this retrieval does not use.",
+  "types": {
+    "technology": {
+      "makersclub": "book",
+      "coderdojo": "book",
+      "digicafe": "book",
+      "storytelling": "book",
+      "ebooks": "book",
+      "laser": "book",
+      "printer": "event",
+      "picture-books": "workshop",
+      "hello-world": "book",
+      "picture-page": "event",
+      "soldering": "book",
+      "circuit": "exhibition",
+      "keyring": "book",
+      "makersplaats": "book",
+      "draw-3d": "book",
+      "saturday": "workshop",
+      "code-screen": "book",
+      "build-together": "book",
+      "electronics": "book",
+      "small-builds": "workshop",
+      "language": "book",
+      "exhibition": "exhibition",
+      "community": "book",
+      "art-workshop": "book",
+      "first-code": "book",
+      "take-reader": "event",
+      "membership": "book",
+      "game-hour": "book",
+      "sketch": "book",
+      "read-aloud": "book",
+      "quiet-room": "book",
+      "family-make": "book"
+    },
+    "languages": {
+      "lang-01": "book",
+      "lang-02": "book",
+      "lang-03": "book",
+      "lang-04": "book",
+      "lang-05": "book",
+      "lang-06": "book",
+      "lang-07": "book",
+      "lang-08": "book",
+      "lang-09": "book",
+      "lang-11": "book",
+      "lang-12": "book",
+      "lang-14": "book",
+      "lang-15": "book",
+      "lang-16": "book",
+      "lang-17": "book",
+      "lang-35": "event",
+      "lang-36": "book",
+      "lang-37": "workshop",
+      "lang-38": "book",
+      "lang-39": "book",
+      "lang-40": "workshop",
+      "lang-41": "book",
+      "lang-42": "book",
+      "lang-43": "workshop",
+      "lang-44": "exhibition",
+      "lang-45": "event",
+      "lang-46": "event"
+    },
+    "history": {
+      "c001": "book",
+      "c004": "book",
+      "c005": "book",
+      "c006": "book",
+      "c007": "book",
+      "c008": "book",
+      "c009": "book",
+      "c010": "book",
+      "c011": "book",
+      "c012": "book",
+      "c013": "book",
+      "c014": "book",
+      "c015": "book",
+      "c016": "book",
+      "c017": "book",
+      "c018": "book",
+      "c021": "book",
+      "c022": "book",
+      "c023": "workshop",
+      "c024": "exhibition",
+      "c025": "event",
+      "c026": "event",
+      "c027": "book",
+      "c028": "event",
+      "c029": "event",
+      "c030": "workshop",
+      "c031": "workshop",
+      "c032": "workshop",
+      "c033": "workshop",
+      "c034": "book",
+      "c035": "book",
+      "c036": "workshop",
+      "c037": "book",
+      "c038": "exhibition",
+      "c039": "event",
+      "c040": "book",
+      "c041": "book",
+      "c042": "book",
+      "c043": "book",
+      "c044": "book",
+      "c045": "book",
+      "c046": "book",
+      "c047": "book",
+      "c048": "book",
+      "c049": "book",
+      "c050": "event",
+      "c051": "workshop",
+      "c052": "exhibition",
+      "c053": "exhibition",
+      "c054": "event",
+      "c055": "event",
+      "c056": "workshop",
+      "c057": "book",
+      "c058": "book",
+      "c059": "book",
+      "c060": "book",
+      "c061": "book",
+      "c062": "book",
+      "c063": "book",
+      "c064": "book",
+      "c065": "book",
+      "c066": "book",
+      "c067": "book",
+      "c068": "book",
+      "c069": "book",
+      "c070": "book",
+      "c071": "book",
+      "c072": "book",
+      "c073": "book",
+      "c074": "book",
+      "c075": "book",
+      "c076": "book",
+      "c077": "book",
+      "c078": "book",
+      "c079": "book",
+      "c080": "book",
+      "c081": "book",
+      "c082": "book",
+      "c083": "book",
+      "c084": "book"
+    },
+    "community": {
+      "community-04": "book",
+      "community-06": "book",
+      "community-07": "book",
+      "community-08": "book",
+      "community-09": "book",
+      "community-10": "book",
+      "community-11": "book",
+      "community-12": "book",
+      "community-14": "book",
+      "community-19": "book",
+      "community-20": "event",
+      "community-21": "exhibition",
+      "community-22": "book",
+      "community-23": "workshop",
+      "community-24": "workshop",
+      "community-25": "event",
+      "community-26": "book"
+    }
+  },
+  "books": {
+    "technology": {
+      "makersclub": {
+        "title": "Basiskennis informatica",
+        "year": 1978,
+        "isbn": "9014027249",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p801582881",
+          "title": "Basiskennis informatica",
+          "authors": [
+            "Stichting Het Nederlands Studiecentrum voor Informatica (Maarssenbroek)"
+          ],
+          "subjects": [
+            "Informatica"
+          ],
+          "responsibility": "Basiskennis informatica / Studiecentrum NOVI",
+          "isbn": "9014027249",
+          "year": 1978
+        }
+      },
+      "coderdojo": {
+        "title": "Budgettering : informatica en budgettering",
+        "year": 1984,
+        "isbn": "9060956710",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p843149221",
+          "title": "Budgettering : informatica en budgettering",
+          "authors": [
+            "John Hommes"
+          ],
+          "subjects": [
+            "budgettering",
+            "informatietechnologie"
+          ],
+          "responsibility": "Budgettering : informatica en budgettering / John Hommes, Ton Geraads",
+          "isbn": "9060956710",
+          "year": 1984
+        }
+      },
+      "digicafe": {
+        "title": "Chip ahoy : introduktie-kursus burgerinformatica",
+        "year": 1986,
+        "isbn": "906664026X",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p861194888",
+          "title": "Chip ahoy : introduktie-kursus burgerinformatica",
+          "authors": [
+            "Vormingswerk Jonge Volwassenen (Utrecht)"
+          ],
+          "subjects": [
+            "informatietechnologie"
+          ],
+          "responsibility": "Chip ahoy : introduktie-kursus burgerinformatica / [red. Irene Havermans ; foto's Rob Huibers]",
+          "isbn": "906664026X",
+          "year": 1986
+        }
+      },
+      "storytelling": {
+        "title": "Documentaire informatica : wegwijzer naar geautomatiseerde verlening van literatuurdiensten",
+        "year": 1983,
+        "isbn": "9060017927",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p823044327",
+          "title": "Documentaire informatica : wegwijzer naar geautomatiseerde verlening van literatuurdiensten",
+          "authors": [
+            "D.R.F. van Bremen"
+          ],
+          "subjects": [
+            "computertoepassingen",
+            "documentatie",
+            "informatietechnologie",
+            "Documentatie/informatie",
+            "Bibliotheekautomatisering"
+          ],
+          "responsibility": "Documentaire informatica : wegwijzer naar geautomatiseerde verlening van literatuurdiensten / D.R.F. van Bremen, L.M.C.J. Sicking",
+          "isbn": "9060017927",
+          "year": 1983
+        }
+      },
+      "ebooks": {
+        "title": "Een model voor juridische informatica",
+        "year": 1984,
+        "isbn": "9060407512",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p843146648",
+          "title": "Een model voor juridische informatica",
+          "authors": [
+            "Richard Victor de Mulder"
+          ],
+          "subjects": [
+            "rechtsinformatica",
+            "Rechtsinformatica"
+          ],
+          "responsibility": "Een model voor juridische informatica / Richard Victor De Mulder",
+          "isbn": "9060407512",
+          "year": 1984
+        }
+      },
+      "laser": {
+        "title": "Eindrapport gebruikersopleidingen : informaticagebruikers opleiden : hoe en waartoe?",
+        "year": 1982,
+        "isbn": "9070621029",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p82290523X",
+          "title": "Eindrapport gebruikersopleidingen : informaticagebruikers opleiden : hoe en waartoe?",
+          "authors": [
+            "Nederlands Genootschap voor Informatica. Werkgroep Gebruikersopleidingen"
+          ],
+          "subjects": [
+            "informatietechnologie",
+            "Informatica",
+            "Onderwijs"
+          ],
+          "responsibility": "Eindrapport gebruikersopleidingen : informaticagebruikers opleiden : hoe en waartoe? / afsluitend rapport van de Werkgroep Gebruikersopleidingen van de sektie Educatie",
+          "isbn": "9070621029",
+          "year": 1982
+        }
+      },
+      "hello-world": {
+        "title": "Hello Ruby : een avontuurlijk sprookje over programmeren",
+        "year": 2016,
+        "isbn": "9789057124624",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p401364143",
+          "title": "Hello Ruby : een avontuurlijk sprookje over programmeren",
+          "authors": [
+            "Linda Liukas"
+          ],
+          "subjects": [
+            "speelleervormen",
+            "Programmeren (computers)",
+            "Vaardigheden"
+          ],
+          "responsibility": "Hello Ruby : een avontuurlijk sprookje over programmeren / Linda Liukas ; vertaling [uit het Engels]: Ronald Schrijber ; redactioneel advies: Sjoerd Dirk Meijer",
+          "isbn": "9789057124624",
+          "year": 2016
+        }
+      },
+      "soldering": {
+        "title": "Het IBM-OMO-SCO-project : stand van zaken van het deelproject SCO in het voorjaar 1985 wat betreft het ontwikkelingswerk rekenen, taal en burgerinformatica met invoeringsmogelijkheden in de school",
+        "year": 1985,
+        "isbn": "9068130552",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p861365399",
+          "title": "Het IBM-OMO-SCO-project : stand van zaken van het deelproject SCO in het voorjaar 1985 wat betreft het ontwikkelingswerk rekenen, taal en burgerinformatica met invoeringsmogelijkheden in de school",
+          "authors": [
+            "Jan Timmer",
+            "Stichting Centrum voor Onderwijsonderzoek van de Universiteit van Amsterdam"
+          ],
+          "subjects": [
+            "computers in het onderwijs",
+            "informaticaonderwijs"
+          ],
+          "responsibility": "Het IBM-OMO-SCO-project : stand van zaken van het deelproject SCO in het voorjaar 1985 wat betreft het ontwikkelingswerk rekenen, taal en burgerinformatica met invoeringsmogelijkheden in de school / [door] Jan Timmer",
+          "isbn": "9068130552",
+          "year": 1985
+        }
+      },
+      "keyring": {
+        "title": "Ik ben : een spirituele reis om nieuwe levenservaringen te programmeren",
+        "year": 2020,
+        "isbn": "9787090335625",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p432606149",
+          "title": "Ik ben : een spirituele reis om nieuwe levenservaringen te programmeren",
+          "authors": [
+            "Angela Orlene van der Kooye"
+          ],
+          "subjects": [
+            "zelfkennis"
+          ],
+          "responsibility": "Ik ben : een spirituele reis om nieuwe levenservaringen te programmeren / door Angela. O. van der Kooye",
+          "isbn": "9787090335625",
+          "year": 2020
+        }
+      },
+      "makersplaats": {
+        "title": "Inleiding programmeren in Pascal",
+        "year": 1979,
+        "isbn": "9062330266",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p80109013X",
+          "title": "Inleiding programmeren in Pascal",
+          "authors": [
+            "Cornelius van de Wijgaart"
+          ],
+          "subjects": [
+            "PASCAL"
+          ],
+          "responsibility": "Inleiding programmeren in Pascal / C. van de Wijgaart",
+          "isbn": "9062330266",
+          "year": 1979
+        }
+      },
+      "draw-3d": {
+        "title": "Interviews burgerinformatica",
+        "year": 1985,
+        "isbn": "9032903934",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p861217942",
+          "title": "Interviews burgerinformatica",
+          "authors": [
+            "Douwe H. Woelinga",
+            "Stichting voor de Leerplanontwikkeling"
+          ],
+          "subjects": [
+            "informatietechnologie"
+          ],
+          "responsibility": "Interviews burgerinformatica / Douwe Woelinga, Gerrit Carleer",
+          "isbn": "9032903934",
+          "year": 1985
+        }
+      },
+      "code-screen": {
+        "title": "Introductiecursus informatica",
+        "year": 1984,
+        "isbn": "9035800656",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p842998063",
+          "title": "Introductiecursus informatica",
+          "authors": [],
+          "subjects": [
+            "informatietechnologie"
+          ],
+          "responsibility": "Introductiecursus informatica / H. Alblas",
+          "isbn": "9035800656",
+          "year": 1984
+        }
+      },
+      "build-together": {
+        "title": "JSP, Jackson struktureel programmeren : procedureboek",
+        "year": 1986,
+        "isbn": "9062332188",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p861291050",
+          "title": "JSP, Jackson struktureel programmeren : procedureboek",
+          "authors": [
+            "Henk Jansen"
+          ],
+          "subjects": [
+            "programmeren",
+            "Programmeren (computers)"
+          ],
+          "responsibility": "JSP, Jackson struktureel programmeren : procedureboek / Henk Jansen",
+          "isbn": "9062332188",
+          "year": 1986
+        }
+      },
+      "electronics": {
+        "title": "JSP, Jackson, struktureel, programmeren : uitwerkingenboek",
+        "year": 1984,
+        "isbn": "9062331416",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p841450072",
+          "title": "JSP, Jackson, struktureel, programmeren : uitwerkingenboek",
+          "authors": [
+            "Henk Jansen"
+          ],
+          "subjects": [
+            "programmeren",
+            "Programmeren (computers)"
+          ],
+          "responsibility": "JSP, Jackson, struktureel, programmeren : uitwerkingenboek / Henk Jansen",
+          "isbn": "9062331416",
+          "year": 1984
+        }
+      },
+      "language": {
+        "title": "Leren gestructureerd programmeren met BASIC",
+        "year": 1986,
+        "isbn": "9067160830",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p861192923",
+          "title": "Leren gestructureerd programmeren met BASIC",
+          "authors": [
+            "Henk Olivié"
+          ],
+          "subjects": [
+            "programmeren"
+          ],
+          "responsibility": "Leren gestructureerd programmeren met BASIC / Henk Olivié, Ludo Rossi, Pierre Schavey",
+          "isbn": "9067160830",
+          "year": 1986
+        }
+      },
+      "community": {
+        "title": "Leren programmeren met Pascal",
+        "year": 1984,
+        "isbn": "9020713035",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p841541469",
+          "title": "Leren programmeren met Pascal",
+          "authors": [
+            "Henk Olivié"
+          ],
+          "subjects": [
+            "PASCAL"
+          ],
+          "responsibility": "Leren programmeren met Pascal / H. Olivié, J. Paredaens",
+          "isbn": "9020713035",
+          "year": 1984
+        }
+      },
+      "art-workshop": {
+        "title": "Pascal : inleiding tot gestructureerd programmeren",
+        "year": 1982,
+        "isbn": "9020114735",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p82147944X",
+          "title": "Pascal : inleiding tot gestructureerd programmeren",
+          "authors": [
+            "William Findlay"
+          ],
+          "subjects": [
+            "PASCAL"
+          ],
+          "responsibility": "Pascal : inleiding tot gestructureerd programmeren / William Findlay en David A. Watt",
+          "isbn": "9020114735",
+          "year": 1982
+        }
+      },
+      "first-code": {
+        "title": "Programmeren : het ontwerpen van algoritmen met Pascal",
+        "year": 1984,
+        "isbn": "9062331386",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p84152274X",
+          "title": "Programmeren : het ontwerpen van algoritmen met Pascal",
+          "authors": [
+            "J.J. van Amstel"
+          ],
+          "subjects": [
+            "programmeren",
+            "PASCAL"
+          ],
+          "responsibility": "Programmeren : het ontwerpen van algoritmen met Pascal / J.J. van Amstel",
+          "isbn": "9062331386",
+          "year": 1984
+        }
+      },
+      "membership": {
+        "title": "Programmeren van de 6502",
+        "year": 1983,
+        "isbn": "3887451015",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p842891277",
+          "title": "Programmeren van de 6502",
+          "authors": [
+            "Rodnay Zaks"
+          ],
+          "subjects": [
+            "programmeren"
+          ],
+          "responsibility": "Programmeren van de 6502 / Rodnay Zaks ; [vert. uit het Engels door Hans Scholten]",
+          "isbn": "3887451015",
+          "year": 1983
+        }
+      },
+      "game-hour": {
+        "title": "Programmeren voor iedereen",
+        "year": 1985,
+        "isbn": "9020713434",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p843097590",
+          "title": "Programmeren voor iedereen",
+          "authors": [
+            "Jack Emmerichs",
+            "Expertrans (Zoetermeer)"
+          ],
+          "subjects": [
+            "programmeren"
+          ],
+          "responsibility": "Programmeren voor iedereen / Jack Emmerichs ; [vert. uit het Engels: Expertrans]",
+          "isbn": "9020713434",
+          "year": 1985
+        }
+      },
+      "sketch": {
+        "title": "Raspberry Pi programmeren met C",
+        "year": 2019,
+        "isbn": "9789053813027",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p423684361",
+          "title": "Raspberry Pi programmeren met C",
+          "authors": [
+            "Dirk Ghysels"
+          ],
+          "subjects": [
+            "microcomputers"
+          ],
+          "responsibility": "Raspberry Pi programmeren met C / Dirk Ghysels ; tekstredactie: Eric Bogers",
+          "isbn": "9789053813027",
+          "year": 2019
+        }
+      },
+      "read-aloud": {
+        "title": "Schoolbeschrijvingen burgerinformatica",
+        "year": 1984,
+        "isbn": "9032903063",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p852935587",
+          "title": "Schoolbeschrijvingen burgerinformatica",
+          "authors": [
+            "Stichting voor de Leerplanontwikkeling"
+          ],
+          "subjects": [
+            "informatietechnologie"
+          ],
+          "responsibility": "Schoolbeschrijvingen burgerinformatica / [red. Jim Bijlstra ... et al.]",
+          "isbn": "9032903063",
+          "year": 1984
+        }
+      },
+      "quiet-room": {
+        "title": "Basisboek informatica",
+        "year": 1986,
+        "isbn": "902071452X",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p86121739X",
+          "title": "Basisboek informatica",
+          "authors": [
+            "Jan Albertus van der Pool"
+          ],
+          "subjects": [],
+          "responsibility": "Basisboek informatica / J.A. van der Pool ; [cartoons Han van der Pool]",
+          "isbn": "902071452X",
+          "year": 1986
+        }
+      },
+      "family-make": {
+        "title": "Basiskennis wiskunde : publikatie van de Stichting het Nederlands Studiecentrum voor Informatica",
+        "year": 1977,
+        "isbn": "9014026447",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p801045576",
+          "title": "Basiskennis wiskunde : publikatie van de Stichting het Nederlands Studiecentrum voor Informatica",
+          "authors": [
+            "F.S. Wijmans"
+          ],
+          "subjects": [],
+          "responsibility": "Basiskennis wiskunde : publikatie van de Stichting het Nederlands Studiecentrum voor Informatica / F.S. Wijmans",
+          "isbn": "9014026447",
+          "year": 1977
+        }
+      }
+    },
+    "languages": {
+      "lang-01": {
+        "title": "\"De Aristarch van 't Y\" : de 'grammatica' uit Balthazar Huydecopers Proeve van taal- en dichtkunde (1730)",
+        "year": 1998,
+        "isbn": "9042300361",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393465098",
+          "title": "\"De Aristarch van 't Y\" : de 'grammatica' uit Balthazar Huydecopers Proeve van taal- en dichtkunde (1730)",
+          "authors": [
+            "Rolandus Johannes Godefridus de Bonth"
+          ],
+          "subjects": [
+            "Nederlandse taalkunde",
+            "Nederlandse letterkunde ; 17e-18e eeuw",
+            "Grammatica",
+            "Nederlands",
+            "Proeve van taal- en dichtkunde in vrijmoedige aanmerkingen op Vondels vertaalde herscheppingen van Ovidius (Huydecoper)",
+            "1700-1750"
+          ],
+          "responsibility": "\"De Aristarch van 't Y\" : de 'grammatica' uit Balthazar Huydecopers Proeve van taal- en dichtkunde (1730) / Rolandus Johannes Godefridus de Bonth",
+          "isbn": "9042300361",
+          "year": 1998
+        }
+      },
+      "lang-02": {
+        "title": "Chronologisch woordenboek : de ouderdom en herkomst van onze woorden en betekenissen",
+        "year": 2001,
+        "isbn": "9020420453",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394973836",
+          "title": "Chronologisch woordenboek : de ouderdom en herkomst van onze woorden en betekenissen",
+          "authors": [
+            "Nicoline van der Sijs"
+          ],
+          "subjects": [
+            "etymologie",
+            "Nederlandse taalkunde",
+            "Etymologie",
+            "Nederlands"
+          ],
+          "responsibility": "Chronologisch woordenboek : de ouderdom en herkomst van onze woorden en betekenissen / Nicoline van der Sijs",
+          "isbn": "9020420453",
+          "year": 2001
+        }
+      },
+      "lang-03": {
+        "title": "Historische grammatica van het Nederlands",
+        "year": 1987,
+        "isbn": "9067652687",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393465322",
+          "title": "Historische grammatica van het Nederlands",
+          "authors": [
+            "Cornelis van Bree"
+          ],
+          "subjects": [
+            "historische taalwetenschap",
+            "Historische grammatica",
+            "Nederlands",
+            "Historische grammatica's"
+          ],
+          "responsibility": "Historische grammatica van het Nederlands / C. van Bree",
+          "isbn": "9067652687",
+          "year": 1987
+        }
+      },
+      "lang-04": {
+        "title": "Hoe maak ik een dialectwoordenboek? : een handleiding voor Limburgers en anderen die dialectwoorden willen spellen, verzamelen en beschrijven",
+        "year": 1995,
+        "isbn": "2870210558",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394223780",
+          "title": "Hoe maak ik een dialectwoordenboek? : een handleiding voor Limburgers en anderen die dialectwoorden willen spellen, verzamelen en beschrijven",
+          "authors": [],
+          "subjects": [
+            "Dialecten",
+            "Lexicografie"
+          ],
+          "responsibility": "Hoe maak ik een dialectwoordenboek? : een handleiding voor Limburgers en anderen die dialectwoorden willen spellen, verzamelen en beschrijven / José Cajot (ed.)",
+          "isbn": "2870210558",
+          "year": 1995
+        }
+      },
+      "lang-05": {
+        "title": "Homo-erotisch woordenboek",
+        "year": 1988,
+        "isbn": "9060052668",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393477932",
+          "title": "Homo-erotisch woordenboek",
+          "authors": [
+            "Johan Arendo Sjouke Joustra"
+          ],
+          "subjects": [
+            "homoseksualiteit",
+            "Homoseksuelen",
+            "Slang (taal)",
+            "Varia"
+          ],
+          "responsibility": "Homo-erotisch woordenboek / samengest. door Arendo Joustra",
+          "isbn": "9060052668",
+          "year": 1988
+        }
+      },
+      "lang-06": {
+        "title": "Kaars en bril: de oudste Nederlandse grammatica",
+        "year": 1985,
+        "isbn": "907053407X",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393474968",
+          "title": "Kaars en bril: de oudste Nederlandse grammatica",
+          "authors": [
+            "Karel Johan Stephan Bostoen",
+            "Koninklijk Zeeuwsch Genootschap der Wetenschappen"
+          ],
+          "subjects": [
+            "Nederlandse taalkunde",
+            "Studies over grammatica's"
+          ],
+          "responsibility": "Kaars en bril: de oudste Nederlandse grammatica / K. Bostoen",
+          "isbn": "907053407X",
+          "year": 1985
+        }
+      },
+      "lang-07": {
+        "title": "Kleine grammatica van de waanzin",
+        "year": 1977,
+        "isbn": "9060878876",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393468887",
+          "title": "Kleine grammatica van de waanzin",
+          "authors": [
+            "A.J. Vervoorn"
+          ],
+          "subjects": [
+            "Vermakelijke grammatica's"
+          ],
+          "responsibility": "Kleine grammatica van de waanzin / A.J. Vervoorn ; gevolgd door Richtlijnen voor het schrijven van onverteerbare verslagen door O. Rademaker ; [ills: Peter van Hugten]",
+          "isbn": "9060878876",
+          "year": 1977
+        }
+      },
+      "lang-08": {
+        "title": "Letterkonst : het klassieke grammaticamodel en de oudste Nederlandse grammatica's",
+        "year": 1991,
+        "isbn": "9053830324",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393467864",
+          "title": "Letterkonst : het klassieke grammaticamodel en de oudste Nederlandse grammatica's",
+          "authors": [
+            "Elise Ruijsendaal"
+          ],
+          "subjects": [
+            "Nederlandse grammatica",
+            "Historische grammatica",
+            "Nederlands",
+            "Spraakkunst",
+            "Studies over grammatica's"
+          ],
+          "responsibility": "Letterkonst : het klassieke grammaticamodel en de oudste Nederlandse grammatica's / Elise Ruijsendaal",
+          "isbn": "9053830324",
+          "year": 1991
+        }
+      },
+      "lang-09": {
+        "title": "Nederlandse grammatica",
+        "year": 1973,
+        "isbn": "9001869971",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393481972",
+          "title": "Nederlandse grammatica",
+          "authors": [
+            "Maarten Cornelis van den Toorn"
+          ],
+          "subjects": [
+            "Nederlands",
+            "Algemene werken en grammatica's"
+          ],
+          "responsibility": "Nederlandse grammatica / M.C. van den Toorn",
+          "isbn": "9001869971",
+          "year": 1973
+        }
+      },
+      "lang-11": {
+        "title": "Op weg naar W(E)TEN : een nieuw wetenschappelijk woordenboek van het twintigste- en eenentwintigste-eeuws Nederlands",
+        "year": 1997,
+        "isbn": "9012085462",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393481662",
+          "title": "Op weg naar W(E)TEN : een nieuw wetenschappelijk woordenboek van het twintigste- en eenentwintigste-eeuws Nederlands",
+          "authors": [
+            "Petrus Gijsbertus Jacobus van Sterkenburg"
+          ],
+          "subjects": [
+            "Nederlandse taalkunde",
+            "Lexicologie",
+            "Neerlandistiek",
+            "1900-2000",
+            "2000-2100"
+          ],
+          "responsibility": "Op weg naar W(E)TEN : een nieuw wetenschappelijk woordenboek van het twintigste- en eenentwintigste-eeuws Nederlands / P.G.J. van Sterkenburg",
+          "isbn": "9012085462",
+          "year": 1997
+        }
+      },
+      "lang-12": {
+        "title": "Oude zinnen : grammaticale analyse van het Nederlands tussen 1200-1700",
+        "year": 1992,
+        "isbn": "9068904132",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p411883305",
+          "title": "Oude zinnen : grammaticale analyse van het Nederlands tussen 1200-1700",
+          "authors": [],
+          "subjects": [
+            "Nederlandse grammatica",
+            "Grammatica",
+            "Nederlands",
+            "Historische grammatica's",
+            "Middelnederlands"
+          ],
+          "responsibility": "Oude zinnen : grammaticale analyse van het Nederlands tussen 1200-1700 / Frank van Gestel ... [et al.]",
+          "isbn": "9068904132",
+          "year": 1992
+        }
+      },
+      "lang-14": {
+        "title": "Spreekwoordenboek der Nederlandse taal",
+        "year": 1990,
+        "isbn": "9072540166",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394962117",
+          "title": "Spreekwoordenboek der Nederlandse taal",
+          "authors": [
+            "Pieter Jacob Harrebomée"
+          ],
+          "subjects": [
+            "spreekwoorden",
+            "Gezegdes",
+            "Nederlands",
+            "Spreekwoorden"
+          ],
+          "responsibility": "Spreekwoordenboek der Nederlandse taal / P.J. Harrebomée",
+          "isbn": "9072540166",
+          "year": 1990
+        }
+      },
+      "lang-15": {
+        "title": "Van Dale basiswoordenboek Nederlands",
+        "year": 2016,
+        "isbn": "9789460772887",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p398140839",
+          "title": "Van Dale basiswoordenboek Nederlands",
+          "authors": [
+            "M.E. Verburg"
+          ],
+          "subjects": [
+            "Nederlandse taalkunde"
+          ],
+          "responsibility": "Van Dale basiswoordenboek Nederlands / door Marja Verburg en Monique Huijgen ; illustraties Roger Klaassen",
+          "isbn": "9789460772887",
+          "year": 2016
+        }
+      },
+      "lang-16": {
+        "title": "Van Dale junior spreekwoordenboek : wat betekenen onze spreekwoorden?",
+        "year": 2016,
+        "isbn": "9789460772979",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p398140812",
+          "title": "Van Dale junior spreekwoordenboek : wat betekenen onze spreekwoorden?",
+          "authors": [
+            "Wim Daniëls"
+          ],
+          "subjects": [
+            "spreekwoorden"
+          ],
+          "responsibility": "Van Dale junior spreekwoordenboek : wat betekenen onze spreekwoorden? / geschreven door Wim Daniëls ; getekend door Roger Klaassen",
+          "isbn": "9789460772979",
+          "year": 2016
+        }
+      },
+      "lang-17": {
+        "title": "Van Dale juniorwoordenboek Nederlands",
+        "year": 2016,
+        "isbn": "9789460772863",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p398140820",
+          "title": "Van Dale juniorwoordenboek Nederlands",
+          "authors": [
+            "M.E. Verburg"
+          ],
+          "subjects": [
+            "Nederlandse taalkunde"
+          ],
+          "responsibility": "Van Dale juniorwoordenboek Nederlands / door Marja Verburg en Monique Huijgen ; illustraties Ed Boelaarts, Annemiek Borsboom, Ruud Bruijn, Rick de Haas, ivan & ilia illustraties, Gertie Jaquet, Guus Kool, Nicole Rutten, Marjolein Selles",
+          "isbn": "9789460772863",
+          "year": 2016
+        }
+      },
+      "lang-36": {
+        "title": "Van Dale pocketwoordenboek Duits-Nederlands",
+        "year": 2016,
+        "isbn": "9789460773044",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p398183236",
+          "title": "Van Dale pocketwoordenboek Duits-Nederlands",
+          "authors": [],
+          "subjects": [
+            "Duitse taalkunde"
+          ],
+          "responsibility": "Van Dale pocketwoordenboek Duits-Nederlands / onder redactie van J.V. Zambon ; projectleiding: María Camarasa",
+          "isbn": "9789460773044",
+          "year": 2016
+        }
+      },
+      "lang-38": {
+        "title": "Van Dale pocketwoordenboek Nederlands",
+        "year": 2016,
+        "isbn": "9789460772986",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p398183252",
+          "title": "Van Dale pocketwoordenboek Nederlands",
+          "authors": [],
+          "subjects": [
+            "Nederlandse taalkunde",
+            "Nederlands",
+            "Woordenboeken (vorm)",
+            "Taalverwerving"
+          ],
+          "responsibility": "Van Dale pocketwoordenboek Nederlands / onder redactie van Theo de Boer ; m.m.v. Dirk Glandorf ; projectleiding: María Camarasa",
+          "isbn": "9789460772986",
+          "year": 2016
+        }
+      },
+      "lang-39": {
+        "title": "Van Dale pocketwoordenboek Nederlands-Duits",
+        "year": 2016,
+        "isbn": "9789460773037",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p398183228",
+          "title": "Van Dale pocketwoordenboek Nederlands-Duits",
+          "authors": [],
+          "subjects": [
+            "Duitse taalkunde"
+          ],
+          "responsibility": "Van Dale pocketwoordenboek Nederlands-Duits / onder redactie van J.V. Zambon ; projectleiding: María Camarasa",
+          "isbn": "9789460773037",
+          "year": 2016
+        }
+      },
+      "lang-41": {
+        "title": "Van Dale Pocketwoordenboek Nederlands-Engels",
+        "year": 2016,
+        "isbn": "9789460772993",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p398183260",
+          "title": "Van Dale Pocketwoordenboek Nederlands-Engels",
+          "authors": [],
+          "subjects": [
+            "Engelse taalkunde"
+          ],
+          "responsibility": "Van Dale Pocketwoordenboek Nederlands-Engels / projectleiding: María Camarasa",
+          "isbn": "9789460772993",
+          "year": 2016
+        }
+      },
+      "lang-42": {
+        "title": "Van Dale Pocketwoordenboek Nederlands-Frans",
+        "year": 2016,
+        "isbn": "9789460773013",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p398183279",
+          "title": "Van Dale Pocketwoordenboek Nederlands-Frans",
+          "authors": [],
+          "subjects": [
+            "Franse taalkunde"
+          ],
+          "responsibility": "Van Dale Pocketwoordenboek Nederlands-Frans / projectleiding: María Camarasa",
+          "isbn": "9789460773013",
+          "year": 2016
+        }
+      }
+    },
+    "history": {
+      "c001": {
+        "title": "Citaten uit het boek der natuur : opstellen over Nederlandse wetenschapsgeschiedenis",
+        "year": 1998,
+        "isbn": "9035119398",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393345963",
+          "title": "Citaten uit het boek der natuur : opstellen over Nederlandse wetenschapsgeschiedenis",
+          "authors": [
+            "Klaas van Berkel"
+          ],
+          "subjects": [
+            "natuurwetenschappen",
+            "Nederland ; geschiedenis",
+            "Natuurwetenschappen"
+          ],
+          "responsibility": "Citaten uit het boek der natuur : opstellen over Nederlandse wetenschapsgeschiedenis / Klaas van Berkel",
+          "isbn": "9035119398",
+          "year": 1998
+        }
+      },
+      "c004": {
+        "title": "De Bataafse hut : verschuivingen in het beeld van de geschiedenis (1750-1850)",
+        "year": 1990,
+        "isbn": "9029098791",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393472299",
+          "title": "De Bataafse hut : verschuivingen in het beeld van de geschiedenis (1750-1850)",
+          "authors": [
+            "Auke van der Woud"
+          ],
+          "subjects": [
+            "geschiedwetenschap",
+            "Geschiedbeschouwing",
+            "1750-1800",
+            "1800-1850"
+          ],
+          "responsibility": "De Bataafse hut : verschuivingen in het beeld van de geschiedenis (1750-1850) / Auke van der Woud",
+          "isbn": "9029098791",
+          "year": 1990
+        }
+      },
+      "c005": {
+        "title": "De cirkel : hommage aan Marie Hertzdahl-Bloemgarten : een familiegeschiedenis",
+        "year": 2011,
+        "isbn": "9789077490006",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393467651",
+          "title": "De cirkel : hommage aan Marie Hertzdahl-Bloemgarten : een familiegeschiedenis",
+          "authors": [
+            "Marja H. Geradts-Pinckaers"
+          ],
+          "subjects": [
+            "jodenvervolging"
+          ],
+          "responsibility": "De cirkel : hommage aan Marie Hertzdahl-Bloemgarten : een familiegeschiedenis / Marja Pinckaers ; [red.: Mirthe Smeets ... et al.]",
+          "isbn": "9789077490006",
+          "year": 2011
+        }
+      },
+      "c006": {
+        "title": "De eindeloze jaren zestig : geschiedenis van een generatieconflict",
+        "year": 1995,
+        "isbn": "9029534710",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393472035",
+          "title": "De eindeloze jaren zestig : geschiedenis van een generatieconflict",
+          "authors": [
+            "Johannes Antonius Righart"
+          ],
+          "subjects": [
+            "Nederland ; geschiedenis",
+            "Generatieconflict",
+            "Subcultuur",
+            "1960-1970",
+            "Sociale verandering"
+          ],
+          "responsibility": "De eindeloze jaren zestig : geschiedenis van een generatieconflict / Hans Righart",
+          "isbn": "9029534710",
+          "year": 1995
+        }
+      },
+      "c007": {
+        "title": "De Gids sinds 1837 : de geschiedenis van een algemeen-cultureel en literair tijdschrift",
+        "year": 1987,
+        "isbn": "9023471326",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394958284",
+          "title": "De Gids sinds 1837 : de geschiedenis van een algemeen-cultureel en literair tijdschrift",
+          "authors": [
+            "Stichting Nederlands Letterkundig Museum en Documentatiecentrum ('s-Gravenhage)"
+          ],
+          "subjects": [
+            "De Gids (tijdschrift)",
+            "Nederland"
+          ],
+          "responsibility": "De Gids sinds 1837 : de geschiedenis van een algemeen-cultureel en literair tijdschrift / door Remieg Aerts ... [et al.] ; met een keuze uit de poëzie door Wiel Kusters ; red. ill. en bijschriften Arie Pos",
+          "isbn": "9023471326",
+          "year": 1987
+        }
+      },
+      "c008": {
+        "title": "De Oude Kerk te Amsterdam : bouwgeschiedenis en restauratie",
+        "year": 2004,
+        "isbn": "904008680X",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393471705",
+          "title": "De Oude Kerk te Amsterdam : bouwgeschiedenis en restauratie",
+          "authors": [
+            "Rijksdienst voor de Monumentenzorg (Zeist)",
+            "Herman Janse"
+          ],
+          "subjects": [
+            "kerkgebouwen",
+            "Amsterdam",
+            "bouwkunst ; geschiedenis",
+            "Kerkgebouwen",
+            "Oude Kerk (Amsterdam)"
+          ],
+          "responsibility": "De Oude Kerk te Amsterdam : bouwgeschiedenis en restauratie / H. Janse",
+          "isbn": "904008680X",
+          "year": 2004
+        }
+      },
+      "c009": {
+        "title": "De toga van Fruin : denken over geschiedenis in Nederland sinds 1860",
+        "year": 1990,
+        "isbn": "9028415602",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393468615",
+          "title": "De toga van Fruin : denken over geschiedenis in Nederland sinds 1860",
+          "authors": [
+            "Johan Tollebeek"
+          ],
+          "subjects": [
+            "geschiedschrijving",
+            "Geschiedfilosofie",
+            "Geschiedschrijving",
+            "1850-1900",
+            "1900-2000",
+            "Algemeen en verscheidene geschiedschrijvers te zamen"
+          ],
+          "responsibility": "De toga van Fruin : denken over geschiedenis in Nederland sinds 1860 / Jo Tollebeek",
+          "isbn": "9028415602",
+          "year": 1990
+        }
+      },
+      "c010": {
+        "title": "Eten door de eeuwen : de geschiedenis van de culinaire cultuur",
+        "year": 1989,
+        "isbn": "9024645476",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393465128",
+          "title": "Eten door de eeuwen : de geschiedenis van de culinaire cultuur",
+          "authors": [
+            "Willy Johanna Born"
+          ],
+          "subjects": [
+            "cultuurgeschiedenis",
+            "kookkunst",
+            "Levensmiddelen",
+            "Algemeen",
+            "Volkscultuur"
+          ],
+          "responsibility": "Eten door de eeuwen : de geschiedenis van de culinaire cultuur / Wina Born",
+          "isbn": "9024645476",
+          "year": 1989
+        }
+      },
+      "c011": {
+        "title": "Geen letterheren : uit de voorgeschiedenis van de vijftigers",
+        "year": 1987,
+        "isbn": "9029038144",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393465926",
+          "title": "Geen letterheren : uit de voorgeschiedenis van de vijftigers",
+          "authors": [
+            "Joannes Gommert Elburg"
+          ],
+          "subjects": [
+            "literaire kritiek",
+            "Nederlandse letterkunde ; 20e eeuw",
+            "Nederland, België, Luxemburg",
+            "Verhandelingen over Nederlandse schrijvers",
+            "Vijftigers (dichters)"
+          ],
+          "responsibility": "Geen letterheren : uit de voorgeschiedenis van de vijftigers / Jan G. Elburg",
+          "isbn": "9029038144",
+          "year": 1987
+        }
+      },
+      "c012": {
+        "title": "Geschiedenis van de literatuur in Nederland, 1885-1985",
+        "year": 1999,
+        "isbn": "902950014X",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393471373",
+          "title": "Geschiedenis van de literatuur in Nederland, 1885-1985",
+          "authors": [
+            "Anthonie Gerrit Hendrik Anbeek"
+          ],
+          "subjects": [
+            "Nederlandse letterkunde ; 19e eeuw",
+            "Nederlandse letterkunde ; 20e eeuw",
+            "Bellettrie",
+            "Nederlands"
+          ],
+          "responsibility": "Geschiedenis van de literatuur in Nederland, 1885-1985 / Ton Anbeek",
+          "isbn": "902950014X",
+          "year": 1999
+        }
+      },
+      "c013": {
+        "title": "Geschiedenis van de Nederlandse taalkunde",
+        "year": 1977,
+        "isbn": "9020805835",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394977572",
+          "title": "Geschiedenis van de Nederlandse taalkunde",
+          "authors": [],
+          "subjects": [
+            "Nederlands",
+            "Geschiedenis van de taalstudie"
+          ],
+          "responsibility": "Geschiedenis van de Nederlandse taalkunde / onder red. van D.M. Bakker en G.R.W. Dibbets",
+          "isbn": "9020805835",
+          "year": 1977
+        }
+      },
+      "c014": {
+        "title": "Geschiedenis van de school in Nederland vanaf de middeleeuwen tot aan de huidige tijd",
+        "year": 1987,
+        "isbn": "9023222601",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394956664",
+          "title": "Geschiedenis van de school in Nederland vanaf de middeleeuwen tot aan de huidige tijd",
+          "authors": [
+            "Petrus Theodorus Franciscus Maria Boekholt"
+          ],
+          "subjects": [
+            "onderwijs",
+            "Onderwijs",
+            "Geschiedenis; algemene gidsen en beschrijvingen",
+            "Algemeen",
+            "Geschiedenis, algemene gidsen en beschrijvingen",
+            "Onderwijsstelsels"
+          ],
+          "responsibility": "Geschiedenis van de school in Nederland vanaf de middeleeuwen tot aan de huidige tijd / P.Th.F.M. Boekholt, E.P. de Booy",
+          "isbn": "9023222601",
+          "year": 1987
+        }
+      },
+      "c015": {
+        "title": "Geschiedenis van de wiskunde",
+        "year": 1990,
+        "isbn": "9027422109",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393468410",
+          "title": "Geschiedenis van de wiskunde",
+          "authors": [
+            "Dirk Jan Struik"
+          ],
+          "subjects": [
+            "wiskunde",
+            "Wiskunde",
+            "Algemeen"
+          ],
+          "responsibility": "Geschiedenis van de wiskunde / D.J. Struik",
+          "isbn": "9027422109",
+          "year": 1990
+        }
+      },
+      "c016": {
+        "title": "Gevangen in de tijd : over generaties en hun geschiedenis",
+        "year": 2002,
+        "isbn": "9053528326",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393341925",
+          "title": "Gevangen in de tijd : over generaties en hun geschiedenis",
+          "authors": [
+            "Jacobus Adrianus Antonius van Doorn"
+          ],
+          "subjects": [
+            "sociale veranderingen",
+            "20e eeuw",
+            "cultuursociologie",
+            "Beeldvorming",
+            "Leeftijdsgroepen",
+            "1900-2000",
+            "2000-2010",
+            "Sociale aspecten"
+          ],
+          "responsibility": "Gevangen in de tijd : over generaties en hun geschiedenis / J.A.A. van Doorn",
+          "isbn": "9053528326",
+          "year": 2002
+        }
+      },
+      "c017": {
+        "title": "Helden van het vaderland : onze geschiedenis in 19de-eeuwse taferelen verbeeld : de historische galerij van Jacob de Vos Jacobszoon 1850-1863",
+        "year": 1991,
+        "isbn": "9068810219",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393465454",
+          "title": "Helden van het vaderland : onze geschiedenis in 19de-eeuwse taferelen verbeeld : de historische galerij van Jacob de Vos Jacobszoon 1850-1863",
+          "authors": [
+            "Amsterdams Historisch Museum"
+          ],
+          "subjects": [
+            "Nederland ; geschiedenis",
+            "schilderkunst",
+            "Historieschilderkunst",
+            "1850-1860",
+            "1860-1870",
+            "Nederland",
+            "Amsterdam",
+            "Motieven, iconografie",
+            "Algemeen",
+            "Particuliere verzamelingen"
+          ],
+          "responsibility": "Helden van het vaderland : onze geschiedenis in 19de-eeuwse taferelen verbeeld : de historische galerij van Jacob de Vos Jacobszoon 1850-1863 / red.: Dedalo Carasso",
+          "isbn": "9068810219",
+          "year": 1991
+        }
+      },
+      "c018": {
+        "title": "In het voetspoor van Stevin : geschiedenis van de natuurwetenschap in Nederland 1580-1940",
+        "year": 1985,
+        "isbn": "9060096398",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393340201",
+          "title": "In het voetspoor van Stevin : geschiedenis van de natuurwetenschap in Nederland 1580-1940",
+          "authors": [
+            "Klaas van Berkel"
+          ],
+          "subjects": [
+            "natuurwetenschappen",
+            "Natuurwetenschappen",
+            "1550-1600",
+            "1600-1700",
+            "1700-1800",
+            "1800-1900",
+            "1900-1950",
+            "Nieuwe tijd"
+          ],
+          "responsibility": "In het voetspoor van Stevin : geschiedenis van de natuurwetenschap in Nederland 1580-1940 / K. van Berkel",
+          "isbn": "9060096398",
+          "year": 1985
+        }
+      },
+      "c021": {
+        "title": "Lust en leering : geschiedenis van het Nederlandse kinderboek in de negentiende eeuw",
+        "year": 2001,
+        "isbn": "9040095299",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p424116782",
+          "title": "Lust en leering : geschiedenis van het Nederlandse kinderboek in de negentiende eeuw",
+          "authors": [
+            "Petrus Jacobus Adrianus Maria Buijnsters"
+          ],
+          "subjects": [
+            "kinderboek",
+            "Jeugdliteratuur",
+            "Nederlands"
+          ],
+          "responsibility": "Lust en leering : geschiedenis van het Nederlandse kinderboek in de negentiende eeuw / door P.J. Buijnsters en L. Buijnsters-Smets",
+          "isbn": "9040095299",
+          "year": 2001
+        }
+      },
+      "c022": {
+        "title": "Middelnederlandse handschriften uit Europese en Amerikaanse bibliotheken : tentoonstelling ter gelegenheid van het honderdjarig bestaan van de Koninklijke Zuidnederlandse Maatschappij voor Taal- en Letterkunde en Geschiedenis, Brussel, Koninklijke Bibliotheek Albert I, 24 okt.-24 dec. 1970 : catalogus",
+        "year": 1972,
+        "isbn": "9004034269",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393476278",
+          "title": "Middelnederlandse handschriften uit Europese en Amerikaanse bibliotheken : tentoonstelling ter gelegenheid van het honderdjarig bestaan van de Koninklijke Zuidnederlandse Maatschappij voor Taal- en Letterkunde en Geschiedenis, Brussel, Koninklijke Bibliotheek Albert I, 24 okt.-24 dec. 1970 : catalogus",
+          "authors": [
+            "Jan Paul Albert Deschamps"
+          ],
+          "subjects": [
+            "Nederlandse handschriften",
+            "Tentoonstellingen",
+            "Algemeen, bibliografieën van catalogi"
+          ],
+          "responsibility": "Middelnederlandse handschriften uit Europese en Amerikaanse bibliotheken : tentoonstelling ter gelegenheid van het honderdjarig bestaan van de Koninklijke Zuidnederlandse Maatschappij voor Taal- en Letterkunde en Geschiedenis, Brussel, Koninklijke Bibliotheek Albert I, 24 okt.-24 dec. 1970 : catalogus / door J. Deschamps",
+          "isbn": "9004034269",
+          "year": 1972
+        }
+      },
+      "c027": {
+        "title": "Op het voetspoor van de dichter : de ontstaansgeschiedenis van J.H. Leopolds \"Naast ons, naast ons, achter het riet\"",
+        "year": 1980,
+        "isbn": "9025355374",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393468291",
+          "title": "Op het voetspoor van de dichter : de ontstaansgeschiedenis van J.H. Leopolds \"Naast ons, naast ons, achter het riet\"",
+          "authors": [
+            "August Lammert Sötemann"
+          ],
+          "subjects": [
+            "1900-2000",
+            "Afzonderlijke schrijvers",
+            "Ontstaansgeschiedenis",
+            "Naast ons, naast ons, achter het riet (Leopold)"
+          ],
+          "responsibility": "Op het voetspoor van de dichter : de ontstaansgeschiedenis van J.H. Leopolds \"Naast ons, naast ons, achter het riet\" / A.L. Sötemann",
+          "isbn": "9025355374",
+          "year": 1980
+        }
+      },
+      "c034": {
+        "title": "Open brief aan P. L. Tak : de geschiedenis van de Pijpelijntjes-affaire",
+        "year": 1982,
+        "isbn": "9065211403",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393477096",
+          "title": "Open brief aan P. L. Tak : de geschiedenis van de Pijpelijntjes-affaire",
+          "authors": [
+            "Jacob Israël de Haan"
+          ],
+          "subjects": [
+            "Socialisme",
+            "1900-1950",
+            "Afzonderlijke schrijvers"
+          ],
+          "responsibility": "Open brief aan P. L. Tak : de geschiedenis van de Pijpelijntjes-affaire / Jacob Israël de Haan ; [verz.] door Rob Delvigne en Leo Ross",
+          "isbn": "9065211403",
+          "year": 1982
+        }
+      },
+      "c035": {
+        "title": "Politieke theorie en geschiedenis : verspreide opstellen en voordrachten : aangeboden aan de schrijver bij zijn aftreden als hoogleraar aan de Rijksuniversiteit Groningen",
+        "year": 1987,
+        "isbn": "9035104404",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393466868",
+          "title": "Politieke theorie en geschiedenis : verspreide opstellen en voordrachten : aangeboden aan de schrijver bij zijn aftreden als hoogleraar aan de Rijksuniversiteit Groningen",
+          "authors": [
+            "Ernst Heinrich Kossmann"
+          ],
+          "subjects": [
+            "politicologie",
+            "Geschiedenis",
+            "Verhouding geschiedwetenschap tot andere wetenschappen",
+            "Van één schrijver",
+            "Politieke theorie"
+          ],
+          "responsibility": "Politieke theorie en geschiedenis : verspreide opstellen en voordrachten : aangeboden aan de schrijver bij zijn aftreden als hoogleraar aan de Rijksuniversiteit Groningen / E.H. Kossmann",
+          "isbn": "9035104404",
+          "year": 1987
+        }
+      },
+      "c037": {
+        "title": "Provo : de geschiedenis van de provotarische beweging 1965-1967",
+        "year": 1985,
+        "isbn": "9029016183",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393342018",
+          "title": "Provo : de geschiedenis van de provotarische beweging 1965-1967",
+          "authors": [
+            "Roeland Hugo Gerrit van Duyn"
+          ],
+          "subjects": [
+            "provo",
+            "Anarchisme",
+            "1960-1970",
+            "Jeugd",
+            "Provo"
+          ],
+          "responsibility": "Provo : de geschiedenis van de provotarische beweging 1965-1967 / tekst en samenst. Roel van Duijn ; foto's Cor Jaring",
+          "isbn": "9029016183",
+          "year": 1985
+        }
+      },
+      "c040": {
+        "title": "Weg tot het Westen : het Nederlands voor Indië, 1600-1950 : een taalpolitieke geschiedenis",
+        "year": 1993,
+        "isbn": "9067180637",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393466167",
+          "title": "Weg tot het Westen : het Nederlands voor Indië, 1600-1950 : een taalpolitieke geschiedenis",
+          "authors": [
+            "Cornelis Roelof Groeneboer",
+            "Koninklijk Instituut voor Taal-, Land- en Volkenkunde (Leiden)"
+          ],
+          "subjects": [
+            "Indonesië ; geschiedenis",
+            "Nederlandse taalkunde",
+            "Nederlands",
+            "16e tot 20e eeuw",
+            "Nederlands buiten Nederland",
+            "Taalpolitiek"
+          ],
+          "responsibility": "Weg tot het Westen : het Nederlands voor Indië, 1600-1950 : een taalpolitieke geschiedenis / Kees Groeneboer",
+          "isbn": "9067180637",
+          "year": 1993
+        }
+      },
+      "c041": {
+        "title": "De schaamte voorbij : een persoonlijke geschiedenis",
+        "year": 1976,
+        "isbn": "9060123301",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393467236",
+          "title": "De schaamte voorbij : een persoonlijke geschiedenis",
+          "authors": [
+            "Anja Henriëtte Meulenbelt"
+          ],
+          "subjects": [],
+          "responsibility": "De schaamte voorbij : een persoonlijke geschiedenis / Anja Meulenbelt",
+          "isbn": "9060123301",
+          "year": 1976
+        }
+      },
+      "c042": {
+        "title": "Geschiedenis van Suriname",
+        "year": 1970,
+        "isbn": "9060330919",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394978544",
+          "title": "Geschiedenis van Suriname",
+          "authors": [
+            "Julien Wolbers"
+          ],
+          "subjects": [],
+          "responsibility": "Geschiedenis van Suriname / J. Wolbers",
+          "isbn": "9060330919",
+          "year": 1970
+        }
+      },
+      "c043": {
+        "title": "5 jongens =+ 5 olifanten : een fantastische geschiedenis",
+        "year": 1964,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p39316859X",
+          "title": "5 jongens =+ 5 olifanten : een fantastische geschiedenis",
+          "authors": [
+            "Jiří Trnka"
+          ],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "5 jongens =+ 5 olifanten : een fantastische geschiedenis / [verteld en getekend door] Jir̆í Trnka ; [vertaling uit het Tsjechisch van Lidi Luursema ; boekverzorging van Lumír Ševc̆ík]",
+          "year": 1964
+        }
+      },
+      "c044": {
+        "title": "Adriaan en Olivier : de ware geschiedenis van een straatarme maar beschaafde tweeling van redelijk goede familie",
+        "year": 1939,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393477762",
+          "title": "Adriaan en Olivier : de ware geschiedenis van een straatarme maar beschaafde tweeling van redelijk goede familie",
+          "authors": [
+            "Leonhard Huizinga"
+          ],
+          "subjects": [
+            "Proza 1880-heden"
+          ],
+          "responsibility": "Adriaan en Olivier : de ware geschiedenis van een straatarme maar beschaafde tweeling van redelijk goede familie / door Leonhard Huizinga",
+          "year": 1939
+        }
+      },
+      "c045": {
+        "title": "Afbeeldinghe, ende beschrijvinghe van alle de veld-slagen, belegeringen en and're notable geschiedenissen ghevallen in de Nederlanden, geduerende d'oorloghe teghens den coningh van Spaengien [1559-1614]: onder het beleydt van den prince van Oraengien ende prince Maurits de Nassau etc.",
+        "year": 2014,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p403846617",
+          "title": "Afbeeldinghe, ende beschrijvinghe van alle de veld-slagen, belegeringen en and're notable geschiedenissen ghevallen in de Nederlanden, geduerende d'oorloghe teghens den coningh van Spaengien [1559-1614]: onder het beleydt van den prince van Oraengien ende prince Maurits de Nassau etc.",
+          "authors": [
+            "Koninklijke Bibliotheek (Den Haag)",
+            "Willem Baudartius"
+          ],
+          "subjects": [
+            "Tachtigjarige Oorlog",
+            "Nederland",
+            "Belegeringen",
+            "Veldslagen",
+            "1550-1600",
+            "1600-1650",
+            "Tachtigjarige oorlog"
+          ],
+          "responsibility": "Afbeeldinghe, ende beschrijvinghe van alle de veld-slagen, belegeringen en and're notable geschiedenissen ghevallen in de Nederlanden, geduerende d'oorloghe teghens den coningh van Spaengien [1559-1614]: onder het beleydt van den prince van Oraengien ende prince Maurits de Nassau etc. / [door VVilhelmum Baudartium van Deynse]",
+          "year": 2014
+        }
+      },
+      "c046": {
+        "title": "Bobo : geschiedenis van een aap",
+        "year": 1955,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393170373",
+          "title": "Bobo : geschiedenis van een aap",
+          "authors": [
+            "Bertha Elisabeth van Osselen-van Delden"
+          ],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "Bobo : geschiedenis van een aap / door Mevrouw B.E. van Osselen-van Delden en Marie Hildebrandt ; [geïllustreerd door Benjamin Rabier]",
+          "year": 1955
+        }
+      },
+      "c047": {
+        "title": "Bouwstoffen voor de geschiedenis der wis- en natuurkundige wetenschappen",
+        "year": 1878,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394965248",
+          "title": "Bouwstoffen voor de geschiedenis der wis- en natuurkundige wetenschappen",
+          "authors": [
+            "David Bierens de Haan"
+          ],
+          "subjects": [
+            "Natuurkundigen",
+            "Diversen",
+            "Wiskundigen"
+          ],
+          "responsibility": "Bouwstoffen voor de geschiedenis der wis- en natuurkundige wetenschappen / door D. Bierens de Haan",
+          "year": 1878
+        }
+      },
+      "c048": {
+        "title": "Brandende aarde : een brok geschiedenis van de mijnstreek",
+        "year": 1952,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393466426",
+          "title": "Brandende aarde : een brok geschiedenis van de mijnstreek",
+          "authors": [
+            "Lambertus Cornelis Hollewijn"
+          ],
+          "subjects": [
+            "Mijnwerkers"
+          ],
+          "responsibility": "Brandende aarde : een brok geschiedenis van de mijnstreek / Bèr Hollewijn",
+          "year": 1952
+        }
+      },
+      "c049": {
+        "title": "De appeldieven en De Blaauwkuip : twee ware geschiedenissen",
+        "year": 1854,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393215598",
+          "title": "De appeldieven en De Blaauwkuip : twee ware geschiedenissen",
+          "authors": [],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "De appeldieven en De Blaauwkuip : twee ware geschiedenissen / [illustraties van M. Weegenaar]",
+          "year": 1854
+        }
+      },
+      "c057": {
+        "title": "De geschiedenis van De Nieuwe Gids : brieven en documenten",
+        "year": 1955,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393477045",
+          "title": "De geschiedenis van De Nieuwe Gids : brieven en documenten",
+          "authors": [],
+          "subjects": [
+            "Bellettrie",
+            "De Nieuwe Gids (tijdschrift)",
+            "1850-1900",
+            "1900-1950"
+          ],
+          "responsibility": "De geschiedenis van De Nieuwe Gids : brieven en documenten / bijeengebr. door G.H. 's-Gravesande",
+          "year": 1955
+        }
+      },
+      "c058": {
+        "title": "De geschiedenis van de vijf biggetjes : een leerzaam en grappig prentenboek voor kinderen, oud en jong",
+        "year": 1871,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393212378",
+          "title": "De geschiedenis van de vijf biggetjes : een leerzaam en grappig prentenboek voor kinderen, oud en jong",
+          "authors": [
+            "Johan Jacob Antonie Goeverneur"
+          ],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "De geschiedenis van de vijf biggetjes : een leerzaam en grappig prentenboek voor kinderen, oud en jong / met rijmen van J.J.A. Goeverneur",
+          "year": 1871
+        }
+      },
+      "c059": {
+        "title": "De geschiedenis van een goed en van een kwaad kind : in 12 afbeeldingen met toepasselijke versjes",
+        "year": 1840,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393209458",
+          "title": "De geschiedenis van een goed en van een kwaad kind : in 12 afbeeldingen met toepasselijke versjes",
+          "authors": [],
+          "subjects": [
+            "Nederlands en in het Nederlands vertaald"
+          ],
+          "responsibility": "De geschiedenis van een goed en van een kwaad kind : in 12 afbeeldingen met toepasselijke versjes",
+          "year": 1840
+        }
+      },
+      "c060": {
+        "title": "De geschiedenis van Epaminondas",
+        "year": 1920,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394958292",
+          "title": "De geschiedenis van Epaminondas",
+          "authors": [],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "De geschiedenis van Epaminondas",
+          "year": 1920
+        }
+      },
+      "c061": {
+        "title": "De geschiedenis van Gulzigen Tobias",
+        "year": 1919,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393211584",
+          "title": "De geschiedenis van Gulzigen Tobias",
+          "authors": [
+            "David Abraham Bueno de Mesquita"
+          ],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "De geschiedenis van Gulzigen Tobias / door D.A. Bueno de Mesquita",
+          "year": 1919
+        }
+      },
+      "c062": {
+        "title": "De geschiedenis van het huis : een verhaal van vele avonturen",
+        "year": 1929,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p401129969",
+          "title": "De geschiedenis van het huis : een verhaal van vele avonturen",
+          "authors": [
+            "Cornelis Johannes Antonius van Bruggen"
+          ],
+          "subjects": [
+            "Proza 1880-heden"
+          ],
+          "responsibility": "De geschiedenis van het huis : een verhaal van vele avonturen / door Kees van Bruggen",
+          "year": 1929
+        }
+      },
+      "c063": {
+        "title": "De geschiedenis van het roodborstje",
+        "year": 1890,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393209474",
+          "title": "De geschiedenis van het roodborstje",
+          "authors": [],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "De geschiedenis van het roodborstje",
+          "year": 1890
+        }
+      },
+      "c064": {
+        "title": "De geschiedenis van juffrouw Minet",
+        "year": 1886,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393209466",
+          "title": "De geschiedenis van juffrouw Minet",
+          "authors": [],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "De geschiedenis van juffrouw Minet",
+          "year": 1886
+        }
+      },
+      "c065": {
+        "title": "De geschiedenis van Klein Duimpje",
+        "year": 1890,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393214354",
+          "title": "De geschiedenis van Klein Duimpje",
+          "authors": [
+            "Charles Perrault"
+          ],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "De geschiedenis van Klein Duimpje / [naar Charles Perrault]",
+          "year": 1890
+        }
+      },
+      "c066": {
+        "title": "De geschiedenis van mijnheer Kardoes en mejufvrouw Muizenschrik",
+        "year": 1841,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393213951",
+          "title": "De geschiedenis van mijnheer Kardoes en mejufvrouw Muizenschrik",
+          "authors": [
+            "Hilmar Johannes Backer"
+          ],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "De geschiedenis van mijnheer Kardoes en mejufvrouw Muizenschrik / met XVI. naar het leven geteekende en gekleurde platen [door H.J. Backer]",
+          "year": 1841
+        }
+      },
+      "c067": {
+        "title": "De geschiedenis van Pig Pag Pengeltje : en andere versjes",
+        "year": 1950,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393214575",
+          "title": "De geschiedenis van Pig Pag Pengeltje : en andere versjes",
+          "authors": [
+            "Piet van Renssen"
+          ],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "De geschiedenis van Pig Pag Pengeltje : en andere versjes / door P. van Renssen ; platen van Rie Cramer",
+          "year": 1950
+        }
+      },
+      "c068": {
+        "title": "De muis, of De gestoorde nachtrust : eene berijmde geschiedenis in twaalf tafereeltjes voor jong en oud",
+        "year": 1878,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393211517",
+          "title": "De muis, of De gestoorde nachtrust : eene berijmde geschiedenis in twaalf tafereeltjes voor jong en oud",
+          "authors": [],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "De muis, of De gestoorde nachtrust : eene berijmde geschiedenis in twaalf tafereeltjes voor jong en oud / met bijschriften van Braga jr",
+          "year": 1878
+        }
+      },
+      "c069": {
+        "title": "Een nieuw lied, of zonderlinge en waare geschiedenis van de zuivere liefdeband van Fredrik en Rozina [...]. ([A1v:] Op een lieffelyke wys)",
+        "year": 1700,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393210235",
+          "title": "Een nieuw lied, of zonderlinge en waare geschiedenis van de zuivere liefdeband van Fredrik en Rozina [...]. ([A1v:] Op een lieffelyke wys)",
+          "authors": [],
+          "subjects": [
+            "liederen",
+            "Nederlandse letterkunde"
+          ],
+          "responsibility": "Een nieuw lied, of zonderlinge en waare geschiedenis van de zuivere liefdeband van Fredrik en Rozina [...]. ([A1v:] Op een lieffelyke wys)",
+          "year": 1700
+        }
+      },
+      "c070": {
+        "title": "Een waare geschiedenis van Ferdinand en Cristina",
+        "year": 1700,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393210855",
+          "title": "Een waare geschiedenis van Ferdinand en Cristina",
+          "authors": [],
+          "subjects": [
+            "liederen",
+            "Nederlandse letterkunde"
+          ],
+          "responsibility": "Een waare geschiedenis van Ferdinand en Cristina",
+          "year": 1700
+        }
+      },
+      "c071": {
+        "title": "Geschiedenis der Nederlandsche letterkunde, voor gymnasiën en zelf-onderricht",
+        "year": 1857,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393477606",
+          "title": "Geschiedenis der Nederlandsche letterkunde, voor gymnasiën en zelf-onderricht",
+          "authors": [
+            "Willem Jacob Hofdijk"
+          ],
+          "subjects": [
+            "Bellettrie",
+            "Nederlands",
+            "Algemene werken"
+          ],
+          "responsibility": "Geschiedenis der Nederlandsche letterkunde, voor gymnasiën en zelf-onderricht / door W.J. Hofdijk",
+          "year": 1857
+        }
+      },
+      "c072": {
+        "title": "Geschiedenis der Noord-Nederlandsche letteren in de XIXe eeuw, in biographieën en bibliographieën, 1830-1880",
+        "year": 1888,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394006100",
+          "title": "Geschiedenis der Noord-Nederlandsche letteren in de XIXe eeuw, in biographieën en bibliographieën, 1830-1880",
+          "authors": [
+            "Jan ten Brink"
+          ],
+          "subjects": [
+            "Bellettrie",
+            "Nederlands",
+            "1800-1900",
+            "Geschiedenis"
+          ],
+          "responsibility": "Geschiedenis der Noord-Nederlandsche letteren in de XIXe eeuw, in biographieën en bibliographieën, 1830-1880 / door Jan ten Brink",
+          "year": 1888
+        }
+      },
+      "c073": {
+        "title": "Geschiedenis van de Nederlandse stam",
+        "year": 1948,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p39334259X",
+          "title": "Geschiedenis van de Nederlandse stam",
+          "authors": [
+            "Pieter Catharinus Arie Geyl"
+          ],
+          "subjects": [
+            "Algemeen"
+          ],
+          "responsibility": "Geschiedenis van de Nederlandse stam / P. Geyl",
+          "year": 1948
+        }
+      },
+      "c074": {
+        "title": "Geschiedenis van de wijsbegeerte in Nederland tot het einde der negentiende eeuw",
+        "year": 1959,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393467953",
+          "title": "Geschiedenis van de wijsbegeerte in Nederland tot het einde der negentiende eeuw",
+          "authors": [
+            "Ferdinand Léon Rudolphe Sassen"
+          ],
+          "subjects": [
+            "filosofie",
+            "Nederland ; geschiedenis",
+            "Filosofie",
+            "Algemeen"
+          ],
+          "responsibility": "Geschiedenis van de wijsbegeerte in Nederland tot het einde der negentiende eeuw / door Ferd. Sassen",
+          "year": 1959
+        }
+      },
+      "c075": {
+        "title": "Geschiedenis van den Amsterdamschen schouwburg, 1496-1772",
+        "year": 1920,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393483274",
+          "title": "Geschiedenis van den Amsterdamschen schouwburg, 1496-1772",
+          "authors": [
+            "Jacob Adolf Worp"
+          ],
+          "subjects": [
+            "Theaters",
+            "1400-1500",
+            "1500-2000",
+            "Stadsschouwburg (Amsterdam)"
+          ],
+          "responsibility": "Geschiedenis van den Amsterdamschen schouwburg, 1496-1772 / J.A. Worp ; uitgeg. met aanvulling tot 1872 door J.F.M. Sterck",
+          "year": 1920
+        }
+      },
+      "c076": {
+        "title": "Geschiedenis van den haan Kantekleer",
+        "year": 1910,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p39321270X",
+          "title": "Geschiedenis van den haan Kantekleer",
+          "authors": [
+            "Alida Marie Hildebrandt"
+          ],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "Geschiedenis van den haan Kantekleer / door Marie Hildebrandt ; met platen van Benjamin Rabier",
+          "year": 1910
+        }
+      },
+      "c077": {
+        "title": "Geschiedenis van een rijksdaalder en een cent",
+        "year": 1874,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p39321186X",
+          "title": "Geschiedenis van een rijksdaalder en een cent",
+          "authors": [
+            "Dirk Dekker"
+          ],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "Geschiedenis van een rijksdaalder en een cent / door D. Dekker",
+          "year": 1874
+        }
+      },
+      "c078": {
+        "title": "Geschiedenis van het drama en van het tooneel in Nederland",
+        "year": 1970,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394978617",
+          "title": "Geschiedenis van het drama en van het tooneel in Nederland",
+          "authors": [
+            "Jacob Adolf Worp"
+          ],
+          "subjects": [
+            "Nederland"
+          ],
+          "responsibility": "Geschiedenis van het drama en van het tooneel in Nederland / door J.A. Worp",
+          "year": 1970
+        }
+      },
+      "c079": {
+        "title": "Geschiedenis van het seksuele probleem",
+        "year": 1968,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393468712",
+          "title": "Geschiedenis van het seksuele probleem",
+          "authors": [
+            "Jozef Maria Willem Van Ussel"
+          ],
+          "subjects": [
+            "seksualiteit",
+            "Seksualiteit",
+            "1500-1800",
+            "Seksueel gedrag",
+            "Seksuele moraal",
+            "Seksuele voorlichting"
+          ],
+          "responsibility": "Geschiedenis van het seksuele probleem / door J. M. W. van Ussel",
+          "year": 1968
+        }
+      },
+      "c080": {
+        "title": "Geschiedenis van Joosje",
+        "year": 1882,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393487687",
+          "title": "Geschiedenis van Joosje",
+          "authors": [
+            "Willem Josephus van Zeggelen"
+          ],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "Geschiedenis van Joosje / door W.J. van Zeggelen",
+          "year": 1882
+        }
+      },
+      "c081": {
+        "title": "Goede vriendschap : een geschiedenisje voor kleine, zeer jonge dames",
+        "year": 1870,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393214419",
+          "title": "Goede vriendschap : een geschiedenisje voor kleine, zeer jonge dames",
+          "authors": [
+            "Oscar Pletsch"
+          ],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "Goede vriendschap : een geschiedenisje voor kleine, zeer jonge dames / in 20 teekeningen verteld door Oscar Pletsch",
+          "year": 1870
+        }
+      },
+      "c082": {
+        "title": "Haantje Kukeleku : eene geschiedenis ter waarschuwing van de lieve jeugd in rijm en prent gebragt",
+        "year": 1861,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393188442",
+          "title": "Haantje Kukeleku : eene geschiedenis ter waarschuwing van de lieve jeugd in rijm en prent gebragt",
+          "authors": [],
+          "subjects": [
+            "Nederlands"
+          ],
+          "responsibility": "Haantje Kukeleku : eene geschiedenis ter waarschuwing van de lieve jeugd in rijm en prent gebragt / [naar Gustav Süs]",
+          "year": 1861
+        }
+      },
+      "c083": {
+        "title": "Handboek der algemeene geschiedenis",
+        "year": 1888,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394960297",
+          "title": "Handboek der algemeene geschiedenis",
+          "authors": [
+            "Johan Adam Wijnne"
+          ],
+          "subjects": [
+            "Wereldgeschiedenis"
+          ],
+          "responsibility": "Handboek der algemeene geschiedenis / door J.A. Wijnne",
+          "year": 1888
+        }
+      },
+      "c084": {
+        "title": "Honderd jaren : hoofdzaken der Nederlandsche staatkundige geschiedenis, 1840-1940",
+        "year": 1946,
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p393345343",
+          "title": "Honderd jaren : hoofdzaken der Nederlandsche staatkundige geschiedenis, 1840-1940",
+          "authors": [
+            "Pieter Jacobus Oud"
+          ],
+          "subjects": [
+            "1840-1850",
+            "1850-1900",
+            "1900-1950",
+            "Geschiedenis",
+            "Politieke geschiedenis",
+            "Staatkunde"
+          ],
+          "responsibility": "Honderd jaren : hoofdzaken der Nederlandsche staatkundige geschiedenis, 1840-1940 / door P.J. Oud",
+          "year": 1946
+        }
+      }
+    },
+    "community": {
+      "community-04": {
+        "title": "10 jaar Voedselbank Arnhem : van serviceproject tot professionele vrijwilligers-organisatie",
+        "year": 2015,
+        "isbn": "9789462287280",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p401166953",
+          "title": "10 jaar Voedselbank Arnhem : van serviceproject tot professionele vrijwilligers-organisatie",
+          "authors": [
+            "Stichting Voedselbanken Nederland. Regio Arnhem"
+          ],
+          "subjects": [
+            "armoede",
+            "hulpverlening",
+            "Arnhem"
+          ],
+          "responsibility": "10 jaar Voedselbank Arnhem : van serviceproject tot professionele vrijwilligers-organisatie / redactie Caroline Elias-Mackay, Hans Teunissen, Marlies van Amerongen-Boomars en Rocus van Wingerde ; fotografie Huub Louppen",
+          "isbn": "9789462287280",
+          "year": 2015
+        }
+      },
+      "community-06": {
+        "title": "1800 : blauwdrukken voor een samenleving",
+        "year": 2001,
+        "isbn": "9012085624",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p39334410X",
+          "title": "1800 : blauwdrukken voor een samenleving",
+          "authors": [
+            "Joost Jakobus Kloek"
+          ],
+          "subjects": [
+            "cultuurgeschiedenis",
+            "Nederland ; geschiedenis",
+            "Cultuur",
+            "Franse tijd",
+            "1750-1800",
+            "1800-1850",
+            "Politieke situatie",
+            "Sociaal-economische situatie"
+          ],
+          "responsibility": "1800 : blauwdrukken voor een samenleving / Joost Kloek en Wijnand Mijnhardt ; met medew. van Eveline Koolhaas-Grosfeld",
+          "isbn": "9012085624",
+          "year": 2001
+        }
+      },
+      "community-07": {
+        "title": "Cordoba : een samenleving van moslims, christenen en joden in Moors Spanje",
+        "year": 2019,
+        "isbn": "9789463387422",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p423654152",
+          "title": "Cordoba : een samenleving van moslims, christenen en joden in Moors Spanje",
+          "authors": [
+            "P. van Heijnsbergen"
+          ],
+          "subjects": [
+            "Córdoba",
+            "Spanje ; geschiedenis"
+          ],
+          "responsibility": "Cordoba : een samenleving van moslims, christenen en joden in Moors Spanje / P. van Heijnsbergen",
+          "isbn": "9789463387422",
+          "year": 2019
+        }
+      },
+      "community-08": {
+        "title": "De samenleving als oplichterij : opstellen over sociologie en politiek",
+        "year": 1977,
+        "isbn": "9029549327",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p419320814",
+          "title": "De samenleving als oplichterij : opstellen over sociologie en politiek",
+          "authors": [
+            "Bart Ago Geert Maria Tromp"
+          ],
+          "subjects": [
+            "Marxisme",
+            "Sociale wetenschappen"
+          ],
+          "responsibility": "De samenleving als oplichterij : opstellen over sociologie en politiek / Bart Tromp",
+          "isbn": "9029549327",
+          "year": 1977
+        }
+      },
+      "community-09": {
+        "title": "De weg van de dialoog : bruggen slaan tussen kerk en samenleving",
+        "year": 2015,
+        "isbn": "9789043526661",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p398408076",
+          "title": "De weg van de dialoog : bruggen slaan tussen kerk en samenleving",
+          "authors": [],
+          "subjects": [
+            "kerk en maatschappij",
+            "Kerk en maatschappij"
+          ],
+          "responsibility": "De weg van de dialoog : bruggen slaan tussen kerk en samenleving / Walther Burgering (redactie)",
+          "isbn": "9789043526661",
+          "year": 2015
+        }
+      },
+      "community-10": {
+        "title": "Facetten van de Surinaamse samenleving",
+        "year": 1977,
+        "isbn": "9060113330",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p419320865",
+          "title": "Facetten van de Surinaamse samenleving",
+          "authors": [
+            "Albert Helman"
+          ],
+          "subjects": [
+            "Suriname"
+          ],
+          "responsibility": "Facetten van de Surinaamse samenleving / door Albert Helman",
+          "isbn": "9060113330",
+          "year": 1977
+        }
+      },
+      "community-11": {
+        "title": "Geschiedenis van de techniek in Nederland : de wording van een moderne samenleving 1800-1890",
+        "year": 1992,
+        "isbn": "9060118081",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p40094183X",
+          "title": "Geschiedenis van de techniek in Nederland : de wording van een moderne samenleving 1800-1890",
+          "authors": [
+            "Stichting Historie der Techniek"
+          ],
+          "subjects": [
+            "techniek ; geschiedenis",
+            "Landbouw",
+            "Techniek",
+            "1800-1900",
+            "Algemeen",
+            "Algemeen, uitvindingen"
+          ],
+          "responsibility": "Geschiedenis van de techniek in Nederland : de wording van een moderne samenleving 1800-1890 / H.W. Lintsen",
+          "isbn": "9060118081",
+          "year": 1992
+        }
+      },
+      "community-12": {
+        "title": "Leren door doen : overheidsparticipatie in een energieke samenleving",
+        "year": 2014,
+        "isbn": "9789075297409",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p398412251",
+          "title": "Leren door doen : overheidsparticipatie in een energieke samenleving",
+          "authors": [
+            "M.A. van der Steen",
+            "Nederlandse School voor Openbaar Bestuur"
+          ],
+          "subjects": [
+            "bestuurskunde",
+            "overheidsbeleid"
+          ],
+          "responsibility": "Leren door doen : overheidsparticipatie in een energieke samenleving / Martijn van der Steen, Jorren Scherpenisse, Maarten Hajer, Olav-Jan van Gerwen, Sonja Kruitwagen",
+          "isbn": "9789075297409",
+          "year": 2014
+        }
+      },
+      "community-14": {
+        "title": "Prinsen en poorters : beelden van de laat-middeleeuwse samenleving in de Bourgondische Nederlanden, 1384-1530",
+        "year": 1998,
+        "isbn": "9061534119",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p394972244",
+          "title": "Prinsen en poorters : beelden van de laat-middeleeuwse samenleving in de Bourgondische Nederlanden, 1384-1530",
+          "authors": [],
+          "subjects": [
+            "1300-1500",
+            "1500-1550",
+            "Sociale geschiedenis"
+          ],
+          "responsibility": "Prinsen en poorters : beelden van de laat-middeleeuwse samenleving in de Bourgondische Nederlanden, 1384-1530 / onder leiding van Walter Prevenier ; met bijdragen van Wim Blockmans ... [et al.]",
+          "isbn": "9061534119",
+          "year": 1998
+        }
+      },
+      "community-19": {
+        "title": "Een kwestie van vertrouwen (E-boek) : Hoe een wantrouwige samenleving niet kan winnen",
+        "year": 2020,
+        "isbn": "9789401434201",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p399052259",
+          "title": "Een kwestie van vertrouwen (E-boek) : Hoe een wantrouwige samenleving niet kan winnen",
+          "authors": [
+            "Etienne de Callataÿ"
+          ],
+          "subjects": [],
+          "responsibility": "Een kwestie van vertrouwen (E-boek) : Hoe een wantrouwige samenleving niet kan winnen / Etienne de Callataÿ",
+          "isbn": "9789401434201",
+          "year": 2020
+        }
+      },
+      "community-22": {
+        "title": "Een tijd voor empathie : wat de natuur ons leert over een betere samenleving",
+        "year": 2015,
+        "isbn": "9789046705223",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p401381463",
+          "title": "Een tijd voor empathie : wat de natuur ons leert over een betere samenleving",
+          "authors": [
+            "Frans B. M. de Waal"
+          ],
+          "subjects": [],
+          "responsibility": "Een tijd voor empathie : wat de natuur ons leert over een betere samenleving / Frans de Waal ; vertaald [uit het Engels] door Guus Houtzager",
+          "isbn": "9789046705223",
+          "year": 2015
+        }
+      },
+      "community-26": {
+        "title": "Handboek school in de samenleving : de samenlevingsgerichte school van de 21ste eeuw",
+        "year": 2015,
+        "isbn": "9789065086624",
+        "catalogue": {
+          "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+          "endpoint": "https://data.bibliotheken.nl/sparql",
+          "id": "http://data.bibliotheken.nl/id/nbt/p401334945",
+          "title": "Handboek school in de samenleving : de samenlevingsgerichte school van de 21ste eeuw",
+          "authors": [
+            "Peter de Vries"
+          ],
+          "subjects": [],
+          "responsibility": "Handboek school in de samenleving : de samenlevingsgerichte school van de 21ste eeuw / Peter de Vries ; m.m.v. Anne Arink, Metin Çelik, Ronald van den Hoff, Leo Pauw, Cor Verbeek en Bert Wienen",
+          "isbn": "9789065086624",
+          "year": 2015
+        }
+      }
+    }
+  },
+  "gaps": [],
+  "missing": [
+    {
+      "cluster": "technology",
+      "id": "code-screen",
+      "title": "Introductiecursus informatica",
+      "missing": [
+        "author"
+      ]
+    },
+    {
+      "cluster": "technology",
+      "id": "quiet-room",
+      "title": "Basisboek informatica",
+      "missing": [
+        "subjects"
+      ]
+    },
+    {
+      "cluster": "technology",
+      "id": "family-make",
+      "title": "Basiskennis wiskunde : publikatie van de Stichting het Nederlands Studiecentrum voor Informatica",
+      "missing": [
+        "subjects"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c013",
+      "title": "Geschiedenis van de Nederlandse taalkunde",
+      "missing": [
+        "author"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c041",
+      "title": "De schaamte voorbij : een persoonlijke geschiedenis",
+      "missing": [
+        "subjects"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c042",
+      "title": "Geschiedenis van Suriname",
+      "missing": [
+        "subjects"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c043",
+      "title": "5 jongens =+ 5 olifanten : een fantastische geschiedenis",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c044",
+      "title": "Adriaan en Olivier : de ware geschiedenis van een straatarme maar beschaafde tweeling van redelijk goede familie",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c045",
+      "title": "Afbeeldinghe, ende beschrijvinghe van alle de veld-slagen, belegeringen en and're notable geschiedenissen ghevallen in de Nederlanden, geduerende d'oorloghe teghens den coningh van Spaengien [1559-1614]: onder het beleydt van den prince van Oraengien ende prince Maurits de Nassau etc.",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c046",
+      "title": "Bobo : geschiedenis van een aap",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c047",
+      "title": "Bouwstoffen voor de geschiedenis der wis- en natuurkundige wetenschappen",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c048",
+      "title": "Brandende aarde : een brok geschiedenis van de mijnstreek",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c049",
+      "title": "De appeldieven en De Blaauwkuip : twee ware geschiedenissen",
+      "missing": [
+        "isbn",
+        "author"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c057",
+      "title": "De geschiedenis van De Nieuwe Gids : brieven en documenten",
+      "missing": [
+        "isbn",
+        "author"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c058",
+      "title": "De geschiedenis van de vijf biggetjes : een leerzaam en grappig prentenboek voor kinderen, oud en jong",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c059",
+      "title": "De geschiedenis van een goed en van een kwaad kind : in 12 afbeeldingen met toepasselijke versjes",
+      "missing": [
+        "isbn",
+        "author"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c060",
+      "title": "De geschiedenis van Epaminondas",
+      "missing": [
+        "isbn",
+        "author"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c061",
+      "title": "De geschiedenis van Gulzigen Tobias",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c062",
+      "title": "De geschiedenis van het huis : een verhaal van vele avonturen",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c063",
+      "title": "De geschiedenis van het roodborstje",
+      "missing": [
+        "isbn",
+        "author"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c064",
+      "title": "De geschiedenis van juffrouw Minet",
+      "missing": [
+        "isbn",
+        "author"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c065",
+      "title": "De geschiedenis van Klein Duimpje",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c066",
+      "title": "De geschiedenis van mijnheer Kardoes en mejufvrouw Muizenschrik",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c067",
+      "title": "De geschiedenis van Pig Pag Pengeltje : en andere versjes",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c068",
+      "title": "De muis, of De gestoorde nachtrust : eene berijmde geschiedenis in twaalf tafereeltjes voor jong en oud",
+      "missing": [
+        "isbn",
+        "author"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c069",
+      "title": "Een nieuw lied, of zonderlinge en waare geschiedenis van de zuivere liefdeband van Fredrik en Rozina [...]. ([A1v:] Op een lieffelyke wys)",
+      "missing": [
+        "isbn",
+        "author"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c070",
+      "title": "Een waare geschiedenis van Ferdinand en Cristina",
+      "missing": [
+        "isbn",
+        "author"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c071",
+      "title": "Geschiedenis der Nederlandsche letterkunde, voor gymnasiën en zelf-onderricht",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c072",
+      "title": "Geschiedenis der Noord-Nederlandsche letteren in de XIXe eeuw, in biographieën en bibliographieën, 1830-1880",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c073",
+      "title": "Geschiedenis van de Nederlandse stam",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c074",
+      "title": "Geschiedenis van de wijsbegeerte in Nederland tot het einde der negentiende eeuw",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c075",
+      "title": "Geschiedenis van den Amsterdamschen schouwburg, 1496-1772",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c076",
+      "title": "Geschiedenis van den haan Kantekleer",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c077",
+      "title": "Geschiedenis van een rijksdaalder en een cent",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c078",
+      "title": "Geschiedenis van het drama en van het tooneel in Nederland",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c079",
+      "title": "Geschiedenis van het seksuele probleem",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c080",
+      "title": "Geschiedenis van Joosje",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c081",
+      "title": "Goede vriendschap : een geschiedenisje voor kleine, zeer jonge dames",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c082",
+      "title": "Haantje Kukeleku : eene geschiedenis ter waarschuwing van de lieve jeugd in rijm en prent gebragt",
+      "missing": [
+        "isbn",
+        "author"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c083",
+      "title": "Handboek der algemeene geschiedenis",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "history",
+      "id": "c084",
+      "title": "Honderd jaren : hoofdzaken der Nederlandsche staatkundige geschiedenis, 1840-1940",
+      "missing": [
+        "isbn"
+      ]
+    },
+    {
+      "cluster": "community",
+      "id": "community-09",
+      "title": "De weg van de dialoog : bruggen slaan tussen kerk en samenleving",
+      "missing": [
+        "author"
+      ]
+    },
+    {
+      "cluster": "community",
+      "id": "community-14",
+      "title": "Prinsen en poorters : beelden van de laat-middeleeuwse samenleving in de Bourgondische Nederlanden, 1384-1530",
+      "missing": [
+        "author"
+      ]
+    },
+    {
+      "cluster": "community",
+      "id": "community-19",
+      "title": "Een kwestie van vertrouwen (E-boek) : Hoe een wantrouwige samenleving niet kan winnen",
+      "missing": [
+        "subjects"
+      ]
+    },
+    {
+      "cluster": "community",
+      "id": "community-22",
+      "title": "Een tijd voor empathie : wat de natuur ons leert over een betere samenleving",
+      "missing": [
+        "subjects"
+      ]
+    },
+    {
+      "cluster": "community",
+      "id": "community-26",
+      "title": "Handboek school in de samenleving : de samenlevingsgerichte school van de 21ste eeuw",
+      "missing": [
+        "subjects"
+      ]
+    },
+    {
+      "cluster": "languages",
+      "id": "lang-04",
+      "title": "Hoe maak ik een dialectwoordenboek? : een handleiding voor Limburgers en anderen die dialectwoorden willen spellen, verzamelen en beschrijven",
+      "missing": [
+        "author"
+      ]
+    },
+    {
+      "cluster": "languages",
+      "id": "lang-12",
+      "title": "Oude zinnen : grammaticale analyse van het Nederlands tussen 1200-1700",
+      "missing": [
+        "author"
+      ]
+    },
+    {
+      "cluster": "languages",
+      "id": "lang-36",
+      "title": "Van Dale pocketwoordenboek Duits-Nederlands",
+      "missing": [
+        "author"
+      ]
+    },
+    {
+      "cluster": "languages",
+      "id": "lang-38",
+      "title": "Van Dale pocketwoordenboek Nederlands",
+      "missing": [
+        "author"
+      ]
+    },
+    {
+      "cluster": "languages",
+      "id": "lang-39",
+      "title": "Van Dale pocketwoordenboek Nederlands-Duits",
+      "missing": [
+        "author"
+      ]
+    },
+    {
+      "cluster": "languages",
+      "id": "lang-41",
+      "title": "Van Dale Pocketwoordenboek Nederlands-Engels",
+      "missing": [
+        "author"
+      ]
+    },
+    {
+      "cluster": "languages",
+      "id": "lang-42",
+      "title": "Van Dale Pocketwoordenboek Nederlands-Frans",
+      "missing": [
+        "author"
+      ]
+    }
+  ]
+}

@@ -67,52 +67,8 @@ function groupBounds(items) {
   );
 }
 
-function buildMarks(theme, box, clear) {
-  const width = box.right - box.left;
-  const height = box.bottom - box.top;
-  const haloH = Math.min(height * 0.26, Math.max(80, clear.y - box.top - 8));
-  const belowTop = clear.y + clear.h + 16;
-  const belowH = Math.min(380, box.bottom - belowTop - 24);
-  return [
-    {
-      id: `${theme.id}-halo`,
-      kind: "wash",
-      colors: theme.colors,
-      x: box.left + width * 0.3,
-      y: box.top,
-      w: width * 0.4,
-      h: haloH,
-    },
-    {
-      id: `${theme.id}-wash`,
-      kind: "wash",
-      colors: theme.colors,
-      x: clear.x - width * 0.06,
-      y: belowTop,
-      w: clear.w + width * 0.12,
-      h: belowH,
-    },
-    {
-      id: `${theme.id}-motif-a`,
-      kind: theme.motif,
-      colors: theme.colors,
-      x: box.left + 28,
-      y: box.bottom - 168,
-      w: 148,
-      h: 140,
-      tilt: "-10deg",
-    },
-    {
-      id: `${theme.id}-motif-b`,
-      kind: theme.motif,
-      colors: theme.colors,
-      x: box.right - 176,
-      y: box.top + 28,
-      w: 132,
-      h: 126,
-      tilt: "8deg",
-    },
-  ].filter((mark) => mark.w > 48 && mark.h > 48);
+function buildMarks() {
+  return [];
 }
 
 function findSlot(size, box, blocked, band) {

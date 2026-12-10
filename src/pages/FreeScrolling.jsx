@@ -5,9 +5,12 @@ import { gap } from "../collection/gap";
 import { languages } from "../collection/languages";
 import { pictures } from "../collection/pictures";
 import { planting } from "../collection/planting";
+import { applyBookImages } from "../collection/bookImages";
+import { BOOK_IMAGE_LABEL } from "../collection/coverSources";
+import { applyThemeBooks } from "../collection/themeBooks";
 import { fillVerticalGaps, offerings, openingFocus, place } from "../scrolling/offerings";
 import { THEMES, layoutThemeCollage } from "../scrolling/themeCollage";
-import ThemeMark from "./ThemeMark";
+import { layoutLanguageConstellation } from "../scrolling/languageLayout";
 import "./FreeScrolling.css";
 
 const PICTURE_SIZE = { w: 300, h: 220 };
@@ -23,9 +26,16 @@ function hashString(value) {
   return hash >>> 0;
 }
 
+const CONTENT_KINDS = new Set(["book", "workshop", "event", "exhibition"]);
+
 function assignContentTypes(items, cluster) {
-  const count = items.length;
-  if (!count) return items;
+  const open = [];
+  items.forEach((item, index) => {
+    if (!CONTENT_KINDS.has(item.contentType)) open.push(index);
+  });
+  const assigned = items.map((item) => ({ ...item }));
+  const count = open.length;
+  if (!count) return assigned;
   let books = Math.round(count * 0.75);
   let workshops = Math.round(count * 0.1);
   let events = Math.round(count * 0.1);
@@ -47,7 +57,7 @@ function assignContentTypes(items, cluster) {
     books -= 1;
   }
   const seed = hashString(cluster);
-  const order = items.map((item, index) => index);
+  const order = [...open];
   order.sort((a, b) => (hashString(items[a].id) ^ seed) - (hashString(items[b].id) ^ seed));
   const types = [
     ...Array(books).fill("book"),
@@ -55,7 +65,6 @@ function assignContentTypes(items, cluster) {
     ...Array(events).fill("event"),
     ...Array(exhibitions).fill("exhibition"),
   ];
-  const assigned = items.map((item) => ({ ...item }));
   order.forEach((index, rank) => {
     assigned[index].contentType = types[rank];
   });
@@ -263,14 +272,6 @@ const PLANTING_SPOTS = [
   { id: "plant-15", role: "poster", x: 1304, y: 1008, w: 210, h: 336, tilt: "-0.7deg", radius: "10px 10px 28px 28px" },
 ];
 
-const PLANTING_MARKS = [
-  { id: "halo", kind: "wash", x: 820, y: 0, w: 660, h: 500 },
-  { id: "wash", kind: "wash", x: 700, y: 1120, w: 880, h: 380 },
-  { id: "leaf-a", kind: "leaf", x: 470, y: 1300, w: 190, h: 140, tilt: "-18deg" },
-  { id: "leaf-b", kind: "leaf", x: 36, y: 1496, w: 160, h: 90, tilt: "12deg" },
-  { id: "sprig", kind: "sprig", x: 2040, y: 1188, w: 150, h: 176, tilt: "8deg" },
-];
-
 function clusterObstacle(items, pad = 56) {
   const box = groupBounds(items);
   return {
@@ -285,25 +286,47 @@ const plantingCollage = layoutPlantingCollage(assignContentTypes(clusteredPlanti
 const typedPlanting = plantingCollage.items;
 const technologyCollage = layoutThemeCollage(
   assignContentTypes(
-    offerings.map((card) => ({ ...card, src: card.image })),
+    applyThemeBooks(offerings, "technology").map((card) => ({ ...card, src: card.image })),
     "technology"
   ),
   THEMES.technology,
   [clusterObstacle(clusteredCommunity), clusterObstacle(clusteredPlanting)]
 );
-const languageCollage = layoutThemeCollage(assignContentTypes(clusteredLanguages, "languages"), THEMES.languages, [
+const languageCollageOriginal = layoutThemeCollage(applyBookImages(assignContentTypes(applyThemeBooks(clusteredLanguages, "languages"), "languages"), "languages"), THEMES.languages, [
   clusterObstacle(clusteredPlanting),
   clusterObstacle(offerings),
   clusterObstacle(clusteredPictures),
 ]);
-const historyCollage = layoutThemeCollage(assignContentTypes(clusteredPictures, "history"), THEMES.history, [
+const historyCollage = layoutThemeCollage(assignContentTypes(applyThemeBooks(clusteredPictures, "history"), "history"), THEMES.history, [
   clusterObstacle(clusteredPlanting),
   clusterObstacle(clusteredLanguages),
 ]);
-const communityCollage = layoutThemeCollage(assignContentTypes(clusteredCommunity, "community"), THEMES.community, [
+const communityCollage = layoutThemeCollage(assignContentTypes(applyThemeBooks(clusteredCommunity, "community"), "community"), THEMES.community, [
   clusterObstacle(offerings),
   clusterObstacle(clusteredPlanting),
 ]);
+const languageBuilt = layoutLanguageConstellation(languageCollageOriginal.items, THEMES.languages);
+const languageBuiltBox = groupBounds(languageBuilt.items);
+const languageAnchor = groupBounds(languageCollageOriginal.items);
+const languageDx = (languageAnchor.left + languageAnchor.right) / 2 - (languageBuiltBox.left + languageBuiltBox.right) / 2;
+const languageDy = (languageAnchor.top + languageAnchor.bottom) / 2 - (languageBuiltBox.top + languageBuiltBox.bottom) / 2;
+const shiftBy = (piece, dx, dy = 0) => ({ ...piece, x: piece.x + dx, y: piece.y + dy });
+const languageCollage = {
+  items: languageBuilt.items.map((item) => shiftBy(item, languageDx, languageDy)),
+  caption: shiftBy(languageBuilt.caption, languageDx, languageDy),
+  subcaptions: languageBuilt.subcaptions.map((caption) => shiftBy(caption, languageDx, languageDy)),
+  theme: THEMES.languages,
+};
+const languageBox = groupBounds(languageCollage.items);
+const historyBox = groupBounds(historyCollage.items);
+const plantingBox = groupBounds(plantingCollage.items);
+const historyClearOfPlanting = plantingBox.right + 120 - historyBox.left;
+const historyDx = Math.min(0, Math.max(historyClearOfPlanting, 340 - (historyBox.left - languageBox.right)));
+const historyTheme = {
+  items: historyCollage.items.map((item) => shiftBy(item, historyDx)),
+  caption: shiftBy(historyCollage.caption, historyDx),
+  theme: historyCollage.theme,
+};
 const typedGaps = assignContentTypes(gapPictures, "nature");
 const typedBridges = assignContentTypes([...betweenImages, emptySpot, emptySpot2], "bridges");
 
@@ -366,12 +389,10 @@ const typeLayout = layoutByType([
   ...typedPlanting,
   ...typedGaps,
   ...typedBridges,
-  ...languageCollage.items,
+  ...languageCollageOriginal.items,
   ...historyCollage.items,
   ...technologyCollage.items,
 ]);
-
-const PRESENT_YEAR = 2026;
 
 function yearFromTitle(title) {
   const text = String(title || "");
@@ -387,57 +408,23 @@ function yearFromTitle(title) {
   return years.length ? years[years.length - 1] : null;
 }
 
-function timelineGroups(items, note, present) {
+function publicationYear(picture) {
+  const value = Number(picture.year);
+  if (Number.isFinite(value) && value >= 1500 && value <= 2026) return value;
+  return null;
+}
+
+function timelineGroups(items, note) {
   const dated = [];
   const undated = [];
   for (const picture of items) {
-    const parsed = yearFromTitle(picture.title);
-    const year = parsed ?? (present && picture.verified ? PRESENT_YEAR : null);
+    const stored = publicationYear(picture);
+    const year = stored ?? (picture.catalogue ? null : yearFromTitle(picture.title));
     const typeNote = picture.teaser || note;
     if (year) dated.push({ ...picture, year, typeNote });
     else undated.push({ ...picture, typeNote });
   }
   return { dated, undated };
-}
-
-function interleaveKinds(items) {
-  const buckets = { book: [], workshop: [], event: [], exhibition: [] };
-  for (const picture of items) {
-    const kind = buckets[picture.contentType] ? picture.contentType : "book";
-    buckets[kind].push(picture);
-  }
-  for (const list of Object.values(buckets)) list.sort((a, b) => String(a.id).localeCompare(String(b.id)));
-  const mixed = [];
-  const length = Math.max(buckets.book.length, buckets.workshop.length, buckets.event.length, buckets.exhibition.length);
-  for (let index = 0; index < length; index += 1) {
-    if (buckets.book[index]) mixed.push(buckets.book[index]);
-    if (buckets.workshop[index]) mixed.push(buckets.workshop[index]);
-    if (buckets.event[index]) mixed.push(buckets.event[index]);
-    if (buckets.exhibition[index]) mixed.push(buckets.exhibition[index]);
-  }
-  return mixed;
-}
-
-function spreadAcrossYears(dated, undated) {
-  const start = Math.min(...dated.map((picture) => picture.year));
-  const end = Math.max(...dated.map((picture) => picture.year));
-  const counts = new Map();
-  for (let year = start; year <= end; year += 1) counts.set(year, 0);
-  for (const picture of dated) counts.set(picture.year, counts.get(picture.year) + 1);
-  const placed = interleaveKinds(undated).map((picture) => {
-    let year = start;
-    let least = Infinity;
-    for (let candidate = start; candidate <= end; candidate += 1) {
-      const count = counts.get(candidate);
-      if (count < least) {
-        least = count;
-        year = candidate;
-      }
-    }
-    counts.set(year, least + 1);
-    return { ...picture, year, mockYear: true };
-  });
-  return [...dated, ...placed];
 }
 
 const timelineSources = [
@@ -447,21 +434,19 @@ const timelineSources = [
   timelineGroups(typedBridges, "A picture placed in the space between two collections."),
   timelineGroups(languageCollage.items, "A picture in the Languages collection. It is not a confirmed language course at Bibliotheek Eindhoven."),
   timelineGroups(historyCollage.items, "A picture in the History collection. It is not a book or event at Bibliotheek Eindhoven."),
-  timelineGroups(technologyCollage.items, "", true),
+  timelineGroups(technologyCollage.items, ""),
 ];
 const seenTimelineIds = new Set();
 const datedTimeline = [];
-const undatedTimeline = [];
 for (const group of timelineSources) {
-  for (const picture of [...group.dated, ...group.undated]) {
+  for (const picture of group.dated) {
     if (seenTimelineIds.has(picture.id)) continue;
     seenTimelineIds.add(picture.id);
-    if (picture.year) datedTimeline.push(picture);
-    else undatedTimeline.push(picture);
+    datedTimeline.push(picture);
   }
 }
 const periodHidden = new Set(["c005", "c055", "community-20", "exhibition"]);
-const timePictures = spreadAcrossYears(datedTimeline, undatedTimeline).filter((picture) => !periodHidden.has(picture.id));
+const timePictures = datedTimeline.filter((picture) => !periodHidden.has(picture.id));
 
 const timeStart = Math.min(...timePictures.map((picture) => picture.year));
 const timeEnd = Math.max(...timePictures.map((picture) => picture.year));
@@ -555,9 +540,8 @@ function layoutPeriodBands(pictures, maxHeight) {
 const themeClusters = [
   technologyCollage,
   { items: typedPlanting, caption: plantingCollage.caption },
-  communityCollage,
   languageCollage,
-  historyCollage,
+  historyTheme,
 ];
 
 function rectsOverlap(a, b, gap) {
@@ -663,56 +647,23 @@ function layoutPlantingCollage(items) {
   return {
     items: placed,
     caption: { x: box.left + 830, y: box.top + 685, w: 640, h: 240 },
-    marks: PLANTING_MARKS.map((mark) => ({
-      ...mark,
-      x: box.left + mark.x,
-      y: box.top + mark.y,
-    })),
   };
-}
-
-function PlantingMark({ mark }) {
-  if (mark.kind === "wash") return null;
-  const style = {
-    left: mark.x,
-    top: mark.y,
-    width: mark.w,
-    height: mark.h,
-    transform: mark.tilt ? `rotate(${mark.tilt})` : undefined,
-  };
-  if (mark.kind === "leaf") {
-    return (
-      <svg className="planting-ornament" style={style} viewBox="0 0 120 80" aria-hidden="true">
-        <path d="M8 48 C30 10 82 4 114 30 C84 36 68 50 60 74 C38 58 20 56 8 48 Z" fill="#6f9a88" fillOpacity="0.34" />
-        <path d="M18 46 C50 38 78 30 106 28" fill="none" stroke="#b7d4c6" strokeWidth="1.4" strokeOpacity="0.4" />
-      </svg>
-    );
-  }
-  if (mark.kind === "sprig") {
-    return (
-      <svg className="planting-ornament" style={style} viewBox="0 0 80 140" aria-hidden="true">
-        <path d="M40 132 C38 92 44 58 34 16" fill="none" stroke="#b7d4c6" strokeWidth="1.6" strokeOpacity="0.4" />
-        <path d="M36 86 C14 76 6 54 14 40 C30 50 36 68 36 86 Z" fill="#7eae98" fillOpacity="0.36" />
-        <path d="M38 52 C60 40 74 22 66 12 C50 24 40 38 38 52 Z" fill="#6f9a88" fillOpacity="0.4" />
-      </svg>
-    );
-  }
-  return null;
 }
 
 function openTimedPicture(picture, onSelect) {
   const label = KIND_LABEL[picture.contentType || "book"];
-  const placement = picture.mockYear
-    ? ` Placed in ${picture.year} as sample timeline metadata. That year is not printed on the picture.`
-    : "";
+  if (picture.catalogue) {
+    onSelect({ ...picture, image: picture.image || picture.src, type: label, sample: false });
+    return;
+  }
   onSelect(
-    picture.detail && !picture.mockYear
+    picture.detail
       ? { ...picture, image: picture.image || picture.src, type: label }
       : {
           image: picture.image || picture.src,
           type: label,
           title: picture.title,
-          detail: `${picture.detail || `${picture.artist}. ${picture.license}. ${picture.typeNote || ""}`}${placement}`,
+          detail: `${picture.artist}. ${picture.license}. ${picture.typeNote || ""}`,
           sample: true,
         }
   );
@@ -964,20 +915,33 @@ function PictureCard({ picture, note, onSelect }) {
         tabIndex={picture.filteredOut ? -1 : undefined}
         onClick={() =>
           onSelect(
-            picture.detail
-              ? { ...picture, image: picture.image || picture.src, type: label }
-              : {
-                  image: picture.src,
-                  type: label,
-                  title: picture.title,
-                  detail: `${picture.artist}. ${picture.license}. ${note}`,
-                  sample: true,
-                }
+            picture.catalogue
+              ? { ...picture, image: picture.image || picture.src, type: label, sample: false }
+              : picture.detail
+                ? { ...picture, image: picture.image || picture.src, type: label }
+                : {
+                    image: picture.src,
+                    type: label,
+                    title: picture.title,
+                    detail: `${picture.artist}. ${picture.license}. ${note}`,
+                    sample: true,
+                  }
           )
         }
-        aria-label={`${picture.title}, ${label}`}
+        aria-label={`${picture.title}, ${label}${picture.displayBookImage ? `, ${BOOK_IMAGE_LABEL[picture.bookImage.type]}` : ""}`}
       >
-        <img src={picture.src} alt="" width={picture.w} height={picture.h} loading="lazy" decoding="async" />
+        <img
+          className={picture.displayBookImage ? "is-book-image" : undefined}
+          src={picture.src}
+          alt=""
+          width={picture.w}
+          height={picture.h}
+          loading="lazy"
+          decoding="async"
+        />
+        {picture.displayBookImage ? (
+          <span className="book-image-mark">{BOOK_IMAGE_LABEL[picture.bookImage.type]}</span>
+        ) : null}
         <span className="scroll-caption">
           <span className="scroll-caption-kind">{label}</span>
           {picture.title}
@@ -1177,15 +1141,21 @@ export default function FreeScrolling() {
   }, [selected]);
 
   function atPerspective(picture) {
+    const base = perspective === "theme" && picture.bookImage?.src
+      ? { ...picture, src: picture.bookImage.src, displayBookImage: true }
+      : picture;
+    const themed = base.id === "lang-10" || base.id === "lang-13"
+      ? { ...base, x: base.x + historyDx / 2 }
+      : base;
     if (perspective === "type") {
-      const spot = typeLayout.positions.get(picture.id);
-      return spot ? { ...picture, x: spot.x, y: spot.y, filteredOut: false } : { ...picture, filteredOut: false };
+      const spot = typeLayout.positions.get(themed.id);
+      return spot ? { ...themed, x: spot.x, y: spot.y, filteredOut: false } : { ...themed, filteredOut: false };
     }
-    if (!kindFilter) return { ...picture, filteredOut: false };
-    const kind = picture.contentType || "book";
-    if (kind !== kindFilter) return { ...picture, filteredOut: true };
-    const spot = themeFilterLayouts[kindFilter].get(picture.id);
-    return spot ? { ...picture, x: spot.x, y: spot.y, filteredOut: false } : { ...picture, filteredOut: false };
+    if (!kindFilter) return { ...themed, filteredOut: false };
+    const kind = themed.contentType || "book";
+    if (kind !== kindFilter) return { ...themed, filteredOut: true };
+    const spot = themeFilterLayouts[kindFilter].get(themed.id);
+    return spot ? { ...themed, x: spot.x, y: spot.y, filteredOut: false } : { ...themed, filteredOut: false };
   }
 
   return (
@@ -1247,9 +1217,6 @@ export default function FreeScrolling() {
       >
         <div ref={worldRef} className="scroll-world">
           <div className={`constellation-layer${perspective === "theme" ? " is-on" : ""}`}>
-          {technologyCollage.marks.map((mark) => (
-            <ThemeMark key={mark.id} mark={mark} />
-          ))}
           <p
             className="collage-caption collage-caption-technology"
             style={{
@@ -1262,9 +1229,6 @@ export default function FreeScrolling() {
             <span>{technologyCollage.theme.name}</span>
             {technologyCollage.theme.description}
           </p>
-          {plantingCollage.marks.map((mark) => (
-            <PlantingMark key={mark.id} mark={mark} />
-          ))}
           <p
             className="planting-caption"
             style={{
@@ -1276,24 +1240,6 @@ export default function FreeScrolling() {
           >
             <span>Planting</span>
           </p>
-          {communityCollage.marks.map((mark) => (
-            <ThemeMark key={mark.id} mark={mark} />
-          ))}
-          <p
-            className="collage-caption collage-caption-community"
-            style={{
-              left: communityCollage.caption.x,
-              top: communityCollage.caption.y,
-              width: communityCollage.caption.w,
-              height: communityCollage.caption.h,
-            }}
-          >
-            <span>{communityCollage.theme.name}</span>
-            {communityCollage.theme.description}
-          </p>
-          {languageCollage.marks.map((mark) => (
-            <ThemeMark key={mark.id} mark={mark} />
-          ))}
           <p
             className="collage-caption collage-caption-languages"
             style={{
@@ -1306,16 +1252,22 @@ export default function FreeScrolling() {
             <span>{languageCollage.theme.name}</span>
             {languageCollage.theme.description}
           </p>
-          {historyCollage.marks.map((mark) => (
-            <ThemeMark key={mark.id} mark={mark} />
+          {!kindFilter && languageCollage.subcaptions.map((caption) => (
+            <p
+              key={caption.id}
+              className="language-subtheme"
+              style={{ left: caption.x, top: caption.y, width: caption.w, height: caption.h }}
+            >
+              {caption.label}
+            </p>
           ))}
           <p
             className="collage-caption collage-caption-history"
             style={{
-              left: historyCollage.caption.x,
-              top: historyCollage.caption.y,
-              width: historyCollage.caption.w,
-              height: historyCollage.caption.h,
+              left: historyTheme.caption.x,
+              top: historyTheme.caption.y,
+              width: historyTheme.caption.w,
+              height: historyTheme.caption.h,
             }}
           >
             <span>{historyCollage.theme.name}</span>
@@ -1333,7 +1285,7 @@ export default function FreeScrolling() {
               </p>
             ))}
           </div>
-          {communityCollage.items.map((picture) => (
+          {perspective !== "theme" && communityCollage.items.map((picture) => (
             <PictureCard
               key={picture.id}
               picture={atPerspective(picture)}
@@ -1373,7 +1325,7 @@ export default function FreeScrolling() {
               onSelect={setSelected}
             />
           ))}
-          {historyCollage.items.map((picture) => (
+          {historyTheme.items.map((picture) => (
             <PictureCard
               key={picture.id}
               picture={atPerspective(picture)}
@@ -1422,14 +1374,43 @@ export default function FreeScrolling() {
             aria-labelledby="scroll-detail-title"
             onClick={(event) => event.stopPropagation()}
           >
-            <img src={selected.image} alt="" />
+            <img className={selected.displayBookImage ? "is-book-image" : undefined} src={selected.image} alt="" />
             <div className="scroll-sheet-body">
               <p className="scroll-type">
                 {selected.contentType ? KIND_LABEL[selected.contentType] : selected.type}
                 {selected.sample ? " · Sample" : ""}
               </p>
               <h2 id="scroll-detail-title">{selected.title}</h2>
-              <p>{selected.detail}</p>
+              {selected.detail && !selected.catalogue ? <p>{selected.detail}</p> : null}
+              {selected.catalogue ? (
+                <>
+                  <p>
+                    {[
+                      selected.catalogue.authors?.length
+                        ? selected.catalogue.authors.join(", ")
+                        : selected.catalogue.responsibility,
+                      selected.catalogue.year,
+                      selected.catalogue.isbn ? `ISBN ${selected.catalogue.isbn}` : null,
+                      selected.catalogue.subjects?.length ? selected.catalogue.subjects.join(", ") : null,
+                    ]
+                      .filter(Boolean)
+                      .join(" · ")}
+                  </p>
+                  <p className="scroll-note">
+                    Metadata: {selected.catalogue.source}. {selected.catalogue.id}
+                  </p>
+                  {selected.displayBookImage && selected.bookImage ? (
+                    <p className="scroll-note">
+                      {BOOK_IMAGE_LABEL[selected.bookImage.type]}: {selected.bookImage.source.label}. {selected.bookImage.source.url}
+                    </p>
+                  ) : selected.artist ? (
+                    <p className="scroll-note">
+                      Photograph: {selected.imageTitle ? `${selected.imageTitle}. ` : ""}
+                      {selected.artist}. {selected.license}.
+                    </p>
+                  ) : null}
+                </>
+              ) : null}
               {selected.sample && (
                 <p className="scroll-note">Sample content. Not a confirmed current listing.</p>
               )}

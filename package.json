@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "fetch:kb-gardening": "node scripts/fetch-kb-gardening.mjs",
+    "fetch:kb-themes": "node scripts/fetch-kb-themes.mjs",
+    "fetch:book-images": "node scripts/fetch-book-images.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

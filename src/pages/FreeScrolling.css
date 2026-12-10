@@ -548,13 +548,6 @@
   line-height: 0.92;
 }
 
-.planting-ornament {
-  position: absolute;
-  z-index: 0;
-  pointer-events: none;
-  overflow: visible;
-}
-
 .collage-caption {
   position: absolute;
   z-index: 3;
@@ -593,6 +586,19 @@
 
 .collage-caption-languages span {
   color: #f6eee4;
+}
+
+.language-subtheme {
+  position: absolute;
+  z-index: 3;
+  margin: 0;
+  overflow: hidden;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 0.98rem;
+  line-height: 1.15;
+  text-align: center;
+  color: #f6eee4;
+  pointer-events: none;
 }
 
 .collage-caption-history {
@@ -717,6 +723,29 @@
   height: 100%;
   object-fit: cover;
   transition: transform 0.35s ease;
+}
+
+.scroll-picture img.is-book-image,
+.scroll-sheet img.is-book-image {
+  object-fit: contain;
+  background: #f7f1e6;
+}
+
+.book-image-mark {
+  position: absolute;
+  z-index: 2;
+  top: 8px;
+  left: 8px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(247, 241, 230, 0.94);
+  color: #2c241c;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  pointer-events: none;
 }
 
 .scroll-picture:hover,

@@ -1,0 +1,163 @@
+{
+  "endpoint": "https://data.bibliotheken.nl/sparql",
+  "graph": "http://data.bibliotheken.nl/nbt",
+  "retrieved": "2026-12-10T20:45:34.794Z",
+  "query": "schema:Book in the Nederlandse Bibliografie whose schema:name contains \"tuinieren\"",
+  "books": [
+    {
+      "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+      "endpoint": "https://data.bibliotheken.nl/sparql",
+      "id": "http://data.bibliotheken.nl/id/nbt/p398124469",
+      "title": "Stadstuinieren",
+      "authors": [
+        "Groenlingua (Arnhem)",
+        "Mascha Schacht"
+      ],
+      "subjects": [
+        "balkontuinen",
+        "tuinaanleg",
+        "tuinonderhoud"
+      ],
+      "responsibility": "Stadstuinieren / Mascha Schacht ; idee en projectleiding: Angelika Holdau ; Nederlandse vertaling [uit het Duits]: Groenlingua.nl ; redactie: Scribent Multimedia",
+      "isbn": "9789021561769",
+      "year": 2016
+    },
+    {
+      "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+      "endpoint": "https://data.bibliotheken.nl/sparql",
+      "id": "http://data.bibliotheken.nl/id/nbt/p398408289",
+      "title": "De groene overmacht : tuinieren op de zware zeeklei",
+      "authors": [
+        "Maarten 't Hart"
+      ],
+      "subjects": [
+        "moestuinen"
+      ],
+      "responsibility": "De groene overmacht : tuinieren op de zware zeeklei / Maarten 't Hart ; met tekeningen van Peter Vos en beelden uit de tv-serie Maartens moestuin",
+      "isbn": "9789029506489",
+      "year": 2016
+    },
+    {
+      "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+      "endpoint": "https://data.bibliotheken.nl/sparql",
+      "id": "http://data.bibliotheken.nl/id/nbt/p437460843",
+      "title": "Moestuin : supersimpel moestuinieren",
+      "authors": [
+        "Gerard Janssen"
+      ],
+      "subjects": [
+        "tuinonderhoud",
+        "moestuinen"
+      ],
+      "responsibility": "Moestuin : supersimpel moestuinieren / Gerard Janssen & Annemarieke Piers ; illustraties Agnes Loonstra ; eindredactie Suzanne de Boer",
+      "isbn": "9789463141499",
+      "year": 2023
+    },
+    {
+      "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+      "endpoint": "https://data.bibliotheken.nl/sparql",
+      "id": "http://data.bibliotheken.nl/id/nbt/p43759727X",
+      "title": "Handboek urban gardening : stadstuinieren met een kleine tuin, balkon of dakterras",
+      "authors": [
+        "Kevin Espiritu"
+      ],
+      "subjects": [
+        "balkontuinen",
+        "tuinaanleg",
+        "tuinonderhoud"
+      ],
+      "responsibility": "Handboek urban gardening : stadstuinieren met een kleine tuin, balkon of dakterras / Kevin Espiritu ; vertaling [uit het Engels]: Martine van de Weerd & Maaike van der Zwaag",
+      "isbn": "9789043927499",
+      "year": 2023
+    },
+    {
+      "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+      "endpoint": "https://data.bibliotheken.nl/sparql",
+      "id": "http://data.bibliotheken.nl/id/nbt/p801592879",
+      "title": "Tuinpraat : tuinieren in alle seizoenen",
+      "authors": [
+        "A.C. Muller-Idzerda"
+      ],
+      "subjects": [
+        "tuinonderhoud"
+      ],
+      "responsibility": "Tuinpraat : tuinieren in alle seizoenen / A. C. Muller-Idzerda [teksten en ill.]",
+      "isbn": "9060452127",
+      "year": 1980
+    },
+    {
+      "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+      "endpoint": "https://data.bibliotheken.nl/sparql",
+      "id": "http://data.bibliotheken.nl/id/nbt/p801596351",
+      "title": "Tuinieren van maand tot maand",
+      "authors": [
+        "Jacobi Schmitt"
+      ],
+      "subjects": [
+        "tuinonderhoud"
+      ],
+      "responsibility": "Tuinieren van maand tot maand / Schmitt, Jacobi ; Nederlandse [vert. uit het Duits en] bew. Fik Seymus",
+      "isbn": "9028905243",
+      "year": 1980
+    },
+    {
+      "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+      "endpoint": "https://data.bibliotheken.nl/sparql",
+      "id": "http://data.bibliotheken.nl/id/nbt/p821414135",
+      "title": "Praktisch tuinieren in kleur : tuinwerkzaamheden in de siertuin, de moestuin en de fruittuin in woord en beeld",
+      "authors": [
+        "Willem Reindert Oudshoorn"
+      ],
+      "subjects": [
+        "tuinonderhoud"
+      ],
+      "responsibility": "Praktisch tuinieren in kleur : tuinwerkzaamheden in de siertuin, de moestuin en de fruittuin in woord en beeld / Wim Oudshoorn ; [tek. Marjolein Bastin ... et al. ; woord vooraf door Paul ter Straeten]",
+      "isbn": "9021004097",
+      "year": 1982
+    },
+    {
+      "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+      "endpoint": "https://data.bibliotheken.nl/sparql",
+      "id": "http://data.bibliotheken.nl/id/nbt/p822835606",
+      "title": "Twaalf maanden tuinieren",
+      "authors": [],
+      "subjects": [
+        "tuinonderhoud"
+      ],
+      "responsibility": "Twaalf maanden tuinieren / [adviseur Roy Hay ... et al. ; met medew. van William Abbott ... et al. ; vert. uit het Engels]",
+      "isbn": "9064070393",
+      "year": 1979
+    },
+    {
+      "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+      "endpoint": "https://data.bibliotheken.nl/sparql",
+      "id": "http://data.bibliotheken.nl/id/nbt/p841413541",
+      "title": "Groenten uit eigen tuin : biologisch tuinieren van maand tot maand",
+      "authors": [
+        "Hans van den Bosch"
+      ],
+      "subjects": [
+        "groenteteelt",
+        "duurzame landbouw"
+      ],
+      "responsibility": "Groenten uit eigen tuin : biologisch tuinieren van maand tot maand / Hans van den Bosch, Harrie Ernst",
+      "isbn": "9062483763",
+      "year": 1984
+    },
+    {
+      "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+      "endpoint": "https://data.bibliotheken.nl/sparql",
+      "id": "http://data.bibliotheken.nl/id/nbt/p852844239",
+      "title": "Beter tuinieren : een visuele handleiding bij de oplossing van uw tuinproblemen",
+      "authors": [
+        "Rob Herwig"
+      ],
+      "subjects": [
+        "tuinonderhoud"
+      ],
+      "responsibility": "Beter tuinieren : een visuele handleiding bij de oplossing van uw tuinproblemen / Rob Herwig",
+      "isbn": "9010009815",
+      "year": 1971
+    }
+  ]
+}

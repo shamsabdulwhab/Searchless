@@ -1,0 +1,44 @@
+{
+  "languages": [
+    {
+      "id": "lang-03",
+      "type": "cover",
+      "provider": "open-library",
+      "isbn": "9789067652681",
+      "file": "lang-03-cover.jpg",
+      "acceptedHash": "62bb3ef325beee29b62bd2c3c90e6b9f8283f0397f3e83126460d56855e53e58"
+    },
+    {
+      "id": "lang-02",
+      "type": "title-page",
+      "provider": "google-books",
+      "isbn": "9789020420456",
+      "file": "lang-02-title.jpg",
+      "acceptedHash": "6287bb120cd4d965354889d313b363110963cdbf87165a206e745b1034283859"
+    },
+    {
+      "id": "lang-08",
+      "type": "title-page",
+      "provider": "open-library",
+      "isbn": "9053830324",
+      "file": "lang-08-title.jpg",
+      "acceptedHash": "39a94015533f8c61df084441284a41c1e55f23fdc464c347bdb0d6f424c18ab8"
+    },
+    {
+      "id": "lang-09",
+      "type": "title-page",
+      "provider": "open-library",
+      "isbn": "9001869971",
+      "file": "lang-09-title.jpg",
+      "acceptedHash": "91e202706d355d9d5f9eb80aa21d50ade5113daf3b63a3f660cbcde4d3c7bae3"
+    },
+    {
+      "id": "lang-12",
+      "type": "title-page",
+      "provider": "open-library",
+      "isbn": "9068904132",
+      "file": "lang-12-title.jpg",
+      "acceptedHash": "2ff3895360bbfd9b42a6ca4919dfcf1f1104d1a64b664d24521aad337b34836b"
+    }
+  ]
+}

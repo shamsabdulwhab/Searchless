@@ -1,0 +1,54 @@
+{
+  "languages": {
+    "lang-03": {
+      "type": "cover",
+      "src": "/images/languages/books/lang-03-cover.jpg",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9789067652681",
+        "url": "https://covers.openlibrary.org/b/isbn/9789067652681-L.jpg?default=false"
+      }
+    },
+    "lang-02": {
+      "type": "title-page",
+      "src": "/images/languages/books/lang-02-title.jpg",
+      "source": {
+        "provider": "google-books",
+        "label": "Google Books",
+        "isbn": "9789020420456",
+        "url": "https://books.google.com/books/content?vid=ISBN9789020420456&printsec=frontcover&img=1&zoom=1"
+      }
+    },
+    "lang-08": {
+      "type": "title-page",
+      "src": "/images/languages/books/lang-08-title.jpg",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9053830324",
+        "url": "https://covers.openlibrary.org/b/isbn/9053830324-L.jpg?default=false"
+      }
+    },
+    "lang-09": {
+      "type": "title-page",
+      "src": "/images/languages/books/lang-09-title.jpg",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9001869971",
+        "url": "https://covers.openlibrary.org/b/isbn/9001869971-L.jpg?default=false"
+      }
+    },
+    "lang-12": {
+      "type": "title-page",
+      "src": "/images/languages/books/lang-12-title.jpg",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9068904132",
+        "url": "https://covers.openlibrary.org/b/isbn/9068904132-L.jpg?default=false"
+      }
+    }
+  }
+}
