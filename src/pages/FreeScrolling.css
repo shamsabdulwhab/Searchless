@@ -399,6 +399,12 @@
   box-shadow: 0 0 10px rgba(245, 160, 74, 0.7);
 }
 
+.time-dot[data-kind="exhibition"]:hover,
+.time-dot[data-kind="exhibition"]:focus-visible {
+  outline-color: #6fbfa0;
+  box-shadow: 0 0 10px rgba(111, 191, 160, 0.7);
+}
+
 .time-year-label {
   height: 46px;
   margin: 0;
@@ -682,6 +688,11 @@
   border-color: #f28c28;
 }
 
+.scroll-picture[data-kind="exhibition"],
+.scroll-card[data-kind="exhibition"] {
+  border-color: #6fbfa0;
+}
+
 .scroll-picture {
   position: absolute;
   background: #16304e;
@@ -727,6 +738,11 @@
 .scroll-picture[data-kind="event"]:hover,
 .scroll-picture[data-kind="event"]:focus-within {
   box-shadow: 0 0 0 2px #f5a04a, 0 0 18px rgba(245, 160, 74, 0.32), 0 16px 34px rgba(2, 8, 20, 0.5);
+}
+
+.scroll-picture[data-kind="exhibition"]:hover,
+.scroll-picture[data-kind="exhibition"]:focus-within {
+  box-shadow: 0 0 0 2px #6fbfa0, 0 0 18px rgba(111, 191, 160, 0.32), 0 16px 34px rgba(2, 8, 20, 0.5);
 }
 
 .scroll-picture:hover img,
@@ -793,6 +809,11 @@
 .scroll-card[data-kind="event"]:hover,
 .scroll-card[data-kind="event"]:focus-within {
   box-shadow: 0 0 0 2px #f5a04a, 0 0 18px rgba(245, 160, 74, 0.32), 0 16px 34px rgba(2, 8, 20, 0.5);
+}
+
+.scroll-card[data-kind="exhibition"]:hover,
+.scroll-card[data-kind="exhibition"]:focus-within {
+  box-shadow: 0 0 0 2px #6fbfa0, 0 0 18px rgba(111, 191, 160, 0.32), 0 16px 34px rgba(2, 8, 20, 0.5);
 }
 
 .scroll-card-hit {
@@ -952,6 +973,11 @@
   box-shadow: inset 0 0 0 1px #f28c28;
 }
 
+.scroll-legend button.is-selected[data-kind="exhibition"] {
+  background: rgba(111, 191, 160, 0.22);
+  box-shadow: inset 0 0 0 1px #6fbfa0;
+}
+
 .scroll-legend i {
   width: 14px;
   height: 14px;
@@ -964,6 +990,10 @@
 
 .scroll-legend i[data-kind="event"] {
   border-color: #f28c28;
+}
+
+.scroll-legend i[data-kind="exhibition"] {
+  border-color: #6fbfa0;
 }
 
 .scroll-detail {

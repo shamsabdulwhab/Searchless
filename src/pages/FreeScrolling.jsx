@@ -11,7 +11,7 @@ import ThemeMark from "./ThemeMark";
 import "./FreeScrolling.css";
 
 const PICTURE_SIZE = { w: 300, h: 220 };
-const KIND_LABEL = { book: "Book", workshop: "Workshop", event: "Event" };
+const KIND_LABEL = { book: "Book", workshop: "Workshop", event: "Event", exhibition: "Exhibition" };
 
 function hashString(value) {
   let hash = 2166136261;
@@ -26,12 +26,13 @@ function hashString(value) {
 function assignContentTypes(items, cluster) {
   const count = items.length;
   if (!count) return items;
-  let books = Math.round(count * 0.8);
+  let books = Math.round(count * 0.75);
   let workshops = Math.round(count * 0.1);
-  let events = count - books - workshops;
-  if (events < 0) {
-    books += events;
-    events = 0;
+  let events = Math.round(count * 0.1);
+  let exhibitions = count - books - workshops - events;
+  if (exhibitions < 0) {
+    books += exhibitions;
+    exhibitions = 0;
   }
   if (count >= 8 && workshops < 1) {
     workshops = 1;
@@ -41,10 +42,19 @@ function assignContentTypes(items, cluster) {
     events = 1;
     books -= 1;
   }
+  if (count >= 8 && exhibitions < 1) {
+    exhibitions = 1;
+    books -= 1;
+  }
   const seed = hashString(cluster);
   const order = items.map((item, index) => index);
   order.sort((a, b) => (hashString(items[a].id) ^ seed) - (hashString(items[b].id) ^ seed));
-  const types = [...Array(books).fill("book"), ...Array(workshops).fill("workshop"), ...Array(events).fill("event")];
+  const types = [
+    ...Array(books).fill("book"),
+    ...Array(workshops).fill("workshop"),
+    ...Array(events).fill("event"),
+    ...Array(exhibitions).fill("exhibition"),
+  ];
   const assigned = items.map((item) => ({ ...item }));
   order.forEach((index, rank) => {
     assigned[index].contentType = types[rank];
@@ -301,10 +311,11 @@ const TYPE_LABELS = {
   book: "Books",
   workshop: "Workshops",
   event: "Events & Activities",
+  exhibition: "Exhibitions",
 };
 
 function layoutByType(items) {
-  const groups = ["book", "workshop", "event"].flatMap((key) => {
+  const groups = ["book", "workshop", "event", "exhibition"].flatMap((key) => {
     const members = items.filter((item) => (item.contentType || "book") === key);
     if (!members.length) return [];
     const hole = { x: -240, y: -70, w: 480, h: 160 };
@@ -390,18 +401,19 @@ function timelineGroups(items, note, present) {
 }
 
 function interleaveKinds(items) {
-  const buckets = { book: [], workshop: [], event: [] };
+  const buckets = { book: [], workshop: [], event: [], exhibition: [] };
   for (const picture of items) {
     const kind = buckets[picture.contentType] ? picture.contentType : "book";
     buckets[kind].push(picture);
   }
   for (const list of Object.values(buckets)) list.sort((a, b) => String(a.id).localeCompare(String(b.id)));
   const mixed = [];
-  const length = Math.max(buckets.book.length, buckets.workshop.length, buckets.event.length);
+  const length = Math.max(buckets.book.length, buckets.workshop.length, buckets.event.length, buckets.exhibition.length);
   for (let index = 0; index < length; index += 1) {
     if (buckets.book[index]) mixed.push(buckets.book[index]);
     if (buckets.workshop[index]) mixed.push(buckets.workshop[index]);
     if (buckets.event[index]) mixed.push(buckets.event[index]);
+    if (buckets.exhibition[index]) mixed.push(buckets.exhibition[index]);
   }
   return mixed;
 }
@@ -590,8 +602,8 @@ function packCluster(items, box, holes) {
 
 function buildKindLayouts() {
   const floaters = [...typedGaps, ...typedBridges];
-  const layouts = { book: new Map(), workshop: new Map(), event: new Map() };
-  ["book", "workshop", "event"].forEach((kind) => {
+  const layouts = { book: new Map(), workshop: new Map(), event: new Map(), exhibition: new Map() };
+  ["book", "workshop", "event", "exhibition"].forEach((kind) => {
     themeClusters.forEach((cluster) => {
       const box = groupBounds(cluster.items);
       const members = cluster.items.filter((item) => (item.contentType || "book") === kind);
@@ -632,6 +644,7 @@ const LEGEND_FILTERS = [
   { kind: "book", label: "Books" },
   { kind: "workshop", label: "Workshops" },
   { kind: "event", label: "Events & Activities" },
+  { kind: "exhibition", label: "Exhibitions" },
 ];
 
 function layoutPlantingCollage(items) {
@@ -1388,12 +1401,12 @@ export default function FreeScrolling() {
               <button
                 type="button"
                 data-kind={item.kind}
+                aria-label={item.label}
                 aria-pressed={kindFilter === item.kind}
                 className={kindFilter === item.kind ? "is-selected" : ""}
                 onClick={() => setKindFilter((current) => (current === item.kind ? null : item.kind))}
               >
                 <i data-kind={item.kind} />
-                {item.label}
               </button>
             </li>
           ))}
