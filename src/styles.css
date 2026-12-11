@@ -4,7 +4,7 @@
   --muted: #a39e94;
   --faint: #7a756c;
   --line: rgba(244, 241, 234, 0.2);
-  --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --serif: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: "Inter", "Segoe UI", sans-serif;
   --header: 76px;
 }
@@ -21,7 +21,7 @@ body {
   margin: 0;
   color: var(--ink);
   background: var(--bg);
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-weight: 400;
   line-height: 1.45;
 }
@@ -247,7 +247,7 @@ main {
 .because {
   margin: 10px 0 0;
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 0.98rem;
   font-weight: 400;
   line-height: 1.5;
@@ -290,7 +290,7 @@ footer {
   margin: 0 auto;
   padding: 0 28px 48px;
   color: var(--faint);
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 0.92rem;
 }
 
@@ -330,7 +330,7 @@ footer {
   grid-template-columns: 72px 1fr;
   gap: 8px 12px;
   margin: 16px 0 0;
-  font-family: var(--serif);
+  font-family: var(--sans);
 }
 
 .facts dt {

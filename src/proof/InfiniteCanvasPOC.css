@@ -1,0 +1,12 @@
+.infinite-canvas-poc {
+  position: fixed;
+  z-index: 1;
+  inset: 0;
+  background: #f7f4ee;
+  color: #161616;
+  font-family: ui-monospace, monospace;
+  font-size: 12px;
+  --color-loader-bg: #f7f4ee;
+  --color-loader-bar-bg: rgba(101, 82, 60, 0.1);
+  --color-loader-bar-fill: rgb(101, 82, 60);
+}

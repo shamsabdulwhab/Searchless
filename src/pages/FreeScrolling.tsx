@@ -14,6 +14,8 @@ import { THEMES, layoutThemeCollage } from "../scrolling/themeCollage";
 import { layoutLanguageConstellation } from "../scrolling/languageLayout";
 import { arrangeThemeMap } from "../scrolling/themeMap";
 import { buildThemeClusters } from "../scrolling/themeContent";
+import { InfiniteCanvasPOC } from "../proof/InfiniteCanvasPOC";
+import type { MediaItem } from "../proof/infinite-canvas/types";
 import "./FreeScrolling.css";
 
 const PICTURE_SIZE = { w: 300, h: 220 };
@@ -560,10 +562,23 @@ function yearFromTitle(title: string | undefined) {
   return years.length ? years[years.length - 1] : null;
 }
 
-function publicationYear(picture: { year?: number }) {
-  const value = Number(picture.year);
+function publicationYear(picture: { year?: number; catalogue?: { year?: number } }) {
+  const value = Number(picture.year ?? picture.catalogue?.year);
   if (Number.isFinite(value) && value >= 1500 && value <= 2026) return value;
   return null;
+}
+
+function displayedOnTheme<T extends LibraryPicture>(picture: T): T {
+  const found = picture.bookImage?.src ? picture.bookImage : bookImageFor(picture.id);
+  if (!found?.src) return { ...picture, image: picture.image || picture.src };
+  return {
+    ...picture,
+    bookImage: found,
+    src: found.src,
+    image: found.src,
+    displayBookImage: true,
+    coverUnavailable: false,
+  };
 }
 
 function timelineGroups(items: LibraryPicture[], note: string) {
@@ -579,29 +594,30 @@ function timelineGroups(items: LibraryPicture[], note: string) {
   return { dated, undated };
 }
 
-const timelineSources = [
-  timelineGroups(communityCollage.items, "A picture in the Community collection. It is not a confirmed community programme at Bibliotheek Eindhoven."),
-  timelineGroups(typedPlanting, "A picture in the Planting collection. It is not a confirmed garden programme at Bibliotheek Eindhoven."),
-  timelineGroups(typedGaps, "A picture in the open space between Planting and the collections beside it. It is not a confirmed programme at Bibliotheek Eindhoven."),
-  timelineGroups(typedBridges, "A picture placed in the space between two collections."),
-  timelineGroups(languageCollage.items, "A picture in the Languages collection. It is not a confirmed language course at Bibliotheek Eindhoven."),
-  timelineGroups(historyCollage.items, "A picture in the History collection. It is not a book or event at Bibliotheek Eindhoven."),
-  timelineGroups(technologyCollage.items, ""),
-];
-const seenTimelineIds = new Set<string>();
-const datedTimeline: Array<LibraryPicture & { year: number; typeNote: string }> = [];
-for (const group of timelineSources) {
-  for (const picture of group.dated) {
-    if (seenTimelineIds.has(picture.id)) continue;
-    seenTimelineIds.add(picture.id);
-    datedTimeline.push(picture);
-  }
+const seenThemeIds = new Set<string>();
+const themeCollection: LibraryPicture[] = [];
+for (const picture of themeMap.items) {
+  if (seenThemeIds.has(picture.id)) continue;
+  seenThemeIds.add(picture.id);
+  themeCollection.push(displayedOnTheme(picture));
 }
-const periodHidden = new Set(["c005", "c055", "community-20", "exhibition"]);
-const timePictures = datedTimeline.filter((picture) => !periodHidden.has(picture.id));
+const timePictures = timelineGroups(themeCollection, "").dated;
+const galleryMedia: MediaItem[] = themeCollection.flatMap((picture) => {
+  const url = picture.image || picture.src;
+  if (!url) return [];
+  return [{
+    url,
+    id: picture.id,
+    width: picture.w && picture.w > 0 ? picture.w : 158,
+    height: picture.h && picture.h > 0 ? picture.h : 116,
+    title: picture.title,
+    artist: picture.catalogue?.authors?.filter(Boolean).join(", ") || picture.artist || "",
+    ...(picture.year != null ? { year: String(picture.year) } : {}),
+  }];
+});
 
-const timeStart = Math.min(...timePictures.map((picture) => picture.year));
-const timeEnd = Math.max(...timePictures.map((picture) => picture.year));
+const timeStart = timePictures.length ? Math.min(...timePictures.map((picture) => picture.year)) : 0;
+const timeEnd = timePictures.length ? Math.max(...timePictures.map((picture) => picture.year)) : 0;
 const PERIOD_GAP = 8;
 
 function periodTile(id: string) {
@@ -1180,6 +1196,24 @@ const focus = openingFocus(themeMap.captions.map((caption) => ({ ...caption, w: 
 
 const VIEW_KEY = "searchless-scroll-view-themes";
 
+function sheetFromLibraryPicture(picture: LibraryPicture): SheetPicture {
+  const kind = picture.catalogueUnavailable ? "" : (picture.contentType || "book");
+  const label = kind ? labelFor(kind) || "" : "";
+  if (picture.catalogue) return { ...picture, image: picture.image || picture.src, type: label, sample: false };
+  if (picture.detail) return { ...picture, image: picture.image || picture.src, type: label };
+  return {
+    image: picture.image || picture.src,
+    type: label,
+    title: picture.title,
+    detail: [picture.artist, picture.license].filter(Boolean).join(". "),
+    sample: true,
+  };
+}
+
+function canvasPicture(url: string): LibraryPicture | undefined {
+  return themeCollection.find((item) => item.image === url || item.src === url);
+}
+
 function clampScale(value: number) {
   return Math.min(MAX_SCALE, Math.max(MIN_SCALE, value));
 }
@@ -1407,7 +1441,7 @@ export default function FreeScrolling() {
   }
 
   return (
-    <div className={`free-scroll${perspective === "period" ? " is-period" : ""}`}>
+    <div className={`free-scroll${perspective === "period" ? " is-period" : ""}${perspective === "type" ? " is-type" : ""}`}>
       <header className="scroll-ui scroll-top">
         <div>
           <p className="scroll-kicker">Searchless Library</p>
@@ -1429,7 +1463,7 @@ export default function FreeScrolling() {
             className={perspective === "type" ? "is-active" : ""}
             onClick={() => setPerspective("type")}
           >
-            Type
+            Gallery
           </button>
           <button
             type="button"
@@ -1564,11 +1598,24 @@ export default function FreeScrolling() {
         </div>
       </div>
 
+      {perspective === "type" && (
+        <InfiniteCanvasPOC
+          embedded
+          media={galleryMedia}
+          onSelect={(item) => {
+            if (!item) return;
+            const picture = (item.id && themeCollection.find((entry) => entry.id === item.id)) || canvasPicture(item.url);
+            if (!picture) return;
+            setSelected(sheetFromLibraryPicture(picture));
+          }}
+        />
+      )}
+
       {perspective === "period" && <TimeExplore onSelect={setSelected} origins={periodOrigins} />}
 
       {perspective === "theme" && (
         <div className={`scroll-ui scroll-legend${legendOpen ? " is-open" : ""}`}>
-          <div className="scroll-legend-panel" {...(legendOpen ? {} : { inert: "" })}>
+          <div className="scroll-legend-panel" inert={!legendOpen}>
             <div className="scroll-legend-row" role="group" aria-label="Content types">
               <button
                 type="button"

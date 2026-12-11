@@ -2,13 +2,13 @@
   position: fixed;
   inset: 0;
   overflow: hidden;
-  color: #e7f0fa;
+  color: #1c1915;
   background:
-    radial-gradient(1100px 640px at 16% -10%, rgba(82, 140, 204, 0.28), transparent 62%),
-    radial-gradient(820px 680px at 92% 110%, rgba(36, 74, 132, 0.5), transparent 60%),
-    radial-gradient(640px 460px at 48% 42%, rgba(28, 58, 108, 0.28), transparent 70%),
-    linear-gradient(168deg, #12203a 0%, #0a1426 48%, #0c1830 100%);
-  font-family: "Newsreader", "Iowan Old Style", Palatino, Georgia, serif;
+    radial-gradient(1100px 640px at 16% -10%, rgba(255, 252, 247, 0.95), transparent 62%),
+    radial-gradient(820px 680px at 92% 110%, rgba(226, 220, 210, 0.72), transparent 60%),
+    radial-gradient(640px 460px at 48% 42%, rgba(244, 239, 230, 0.8), transparent 70%),
+    linear-gradient(168deg, #f7f4ee 0%, #f3efe8 48%, #e8e2d8 100%);
+  font-family: "Inter", "Segoe UI", sans-serif;
 }
 
 .free-scroll button,
@@ -28,7 +28,7 @@
   gap: 16px;
   padding: 18px 22px 28px;
   pointer-events: none;
-  background: linear-gradient(rgba(8, 16, 32, 0.78), rgba(8, 16, 32, 0));
+  background: linear-gradient(rgba(247, 244, 238, 0.94), rgba(247, 244, 238, 0));
 }
 
 .scroll-top a,
@@ -49,16 +49,16 @@
   margin: 0;
   padding: 4px;
   border-radius: 999px;
-  background: rgba(10, 20, 38, 0.78);
-  border: 1px solid rgba(158, 204, 240, 0.28);
-  box-shadow: 0 10px 28px rgba(2, 6, 16, 0.45), 0 0 22px rgba(126, 182, 232, 0.14);
+  background: rgba(255, 252, 247, 0.92);
+  border: 1px solid rgba(44, 38, 30, 0.12);
+  box-shadow: 0 10px 28px rgba(48, 40, 28, 0.08);
 }
 
 .scroll-tabs button {
   border: 0;
   border-radius: 999px;
   background: transparent;
-  color: #9bb6d2;
+  color: #5c564c;
   font-family: "Inter", "Segoe UI", sans-serif;
   font-size: 0.74rem;
   font-weight: 500;
@@ -69,12 +69,13 @@
 }
 
 .scroll-tabs button.is-active {
-  background: #8ec4f0;
-  color: #07111e;
-  box-shadow: 0 0 16px rgba(142, 196, 240, 0.5);
+  background: #2c2824;
+  color: #f7f4ee;
+  box-shadow: none;
 }
 
-.free-scroll.is-period .scroll-stage {
+.free-scroll.is-period .scroll-stage,
+.free-scroll.is-type .scroll-stage {
   visibility: hidden;
 }
 
@@ -127,7 +128,7 @@
   font-weight: 500;
   letter-spacing: 0.06em;
   text-align: center;
-  color: #e7f0fa;
+  color: #1c1915;
   white-space: nowrap;
   pointer-events: none;
 }
@@ -144,9 +145,9 @@
   gap: 12px;
   width: min(360px, calc(100% - 44px));
   padding: 8px;
-  background: rgba(10, 20, 38, 0.88);
-  border: 1px solid rgba(158, 204, 240, 0.28);
-  box-shadow: 0 12px 28px rgba(2, 6, 16, 0.45);
+  background: rgba(255, 252, 247, 0.94);
+  border: 1px solid rgba(44, 38, 30, 0.12);
+  box-shadow: 0 12px 28px rgba(48, 40, 28, 0.08);
 }
 
 .time-preview img {
@@ -157,7 +158,7 @@
 
 .time-preview p {
   margin: 0;
-  color: #e7f0fa;
+  color: #1c1915;
   font-size: 0.95rem;
   line-height: 1.25;
 }
@@ -168,7 +169,7 @@
   font-size: 0.68rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #9fd0f4;
+  color: #6b645b;
 }
 
 .time-viewport {
@@ -207,16 +208,16 @@
   gap: 4px;
   padding: 4px;
   border-radius: 999px;
-  background: rgba(10, 20, 38, 0.78);
-  border: 1px solid rgba(158, 204, 240, 0.28);
-  box-shadow: 0 10px 28px rgba(2, 6, 16, 0.45);
+  background: rgba(255, 252, 247, 0.92);
+  border: 1px solid rgba(44, 38, 30, 0.12);
+  box-shadow: 0 10px 28px rgba(48, 40, 28, 0.08);
 }
 
 .canvas-zoom button {
   border: 0;
   border-radius: 999px;
   background: transparent;
-  color: #e7f0fa;
+  color: #1c1915;
   font-family: "Inter", "Segoe UI", sans-serif;
   font-size: 0.78rem;
   font-weight: 500;
@@ -229,13 +230,13 @@
 
 .canvas-zoom button:hover,
 .canvas-zoom button:focus-visible {
-  background: #8ec4f0;
-  color: #07111e;
+  background: #2c2824;
+  color: #f7f4ee;
   outline: none;
 }
 
 .canvas-zoom button:disabled {
-  color: rgba(155, 182, 210, 0.4);
+  color: rgba(44, 38, 30, 0.28);
   cursor: default;
   background: transparent;
 }
@@ -254,7 +255,7 @@
   font-weight: 600;
   letter-spacing: 0.01em;
   line-height: 1;
-  box-shadow: 0 6px 16px rgba(2, 6, 16, 0.28);
+  box-shadow: 0 6px 16px rgba(48, 40, 28, 0.1);
 }
 
 .time-axis {
@@ -274,7 +275,7 @@
   right: 0;
   bottom: 46px;
   height: 1px;
-  background: rgba(184, 214, 240, 0.38);
+  background: rgba(44, 38, 30, 0.18);
   pointer-events: none;
 }
 
@@ -295,7 +296,7 @@
   width: 1px;
   height: 16px;
   margin-bottom: -1px;
-  background: rgba(210, 228, 246, 0.8);
+  background: rgba(44, 38, 30, 0.35);
 }
 
 .time-stack {
@@ -309,7 +310,7 @@
   padding: 0;
   border: 0;
   border-radius: 2px;
-  background: #12203a;
+  background: #f3eee6;
   overflow: visible;
   cursor: pointer;
 }
@@ -330,7 +331,7 @@
 
 .time-dot.is-hot img {
   transform: scale(1.12);
-  box-shadow: 0 14px 28px rgba(2, 6, 16, 0.5);
+  box-shadow: 0 14px 28px rgba(48, 40, 28, 0.16);
 }
 
 .time-caption {
@@ -344,8 +345,8 @@
   gap: 2px;
   padding: 8px;
   border-radius: 2px;
-  background: rgba(7, 17, 30, 0.88);
-  color: #e7f0fa;
+  background: rgba(255, 252, 247, 0.94);
+  color: #1c1915;
   text-align: left;
   pointer-events: none;
 }
@@ -363,7 +364,7 @@
   font-style: normal;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #9fd0f4;
+  color: #6b645b;
 }
 
 .time-caption strong {
@@ -371,20 +372,20 @@
   overflow: hidden;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
-  font-family: "Newsreader", Georgia, serif;
+  font-family: "Source Serif 4", Georgia, serif;
   font-size: 0.92rem;
   font-weight: 500;
   line-height: 1.2;
   letter-spacing: 0;
   text-transform: none;
-  color: #e7f0fa;
+  color: #1c1915;
 }
 
 .time-dot:hover,
 .time-dot:focus-visible {
   z-index: 2;
-  outline: 2px solid #9fd0f4;
-  box-shadow: 0 0 10px rgba(159, 208, 244, 0.7);
+  outline: 2px solid #507db0;
+  box-shadow: 0 8px 18px rgba(48, 40, 28, 0.12);
 }
 
 .time-dot[data-kind="workshop"]:hover,
@@ -416,14 +417,14 @@
   font-weight: 500;
   letter-spacing: 0.06em;
   text-align: center;
-  color: #e7f0fa;
+  color: #1c1915;
   white-space: nowrap;
   cursor: pointer;
 }
 
 .time-year-label:hover,
 .time-year-label:focus-visible {
-  color: #8ec4f0;
+  color: #5c564c;
   outline: none;
 }
 
@@ -448,7 +449,7 @@
   font-weight: 500;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #9fd0f4;
+  color: #6b645b;
 }
 
 .free-scroll h1 {
@@ -456,7 +457,7 @@
   font-size: 1.7rem;
   font-weight: 500;
   letter-spacing: -0.02em;
-  color: #e7f0fa;
+  color: #1c1915;
 }
 
 .scroll-nav {
@@ -465,7 +466,7 @@
 }
 
 .scroll-link {
-  color: #9fd0f4;
+  color: #6b645b;
   font-family: "Inter", "Segoe UI", sans-serif;
   font-size: 0.72rem;
   font-weight: 500;
@@ -476,7 +477,7 @@
 
 .scroll-link:hover,
 .scroll-link:focus-visible {
-  color: #e7f0fa;
+  color: #1c1915;
 }
 
 .scroll-stage {
@@ -505,8 +506,8 @@
   flex-direction: column;
   justify-content: center;
   margin: 0;
-  color: #e7f0fa;
-  font-family: "Newsreader", Georgia, serif;
+  color: #1c1915;
+  font-family: "Source Serif 4", Georgia, serif;
   font-size: 1.2rem;
   line-height: 1.35;
   text-align: center;
@@ -528,8 +529,8 @@
   flex-direction: column;
   justify-content: flex-start;
   margin: 0;
-  color: #c9ddd4;
-  font-family: "Newsreader", Georgia, serif;
+  color: #6b645b;
+  font-family: "Source Serif 4", Georgia, serif;
   font-size: 1.45rem;
   line-height: 1.35;
   text-align: center;
@@ -541,7 +542,7 @@
 .planting-caption span {
   display: block;
   margin-bottom: 0;
-  color: #e7f4ee;
+  color: #1c1915;
   font-size: 4.6rem;
   font-weight: 500;
   letter-spacing: -0.04em;
@@ -556,7 +557,7 @@
   align-items: center;
   justify-content: center;
   margin: 0;
-  font-family: "Newsreader", Georgia, serif;
+  font-family: "Source Serif 4", Georgia, serif;
   font-size: 1.35rem;
   line-height: 1.35;
   text-align: center;
@@ -564,11 +565,11 @@
 }
 
 .theme-map-caption {
-  color: #e4d3be;
+  color: #6b645b;
 }
 
 .theme-map-caption span {
-  color: #f6eee4;
+  color: #1c1915;
 }
 
 .collage-caption span {
@@ -581,19 +582,19 @@
 }
 
 .collage-caption-technology {
-  color: #c5daf0;
+  color: #3d5f82;
 }
 
 .collage-caption-technology span {
-  color: #eaf3fb;
+  color: #1c1915;
 }
 
 .collage-caption-languages {
-  color: #e4d3be;
+  color: #6b645b;
 }
 
 .collage-caption-languages span {
-  color: #f6eee4;
+  color: #1c1915;
 }
 
 .language-subtheme {
@@ -601,40 +602,40 @@
   z-index: 3;
   margin: 0;
   overflow: hidden;
-  font-family: "Newsreader", Georgia, serif;
+  font-family: "Source Serif 4", Georgia, serif;
   font-size: 0.98rem;
   line-height: 1.15;
   text-align: center;
-  color: #f6eee4;
+  color: #1c1915;
   pointer-events: none;
 }
 
 .collage-caption-history {
-  color: #e6d4b4;
+  color: #6b645b;
 }
 
 .collage-caption-history span {
-  color: #f7f0e4;
+  color: #1c1915;
 }
 
 .collage-caption-community {
-  color: #f0d0ce;
+  color: #8d4543;
 }
 
 .collage-caption-community span {
-  color: #fbeeee;
+  color: #5c3a38;
 }
 
 .collage-caption-book span {
-  color: #d4e8f8;
+  color: #2a4f78;
 }
 
 .collage-caption-workshop span {
-  color: #f6d0ce;
+  color: #8d4543;
 }
 
 .collage-caption-event span {
-  color: #f8d7a4;
+  color: #8a5414;
 }
 
 .scroll-picture.collage-hero,
@@ -644,7 +645,7 @@
   border-width: 3px;
   border-radius: var(--radius, 18px);
   background: transparent;
-  box-shadow: 0 16px 34px rgba(2, 8, 20, 0.46);
+  box-shadow: 0 16px 34px rgba(48, 40, 28, 0.12);
   transform: rotate(var(--tilt, 0deg));
 }
 
@@ -665,7 +666,7 @@
   border-width: 0;
   border-radius: var(--radius, 18px);
   background: transparent;
-  box-shadow: 0 16px 34px rgba(2, 8, 20, 0.46);
+  box-shadow: 0 16px 34px rgba(48, 40, 28, 0.12);
   transform: rotate(var(--tilt, 0deg));
 }
 
@@ -709,8 +710,8 @@
 
 .scroll-picture {
   position: absolute;
-  background: #16304e;
-  box-shadow: 0 10px 28px rgba(2, 8, 20, 0.42);
+  background: #f3eee6;
+  box-shadow: 0 10px 28px rgba(48, 40, 28, 0.1);
   overflow: hidden;
 }
 
@@ -764,22 +765,22 @@
 
 .scroll-picture[data-kind="book"]:hover,
 .scroll-picture[data-kind="book"]:focus-within {
-  box-shadow: 0 0 0 2px #7eb6ea, 0 0 18px rgba(126, 182, 234, 0.35), 0 16px 34px rgba(2, 8, 20, 0.5);
+  box-shadow: 0 0 0 2px #7eb6ea, 0 0 18px rgba(126, 182, 234, 0.35), 0 16px 34px rgba(48, 40, 28, 0.14);
 }
 
 .scroll-picture[data-kind="workshop"]:hover,
 .scroll-picture[data-kind="workshop"]:focus-within {
-  box-shadow: 0 0 0 2px #e08b88, 0 0 18px rgba(224, 139, 136, 0.32), 0 16px 34px rgba(2, 8, 20, 0.5);
+  box-shadow: 0 0 0 2px #e08b88, 0 0 18px rgba(224, 139, 136, 0.32), 0 16px 34px rgba(48, 40, 28, 0.14);
 }
 
 .scroll-picture[data-kind="event"]:hover,
 .scroll-picture[data-kind="event"]:focus-within {
-  box-shadow: 0 0 0 2px #f5a04a, 0 0 18px rgba(245, 160, 74, 0.32), 0 16px 34px rgba(2, 8, 20, 0.5);
+  box-shadow: 0 0 0 2px #f5a04a, 0 0 18px rgba(245, 160, 74, 0.32), 0 16px 34px rgba(48, 40, 28, 0.14);
 }
 
 .scroll-picture[data-kind="exhibition"]:hover,
 .scroll-picture[data-kind="exhibition"]:focus-within {
-  box-shadow: 0 0 0 2px #6fbfa0, 0 0 18px rgba(111, 191, 160, 0.32), 0 16px 34px rgba(2, 8, 20, 0.5);
+  box-shadow: 0 0 0 2px #6fbfa0, 0 0 18px rgba(111, 191, 160, 0.32), 0 16px 34px rgba(48, 40, 28, 0.14);
 }
 
 .scroll-picture:hover img,
@@ -796,9 +797,9 @@
   flex-direction: column;
   gap: 3px;
   padding: 28px 10px 10px;
-  background: linear-gradient(transparent, rgba(6, 12, 24, 0.92));
-  color: #e7f0fa;
-  font-family: "Newsreader", Georgia, serif;
+  background: linear-gradient(transparent, rgba(247, 244, 238, 0.94));
+  color: #1c1915;
+  font-family: "Source Serif 4", Georgia, serif;
   font-size: 0.95rem;
   line-height: 1.25;
   text-align: left;
@@ -818,13 +819,13 @@
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #9fd0f4;
+  color: #6b645b;
 }
 
 .scroll-card {
   position: absolute;
-  background: #16304e;
-  box-shadow: 0 10px 28px rgba(2, 8, 20, 0.42);
+  background: #f3eee6;
+  box-shadow: 0 10px 28px rgba(48, 40, 28, 0.1);
 }
 
 .scroll-card:hover,
@@ -835,22 +836,22 @@
 
 .scroll-card[data-kind="book"]:hover,
 .scroll-card[data-kind="book"]:focus-within {
-  box-shadow: 0 0 0 2px #7eb6ea, 0 0 18px rgba(126, 182, 234, 0.35), 0 16px 34px rgba(2, 8, 20, 0.5);
+  box-shadow: 0 0 0 2px #7eb6ea, 0 0 18px rgba(126, 182, 234, 0.35), 0 16px 34px rgba(48, 40, 28, 0.14);
 }
 
 .scroll-card[data-kind="workshop"]:hover,
 .scroll-card[data-kind="workshop"]:focus-within {
-  box-shadow: 0 0 0 2px #e08b88, 0 0 18px rgba(224, 139, 136, 0.32), 0 16px 34px rgba(2, 8, 20, 0.5);
+  box-shadow: 0 0 0 2px #e08b88, 0 0 18px rgba(224, 139, 136, 0.32), 0 16px 34px rgba(48, 40, 28, 0.14);
 }
 
 .scroll-card[data-kind="event"]:hover,
 .scroll-card[data-kind="event"]:focus-within {
-  box-shadow: 0 0 0 2px #f5a04a, 0 0 18px rgba(245, 160, 74, 0.32), 0 16px 34px rgba(2, 8, 20, 0.5);
+  box-shadow: 0 0 0 2px #f5a04a, 0 0 18px rgba(245, 160, 74, 0.32), 0 16px 34px rgba(48, 40, 28, 0.14);
 }
 
 .scroll-card[data-kind="exhibition"]:hover,
 .scroll-card[data-kind="exhibition"]:focus-within {
-  box-shadow: 0 0 0 2px #6fbfa0, 0 0 18px rgba(111, 191, 160, 0.32), 0 16px 34px rgba(2, 8, 20, 0.5);
+  box-shadow: 0 0 0 2px #6fbfa0, 0 0 18px rgba(111, 191, 160, 0.32), 0 16px 34px rgba(48, 40, 28, 0.14);
 }
 
 .scroll-card-hit {
@@ -887,8 +888,8 @@
   right: 0;
   bottom: 0;
   padding: 36px 12px 12px;
-  background: linear-gradient(transparent, rgba(6, 12, 24, 0.92));
-  color: #e7f0fa;
+  background: linear-gradient(transparent, rgba(247, 244, 238, 0.94));
+  color: #1c1915;
 }
 
 .scroll-type {
@@ -898,12 +899,13 @@
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #9fd0f4;
+  color: #6b645b;
 }
 
 .scroll-card h2,
 .scroll-sheet h2 {
   margin: 0;
+  font-family: "Source Serif 4", Georgia, serif;
   font-size: 1.25rem;
   font-weight: 560;
   font-style: italic;
@@ -918,7 +920,7 @@
   opacity: 0;
   font-size: 0.92rem;
   line-height: 1.35;
-  color: #d5e4f2;
+  color: #4a453e;
   transition: max-height 0.35s ease, opacity 0.35s ease, margin 0.35s ease;
 }
 
@@ -931,8 +933,8 @@
 
 .scroll-close {
   border: 0;
-  background: #8ec4f0;
-  color: #07111e;
+  background: #2c2824;
+  color: #f7f4ee;
   cursor: pointer;
   font-family: "Inter", "Segoe UI", sans-serif;
   font-size: 0.75rem;
@@ -943,7 +945,7 @@
 
 .scroll-close:hover,
 .scroll-close:focus-visible {
-  background: #b7daf6;
+  background: #3d3832;
 }
 
 .scroll-legend {
@@ -956,7 +958,7 @@
   align-items: flex-end;
   gap: 6px;
   margin: 0;
-  color: #e7f0fa;
+  color: #1c1915;
   font-family: "Inter", "Segoe UI", sans-serif;
   font-size: 0.72rem;
   letter-spacing: 0.02em;
@@ -985,9 +987,9 @@
   margin: 0;
   padding: 5px;
   border-radius: 999px;
-  background: rgba(10, 20, 38, 0.82);
-  border: 1px solid rgba(158, 204, 240, 0.28);
-  box-shadow: 0 10px 28px rgba(2, 6, 16, 0.35);
+  background: rgba(255, 252, 247, 0.92);
+  border: 1px solid rgba(44, 38, 30, 0.12);
+  box-shadow: 0 10px 28px rgba(48, 40, 28, 0.08);
 }
 
 .scroll-legend button {
@@ -1000,7 +1002,7 @@
   border: 1px solid transparent;
   border-radius: 999px;
   background: transparent;
-  color: #d5e4f2;
+  color: #4a453e;
   font-family: "Inter", "Segoe UI", sans-serif;
   font-size: 0.72rem;
   font-weight: 500;
@@ -1039,7 +1041,7 @@
   overflow: hidden;
   white-space: nowrap;
   opacity: 0;
-  color: #e7f0fa;
+  color: #1c1915;
   transition: max-width 240ms ease, opacity 180ms ease, margin-left 240ms ease;
 }
 
@@ -1084,9 +1086,9 @@
   height: 22px;
   padding: 0;
   border-radius: 999px;
-  background: rgba(10, 20, 38, 0.82);
-  border-color: rgba(158, 204, 240, 0.28);
-  color: #9fd0f4;
+  background: rgba(255, 252, 247, 0.92);
+  border-color: rgba(44, 38, 30, 0.12);
+  color: #5c564c;
 }
 
 .scroll-legend-toggle svg {
@@ -1107,16 +1109,16 @@
   display: grid;
   place-items: center;
   padding: 24px;
-  background: rgba(4, 8, 18, 0.66);
+  background: rgba(48, 40, 28, 0.28);
 }
 
 .scroll-sheet {
   width: min(560px, 100%);
   max-height: min(860px, 100%);
   overflow: auto;
-  background: #101a2e;
-  border: 1px solid rgba(158, 204, 240, 0.28);
-  color: #e7f0fa;
+  background: #fbf8f3;
+  border: 1px solid rgba(44, 38, 30, 0.12);
+  color: #1c1915;
 }
 
 .scroll-sheet img {
@@ -1135,7 +1137,7 @@
 }
 
 .scroll-byline {
-  color: #d5e4f2;
+  color: #4a453e;
   font-size: 0.98rem;
   line-height: 1.4;
 }
@@ -1159,8 +1161,8 @@
 .scroll-tags li {
   padding: 3px 8px;
   border-radius: 999px;
-  background: rgba(142, 196, 240, 0.12);
-  color: #b7d4ee;
+  background: rgba(44, 38, 30, 0.06);
+  color: #4a453e;
   font-family: "Inter", "Segoe UI", sans-serif;
   font-size: 0.72rem;
   line-height: 1.35;
@@ -1169,8 +1171,8 @@
 .scroll-description {
   margin-top: 14px;
   padding-top: 12px;
-  border-top: 1px solid rgba(158, 204, 240, 0.18);
-  color: #e7f0fa;
+  border-top: 1px solid rgba(44, 38, 30, 0.12);
+  color: #1c1915;
   font-size: 0.98rem;
   line-height: 1.45;
 }
@@ -1181,7 +1183,7 @@
   align-items: flex-start;
   gap: 6px;
   margin-top: 16px;
-  color: #8aa4bf;
+  color: #6b645b;
   font-family: "Inter", "Segoe UI", sans-serif;
   font-size: 0.75rem;
   line-height: 1.4;
@@ -1195,7 +1197,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  color: #9fd0f4;
+  color: #3d3832;
   font-size: 0.75rem;
   line-height: 1.35;
   text-decoration: none;
@@ -1209,12 +1211,12 @@
 
 .scroll-source-link:hover,
 .scroll-source-link:focus-visible {
-  color: #d4ebfa;
+  color: #1c1915;
   text-decoration: underline;
 }
 
 .scroll-note {
-  color: #9bb6d2;
+  color: #6b645b;
   font-size: 0.92rem;
 }
 
