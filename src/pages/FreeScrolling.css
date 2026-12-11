@@ -563,6 +563,14 @@
   pointer-events: none;
 }
 
+.theme-map-caption {
+  color: #e4d3be;
+}
+
+.theme-map-caption span {
+  color: #f6eee4;
+}
+
 .collage-caption span {
   display: block;
   margin-bottom: 10px;
@@ -944,42 +952,101 @@
   right: 18px;
   bottom: 18px;
   display: flex;
-  gap: 14px;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
   margin: 0;
-  padding: 10px 14px;
-  list-style: none;
-  background: rgba(10, 20, 38, 0.82);
-  border: 1px solid rgba(158, 204, 240, 0.28);
   color: #e7f0fa;
   font-family: "Inter", "Segoe UI", sans-serif;
   font-size: 0.72rem;
-  letter-spacing: 0.04em;
-  pointer-events: none;
-}
-
-.scroll-legend.is-interactive {
+  letter-spacing: 0.02em;
   pointer-events: auto;
 }
 
-.scroll-legend li {
+.scroll-legend-panel {
+  max-height: 52px;
+  overflow: hidden;
+  opacity: 1;
+  transition: max-height 240ms ease, opacity 200ms ease;
+}
+
+.scroll-legend:not(.is-open) .scroll-legend-panel {
+  max-height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scroll-legend-row {
   display: flex;
   align-items: center;
-  gap: 7px;
+  gap: 4px;
+  min-height: 0;
+  overflow: hidden;
+  margin: 0;
+  padding: 5px;
+  border-radius: 999px;
+  background: rgba(10, 20, 38, 0.82);
+  border: 1px solid rgba(158, 204, 240, 0.28);
+  box-shadow: 0 10px 28px rgba(2, 6, 16, 0.35);
 }
 
 .scroll-legend button {
   display: flex;
   align-items: center;
-  gap: 7px;
+  flex: 0 0 auto;
+  height: 32px;
   margin: 0;
-  padding: 6px 8px;
-  border: 0;
+  padding: 0 8px;
+  border: 1px solid transparent;
   border-radius: 999px;
   background: transparent;
-  color: inherit;
-  font: inherit;
-  letter-spacing: inherit;
+  color: #d5e4f2;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1;
   cursor: pointer;
+  transition: background 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.scroll-legend-icon {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  display: block;
+}
+
+.scroll-legend button[data-kind="book"] {
+  color: #7eb6ea;
+}
+
+.scroll-legend button[data-kind="workshop"] {
+  color: #d97775;
+}
+
+.scroll-legend button[data-kind="event"] {
+  color: #f28c28;
+}
+
+.scroll-legend button[data-kind="exhibition"] {
+  color: #6fbfa0;
+}
+
+.scroll-legend-label {
+  max-width: 0;
+  margin-left: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  opacity: 0;
+  color: #e7f0fa;
+  transition: max-width 240ms ease, opacity 180ms ease, margin-left 240ms ease;
+}
+
+.scroll-legend button.is-selected .scroll-legend-label {
+  max-width: 11rem;
+  margin-left: 6px;
+  opacity: 1;
 }
 
 .scroll-legend button:hover,
@@ -989,40 +1056,48 @@
 
 .scroll-legend button.is-selected {
   background: rgba(126, 182, 234, 0.22);
+  border-color: #7eb6ea;
   box-shadow: inset 0 0 0 1px #7eb6ea;
 }
 
 .scroll-legend button.is-selected[data-kind="workshop"] {
   background: rgba(217, 119, 117, 0.22);
+  border-color: #d97775;
   box-shadow: inset 0 0 0 1px #d97775;
 }
 
 .scroll-legend button.is-selected[data-kind="event"] {
   background: rgba(242, 140, 40, 0.22);
+  border-color: #f28c28;
   box-shadow: inset 0 0 0 1px #f28c28;
 }
 
 .scroll-legend button.is-selected[data-kind="exhibition"] {
   background: rgba(111, 191, 160, 0.22);
+  border-color: #6fbfa0;
   box-shadow: inset 0 0 0 1px #6fbfa0;
 }
 
-.scroll-legend i {
+.scroll-legend .scroll-legend-toggle {
+  justify-content: center;
+  width: 36px;
+  height: 22px;
+  padding: 0;
+  border-radius: 999px;
+  background: rgba(10, 20, 38, 0.82);
+  border-color: rgba(158, 204, 240, 0.28);
+  color: #9fd0f4;
+}
+
+.scroll-legend-toggle svg {
   width: 14px;
   height: 14px;
-  border: 6px solid #507db0;
+  margin: 0 auto;
+  transition: transform 220ms ease;
 }
 
-.scroll-legend i[data-kind="workshop"] {
-  border-color: #d97775;
-}
-
-.scroll-legend i[data-kind="event"] {
-  border-color: #f28c28;
-}
-
-.scroll-legend i[data-kind="exhibition"] {
-  border-color: #6fbfa0;
+.scroll-legend:not(.is-open) .scroll-legend-toggle svg {
+  transform: rotate(180deg);
 }
 
 .scroll-detail {
@@ -1059,9 +1134,106 @@
   margin: 10px 0 0;
 }
 
+.scroll-byline {
+  color: #d5e4f2;
+  font-size: 0.98rem;
+  line-height: 1.4;
+}
+
+.scroll-isbn {
+  color: #9bb0c8;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+}
+
+.scroll-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.scroll-tags li {
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(142, 196, 240, 0.12);
+  color: #b7d4ee;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 0.72rem;
+  line-height: 1.35;
+}
+
+.scroll-description {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(158, 204, 240, 0.18);
+  color: #e7f0fa;
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+.scroll-sources {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 16px;
+  color: #8aa4bf;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.scroll-sources p {
+  margin: 0;
+}
+
+.scroll-source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #9fd0f4;
+  font-size: 0.75rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.scroll-source-link svg {
+  width: 11px;
+  height: 11px;
+  flex: none;
+}
+
+.scroll-source-link:hover,
+.scroll-source-link:focus-visible {
+  color: #d4ebfa;
+  text-decoration: underline;
+}
+
 .scroll-note {
   color: #9bb6d2;
   font-size: 0.92rem;
+}
+
+@media (max-width: 640px) {
+  .scroll-detail {
+    padding: 12px;
+  }
+
+  .scroll-sheet img {
+    height: 180px;
+  }
+
+  .scroll-sheet-body {
+    padding: 14px 14px 16px;
+  }
+
+  .scroll-sheet h2 {
+    font-size: 1.08rem;
+  }
 }
 
 .scroll-close {
@@ -1081,7 +1253,11 @@
   .period-flight-title,
   .canvas-zoom,
   .time-3d,
-  .time-dot img {
+  .time-dot img,
+  .scroll-legend-panel,
+  .scroll-legend button,
+  .scroll-legend-label,
+  .scroll-legend-toggle svg {
     transition: none;
   }
 }

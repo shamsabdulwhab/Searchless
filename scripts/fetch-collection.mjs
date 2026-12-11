@@ -169,7 +169,7 @@ const labels = [
 ];
 
 const output = `export const pictures = ${JSON.stringify(pictures, null, 2)};\n\nexport const labels = ${JSON.stringify(labels, null, 2)};\n`;
-await writeFile(path.resolve("src/collection/pictures.js"), output);
+await writeFile(path.resolve("src/collection/pictures.ts"), output);
 await writeFile(
   path.join(root, "CREDITS.md"),
   pictures

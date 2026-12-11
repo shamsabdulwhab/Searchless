@@ -123,7 +123,7 @@ for (const item of candidates.slice(0, 32)) {
 }
 
 const body = `export const languages = ${JSON.stringify(saved, null, 2)};\n`;
-await writeFile(path.resolve("src/collection/languages.js"), body);
+await writeFile(path.resolve("src/collection/languages.ts"), body);
 await writeFile(
   path.join(root, "CREDITS.md"),
   saved.map((item) => `- ${item.src} — ${item.title}. ${item.artist}. ${item.license}. ${item.page}`).join("\n") + "\n"

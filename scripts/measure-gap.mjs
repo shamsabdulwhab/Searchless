@@ -1,9 +1,9 @@
-import { community } from "../src/collection/community.js";
-import { gap } from "../src/collection/gap.js";
-import { languages } from "../src/collection/languages.js";
-import { pictures } from "../src/collection/pictures.js";
-import { planting } from "../src/collection/planting.js";
-import { fillVerticalGaps, offerings, place } from "../src/scrolling/offerings.js";
+import { community } from "../src/collection/community.ts";
+import { gap } from "../src/collection/gap.ts";
+import { languages } from "../src/collection/languages.ts";
+import { pictures } from "../src/collection/pictures.ts";
+import { planting } from "../src/collection/planting.ts";
+import { fillVerticalGaps, offerings, place } from "../src/scrolling/offerings.ts";
 
 const S = { w: 300, h: 220 };
 const bounds = (items) =>

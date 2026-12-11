@@ -91,7 +91,7 @@ for (const query of queries) {
 }
 
 await mkdir(path.resolve("src/collection"), { recursive: true });
-await writeFile(path.resolve("src/collection/planting.js"), `export const planting = ${JSON.stringify(saved, null, 2)};\n`);
+await writeFile(path.resolve("src/collection/planting.ts"), `export const planting = ${JSON.stringify(saved, null, 2)};\n`);
 await writeFile(
   path.join(root, "CREDITS.md"),
   saved.map((item) => `- ${item.src} — ${item.title}. ${item.artist}. ${item.license}. ${item.page}`).join("\n") + "\n"

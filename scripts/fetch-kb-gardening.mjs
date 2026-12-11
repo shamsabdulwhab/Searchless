@@ -1,7 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { planting } from "../src/collection/planting.js";
+import { planting } from "../src/collection/planting.ts";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const endpoint = "https://data.bibliotheken.nl/sparql";
@@ -223,7 +223,7 @@ const next = planting.map((item) => {
   return record;
 });
 
-const plantingFile = path.join(root, "src/collection/planting.js");
+const plantingFile = path.join(root, "src/collection/planting.ts");
 const reportFile = path.join(root, "src/collection/kb-gardening.json");
 await writeFile(plantingFile, `export const planting = ${JSON.stringify(next, null, 2)};\n`);
 await writeFile(

@@ -49,6 +49,2054 @@
         "isbn": "9068904132",
         "url": "https://covers.openlibrary.org/b/isbn/9068904132-L.jpg?default=false"
       }
+    },
+    "lang-01": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-01.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Columbian_Grammar;_or,_An_essay_for_reducing_a_grammatical_knowledge_of_the_English_language_to_a_degree_of_simplicity_(CHILDRENS_1010).jpg",
+        "license": "Public domain",
+        "attribution": "Benjamin Dearborn",
+        "file": "File:The Columbian Grammar; or, An essay for reducing a grammatical knowledge of the English language to a degree of simplicity (CHILDRENS 1010).jpg",
+        "query": "grammar textbook"
+      }
+    },
+    "lang-04": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-04.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:A_dictionary_cover_page.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "D-brahman",
+        "file": "File:A dictionary cover page.jpg",
+        "query": "open dictionary pages"
+      }
+    },
+    "lang-05": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-05.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Compact_Oxford_English_Dictionary_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Cullen328",
+        "file": "File:Compact Oxford English Dictionary 2.jpg",
+        "query": "open dictionary pages"
+      }
+    },
+    "lang-06": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-06.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Picture_of_a_page_in_a_french_textbook.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Mentalilln",
+        "file": "File:Picture of a page in a french textbook.jpg",
+        "query": "grammar textbook"
+      }
+    },
+    "lang-11": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-11.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Latin_dictionary.jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Dr. Marcus Gossler",
+        "file": "File:Latin dictionary.jpg",
+        "query": "open dictionary"
+      }
+    },
+    "lang-14": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-14.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Dictionary_discard2.JPG",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Dvortygirl",
+        "file": "File:Dictionary discard2.JPG",
+        "query": "open dictionary"
+      }
+    },
+    "lang-15": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-15.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:English-Pashtu-Dictionary-back.jpg",
+        "license": "Public domain",
+        "attribution": "Ariana",
+        "file": "File:English-Pashtu-Dictionary-back.jpg",
+        "query": "open dictionary"
+      }
+    },
+    "lang-16": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-16.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Pashtu-Russian-Dictionary-M-G-Islanov.jpg",
+        "license": "Public domain",
+        "attribution": "Islanov",
+        "file": "File:Pashtu-Russian-Dictionary-M-G-Islanov.jpg",
+        "query": "open dictionary"
+      }
+    },
+    "lang-17": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-17.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Photo_of_Macquarie_Dictionary_Sixth_Edition.JPG",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Br8so",
+        "file": "File:Photo of Macquarie Dictionary Sixth Edition.JPG",
+        "query": "open dictionary"
+      }
+    },
+    "lang-36": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-36.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Oxford_Advanced_Learner%27s_English-Chinese_Dictionary_7th_Edition.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Bxxiaolin",
+        "file": "File:Oxford Advanced Learner's English-Chinese Dictionary 7th Edition.jpg",
+        "query": "open dictionary"
+      }
+    },
+    "lang-38": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-38.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:First_and_last_pages_of_the_Persian_dictionary_Farhang-e_Soruri.jpg",
+        "license": "Public domain",
+        "attribution": "Soruri Kashani",
+        "file": "File:First and last pages of the Persian dictionary Farhang-e Soruri.jpg",
+        "query": "dictionary pages"
+      }
+    },
+    "lang-39": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-39.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Photo_pronunciation_dictionary_Moscow_1960.jpg",
+        "license": "CC BY-SA 2.0",
+        "attribution": "Vecheslaff Lavrinoff",
+        "file": "File:Photo pronunciation dictionary Moscow 1960.jpg",
+        "query": "open dictionary"
+      }
+    },
+    "lang-41": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-41.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Arabic_dictionary_(1923).jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Mauro Cateb",
+        "file": "File:Arabic dictionary (1923).jpg",
+        "query": "open dictionary"
+      }
+    },
+    "lang-42": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-42.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Hebrew-Indonesian_dictionary_cover.jpg",
+        "license": "CC0",
+        "attribution": "Saprisale123",
+        "file": "File:Hebrew-Indonesian dictionary cover.jpg",
+        "query": "open dictionary"
+      }
+    },
+    "lang-07": {
+      "type": "illustration",
+      "src": "/images/illustrations/lang-07.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Burmese_language_textbook,_Myanmar.jpg",
+        "license": "CC BY 2.0",
+        "attribution": "fyunkie",
+        "file": "File:Burmese language textbook, Myanmar.jpg",
+        "query": "language textbook"
+      }
+    }
+  },
+  "history": {
+    "c004": {
+      "type": "title-page",
+      "src": "/images/constellation/c004-title.jpg",
+      "hash": "8753cc1bb99ec42483906c115ef07cc31c79bcaef49f8f28037618d43e2cdbc5",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9029098791",
+        "url": "https://covers.openlibrary.org/b/isbn/9029098791-L.jpg?default=false"
+      }
+    },
+    "c043": {
+      "type": "illustration",
+      "src": "/images/illustrations/c043.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Elephant_Kruger_2003.jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Rob Hooft",
+        "file": "File:Elephant Kruger 2003.jpg",
+        "query": "elephant"
+      }
+    },
+    "c045": {
+      "type": "illustration",
+      "src": "/images/illustrations/c045.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Oudezijds_Kolk_-_gable_and_sky.jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Remi Mathis",
+        "file": "File:Amsterdam - Oudezijds Kolk - gable and sky.jpg",
+        "query": "dutch canal gable"
+      }
+    },
+    "c046": {
+      "type": "illustration",
+      "src": "/images/illustrations/c046.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_female_Labuk_Bay.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Charles J. Sharp",
+        "file": "File:Proboscis monkey (Nasalis larvatus) female Labuk Bay.jpg",
+        "query": "monkey"
+      }
+    },
+    "c049": {
+      "type": "illustration",
+      "src": "/images/illustrations/c049.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Turfmarkt_with_the_Gouwe_canal_at_sunset,_Gouda.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "ThoseIcons",
+        "file": "File:Turfmarkt with the Gouwe canal at sunset, Gouda.jpg",
+        "query": "dutch canal gable"
+      }
+    },
+    "c058": {
+      "type": "illustration",
+      "src": "/images/illustrations/c058.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Baby_piglets.jpg",
+        "license": "Public domain",
+        "attribution": "Scott Bauer, U.S. Department of Agriculture",
+        "file": "File:Baby piglets.jpg",
+        "query": "piglets"
+      }
+    },
+    "c057": {
+      "type": "illustration",
+      "src": "/images/illustrations/c057.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Frederick_II_swear_an_oath_to_pope_honorius_III_in_haguenau_september_1219_(parchment_from_the_vatican_secret_archives_-_recto).jpg",
+        "license": "Public domain",
+        "attribution": "Unknown author Unknown author",
+        "file": "File:Frederick II swear an oath to pope honorius III in haguenau september 1219 (parchment from the vatican secret archives - recto).jpg",
+        "query": "archive parchment document"
+      }
+    },
+    "c006": {
+      "type": "illustration",
+      "src": "/images/illustrations/c006.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Student_protest_conservative_party_hq.JPG",
+        "license": "CC BY 3.0",
+        "attribution": "Simon Patterson (Transfered by David Gerard /Original uploaded by DenkMit )",
+        "file": "File:Student protest conservative party hq.JPG",
+        "query": "1960s protest"
+      }
+    },
+    "c059": {
+      "type": "illustration",
+      "src": "/images/illustrations/c059.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Amsterdam_Canals_-_July_2006.jpg",
+        "license": "CC BY 2.5",
+        "attribution": "Diliff",
+        "file": "File:Amsterdam Canals - July 2006.jpg",
+        "query": "amsterdam canal"
+      }
+    },
+    "c069": {
+      "type": "illustration",
+      "src": "/images/illustrations/c069.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Graz_University-Library_reading-room.jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Dr. Marcus Gossler",
+        "file": "File:Graz University-Library reading-room.jpg",
+        "query": "reading room"
+      }
+    },
+    "c070": {
+      "type": "illustration",
+      "src": "/images/illustrations/c070.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Philatelic_literature_reading_room_London_2022_International_Stamp_Exhibition.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Philafrenzy",
+        "file": "File:Philatelic literature reading room London 2022 International Stamp Exhibition.jpg",
+        "query": "literature reading"
+      }
+    },
+    "c011": {
+      "type": "illustration",
+      "src": "/images/illustrations/c011.png",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Increased_familiarity_with_scientific_literature_allows_experienced_researchers_to_read_papers_selectively_(and_they_recommend_a_more_selective_approach_to_scientific_reading).png",
+        "license": "CC BY 4.0",
+        "attribution": "Authors of the study: Katharine E. Hubbard, Sonja D. Dunbar",
+        "file": "File:Increased familiarity with scientific literature allows experienced researchers to read papers selectively (and they recommend a more selective approach to scientific reading).png",
+        "query": "literature reading"
+      }
+    },
+    "c071": {
+      "type": "illustration",
+      "src": "/images/illustrations/c071.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Waseda_International_House_of_Literature_1F_Reading_Room_2024.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Fotointheworld",
+        "file": "File:Waseda International House of Literature 1F Reading Room 2024.jpg",
+        "query": "literature reading"
+      }
+    },
+    "c072": {
+      "type": "illustration",
+      "src": "/images/illustrations/c072.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Reading-Group.jpg",
+        "license": "Public domain",
+        "attribution": "illegible",
+        "file": "File:Reading-Group.jpg",
+        "query": "literature reading"
+      }
+    },
+    "c012": {
+      "type": "illustration",
+      "src": "/images/illustrations/c012.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Tom_Drury_Opens_2017_English_Literature_Series_(36349504854).jpg",
+        "license": "Public domain",
+        "attribution": "usbotschaftberlin",
+        "file": "File:Tom Drury Opens 2017 English Literature Series (36349504854).jpg",
+        "query": "literature reading"
+      }
+    },
+    "c005": {
+      "type": "illustration",
+      "src": "/images/illustrations/c005.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Arxiu_aldaia_4_document_hist%C3%B2ric.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Conxaviq",
+        "file": "File:Arxiu aldaia 4 document històric.jpg",
+        "query": "historic document"
+      }
+    },
+    "c060": {
+      "type": "illustration",
+      "src": "/images/illustrations/c060.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%90%90%E9%B2%81%E7%95%AA%E5%8D%9A%E7%89%A9%E9%A6%86%E6%96%87%E4%B9%A6%E9%99%88%E5%88%97%E5%8E%85_exhibition_hall_of_historic_documents.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "HaziiDozen",
+        "file": "File:吐鲁番博物馆文书陈列厅 exhibition hall of historic documents.jpg",
+        "query": "historic document"
+      }
+    },
+    "c061": {
+      "type": "illustration",
+      "src": "/images/illustrations/c061.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Procuration_d%27Anne_de_Bretagne_1_-_Archives_Nationales_-_AE-II-525.jpg",
+        "license": "Public domain",
+        "attribution": "This file was provided to Wikimedia Commons by the Archives Nationales as part of a cooperation project with Wikimédia France .",
+        "file": "File:Procuration d'Anne de Bretagne 1 - Archives Nationales - AE-II-525.jpg",
+        "query": "archive parchment document"
+      }
+    },
+    "c044": {
+      "type": "illustration",
+      "src": "/images/illustrations/c044.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:US_Navy_071215-N-7286M-095_Lt._Christopher_T._Auger_reads_a_storybook_as_Lt._j.g._Darren_E._Denyar,_dressed_as_Santa_Claus,_greets_children_at_MEIN_College.jpg",
+        "license": "Public domain",
+        "attribution": "U.S. Navy photo by Mass Communication Specialist 1st Class Daniel R. Mennuto",
+        "file": "File:US Navy 071215-N-7286M-095 Lt. Christopher T. Auger reads a storybook as Lt. j.g. Darren E. Denyar, dressed as Santa Claus, greets children at MEIN College.jpg",
+        "query": "children storybook"
+      }
+    },
+    "c062": {
+      "type": "illustration",
+      "src": "/images/illustrations/c062.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Brazil_Nordest_House_interior.jpg",
+        "license": "CC0",
+        "attribution": "Wilfredo Rodríguez (Wilfredor)",
+        "file": "File:Brazil Nordest House interior.jpg",
+        "query": "house interior"
+      }
+    },
+    "c048": {
+      "type": "illustration",
+      "src": "/images/illustrations/c048.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Workers_and_a_Star_944_truck_at_the_Tur%C3%B3w_Coal_Mine_4.jpg",
+        "license": "CC BY-SA 2.0",
+        "attribution": "MEDIA WNET",
+        "file": "File:Workers and a Star 944 truck at the Turów Coal Mine 4.jpg",
+        "query": "coal mine workers"
+      }
+    }
+  },
+  "culture": {
+    "kb-culture-traditions-3": {
+      "type": "title-page",
+      "src": "/images/constellation/kb-culture-traditions-3-title.jpg",
+      "hash": "0caa177503617ee0e6be4ba466953cf81bfa18a9bd8672de8f104fd91250ca48",
+      "source": {
+        "provider": "google-books",
+        "label": "Google Books",
+        "isbn": "9789021828428",
+        "url": "https://books.google.com/books/content?vid=ISBN9789021828428&printsec=frontcover&img=1&zoom=1"
+      }
+    },
+    "kb-culture-traditions-4": {
+      "type": "cover",
+      "src": "/images/constellation/kb-culture-traditions-4-cover.jpg",
+      "hash": "c508813579879236cebbc3bdf7e31a2296340791b0234a7b2513b5a2cf9b6600",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9010030032",
+        "url": "https://covers.openlibrary.org/b/isbn/9010030032-L.jpg?default=false"
+      }
+    },
+    "kb-culture-heritage-3": {
+      "type": "cover",
+      "src": "/images/constellation/kb-culture-heritage-3-cover.jpg",
+      "hash": "9568397c947f71c41735ce84aa3fc199e06593d75122b224913ef8ae405d267c",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9012008409",
+        "url": "https://covers.openlibrary.org/b/isbn/9012008409-L.jpg?default=false"
+      }
+    },
+    "kb-culture-traditions-1": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-traditions-1.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Archbishop%27s_Garden_reception_building,_folk_costume,_2019_Kalocsa.jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Globetrotter19",
+        "file": "File:Archbishop's Garden reception building, folk costume, 2019 Kalocsa.jpg",
+        "query": "folk costume tradition"
+      }
+    },
+    "kb-culture-traditions-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-traditions-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Girls_and_women_in_Russian_folk_costumes_dresses_clothes_of_the_Belgorod_region.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "WikiMaxChe",
+        "file": "File:Girls and women in Russian folk costumes dresses clothes of the Belgorod region.jpg",
+        "query": "folk costume tradition"
+      }
+    },
+    "kb-culture-traditions-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-traditions-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Suludnon_SLT_Iloilo_folk_costume_headgear6.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Wikimedia Commons",
+        "file": "File:Suludnon SLT Iloilo folk costume headgear6.jpg",
+        "query": "folk costume tradition"
+      }
+    },
+    "kb-culture-society-1": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-society-1.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Gathering_Crowd_for_OzAsia_Opening_(52212679223).jpg",
+        "license": "CC BY-SA 2.0",
+        "attribution": "Michael Coghlan from Adelaide, Australia",
+        "file": "File:Gathering Crowd for OzAsia Opening (52212679223).jpg",
+        "query": "crowd festival gathering"
+      }
+    },
+    "kb-culture-society-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-society-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Festival_Crowd.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Amdadphoto",
+        "file": "File:Festival Crowd.jpg",
+        "query": "crowd festival gathering"
+      }
+    },
+    "kb-culture-society-3": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-society-3.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Festival_Train_Crowd.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Amdadphoto",
+        "file": "File:Festival Train Crowd.jpg",
+        "query": "crowd festival gathering"
+      }
+    },
+    "kb-culture-society-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-society-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Festival_Gathering_in_Tamil_Nadu.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Sanjana Krishnamoorthy",
+        "file": "File:Festival Gathering in Tamil Nadu.jpg",
+        "query": "crowd festival gathering"
+      }
+    },
+    "kb-culture-society-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-society-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:DSC_9307_Crowd_of_people_and_bikers_passing_under_a_colorful_festival_archway_reading_The_Way_of_Life_Never_War_surrounded_by_hand-painted_signs_and_a_peace_symbol.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "PattayaPatrol",
+        "file": "File:DSC 9307 Crowd of people and bikers passing under a colorful festival archway reading The Way of Life Never War surrounded by hand-painted signs and a peace symbol.jpg",
+        "query": "crowd festival gathering"
+      }
+    },
+    "kb-culture-society-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-society-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Alabama_Sports_Festival_(151689186).jpg",
+        "license": "CC BY 2.0",
+        "attribution": "Weston Boyd from Raleigh, NC, USA",
+        "file": "File:Alabama Sports Festival (151689186).jpg",
+        "query": "crowd festival gathering"
+      }
+    },
+    "kb-culture-heritage-1": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-heritage-1.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Ancient_Egyptian_mummies_and_artifacts,_on_display._Kelvingrove_Art_Gallery_and_Museum,_Glasgow,_UK.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+        "file": "File:Ancient Egyptian mummies and artifacts, on display. Kelvingrove Art Gallery and Museum, Glasgow, UK.jpg",
+        "query": "museum gallery artifacts"
+      }
+    },
+    "kb-culture-heritage-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-heritage-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Artifacts_in_Goa_State_Museum.jpg",
+        "license": "CC BY-SA 2.0",
+        "attribution": "AaronC's Photos",
+        "file": "File:Artifacts in Goa State Museum.jpg",
+        "query": "museum gallery artifacts"
+      }
+    },
+    "kb-culture-heritage-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-heritage-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:British_Museum_Room_56_Display_Case_5_Artifacts_from_First_Dynasty_of_Ur.jpg",
+        "license": "CC0",
+        "attribution": "Gary Todd",
+        "file": "File:British Museum Room 56 Display Case 5 Artifacts from First Dynasty of Ur.jpg",
+        "query": "museum gallery artifacts"
+      }
+    },
+    "kb-culture-heritage-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-heritage-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Archeological_artifacts,_Museum_of_Ras,_Novi_Pazar.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "This image was made by Sadko . Please credit this with: \"Sadko, Wikipedia\" in the immediate vicinity of the image. A message to me would be appreciated as well. If you wish to use, license, or buy the image, please contact me to discuss terms. More of my work can be found in my personal gallery .",
+        "file": "File:Archeological artifacts, Museum of Ras, Novi Pazar.jpg",
+        "query": "museum gallery artifacts"
+      }
+    },
+    "kb-culture-traditions-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-traditions-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Thai_Beauties_in_folk_costume_Festival_dell%27Oriente_2017_Italy.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "EvelinaRibarova",
+        "file": "File:Thai Beauties in folk costume Festival dell'Oriente 2017 Italy.jpg",
+        "query": "folk costume festival"
+      }
+    },
+    "kb-culture-heritage-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-culture-heritage-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Museum_of_Cultural_Heritage_in_Kyiv-front.jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Pkravchenko",
+        "file": "File:Museum of Cultural Heritage in Kyiv-front.jpg",
+        "query": "museum cultural heritage"
+      }
+    }
+  },
+  "art": {
+    "kb-art-visual-1": {
+      "type": "title-page",
+      "src": "/images/constellation/kb-art-visual-1-title.jpg",
+      "hash": "431774dc4610265bd765e899b6f163e2ffcffbd0f8ff1d6063a19c0e5292d2fb",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9029018097",
+        "url": "https://covers.openlibrary.org/b/isbn/9029018097-L.jpg?default=false"
+      }
+    },
+    "kb-art-architecture-1": {
+      "type": "cover",
+      "src": "/images/constellation/kb-art-architecture-1-cover.jpg",
+      "hash": "2a7dbe9cdbef9593d6ac256b0e7effae36c96f4c58c2023d3619113824147f9f",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9789068686944",
+        "url": "https://covers.openlibrary.org/b/isbn/9789068686944-L.jpg?default=false"
+      }
+    },
+    "kb-art-architecture-4": {
+      "type": "cover",
+      "src": "/images/constellation/kb-art-architecture-4-cover.jpg",
+      "hash": "fedb30a9db4fd0ef5723a442d334a2116adfc709a1d7a6ae149f5d8c0fbf46e9",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9789462082830",
+        "url": "https://covers.openlibrary.org/b/isbn/9789462082830-L.jpg?default=false"
+      }
+    },
+    "kb-art-visual-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-visual-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:%22Sonnet_from_a_Lover_to_the_Beloved%22,_Folio_from_a_Manuscript_of_Poetry_MET_sf39-89-3r.jpg",
+        "license": "CC0",
+        "attribution": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+        "file": "File:\"Sonnet from a Lover to the Beloved\", Folio from a Manuscript of Poetry MET sf39-89-3r.jpg",
+        "query": "poetry manuscript"
+      }
+    },
+    "kb-art-visual-3": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-visual-3.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Circle_of_David_Teniers_-_An_artist_in_his_studio_surrounded_by_his_paintings.jpg",
+        "license": "Public domain",
+        "attribution": "Thomas van Apshoven / After David Teniers the Younger",
+        "file": "File:Circle of David Teniers - An artist in his studio surrounded by his paintings.jpg",
+        "query": "oil painting studio"
+      }
+    },
+    "kb-art-visual-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-visual-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_Painting_in_his_Studio_-_%C3%89douard_Manet.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "GoldenArtists",
+        "file": "File:Claude Monet Painting in his Studio - Édouard Manet.jpg",
+        "query": "oil painting studio"
+      }
+    },
+    "kb-art-visual-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-visual-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Salvatore_Postiglione_-_Raphael_in_his_Studio,_Painting_La_Madonna_di_Foligno.jpg",
+        "license": "Public domain",
+        "attribution": "Salvatore Postiglione",
+        "file": "File:Salvatore Postiglione - Raphael in his Studio, Painting La Madonna di Foligno.jpg",
+        "query": "oil painting studio"
+      }
+    },
+    "kb-art-visual-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-visual-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_The_Artist_in_his_studio.jpg",
+        "license": "Public domain",
+        "attribution": "Rembrandt",
+        "file": "File:Rembrandt The Artist in his studio.jpg",
+        "query": "oil painting studio"
+      }
+    },
+    "kb-art-architecture-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-architecture-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:2024.10.03_Red_Brick_Stalinist_Architecture_Building_Sverdlova_Street_22_Kirova_Street_6_Minsk_Belarus_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Tess Mattew",
+        "file": "File:2024.10.03 Red Brick Stalinist Architecture Building Sverdlova Street 22 Kirova Street 6 Minsk Belarus 01.jpg",
+        "query": "architecture brick building"
+      }
+    },
+    "kb-art-architecture-3": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-architecture-3.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Brick_building_with_glass_windows.jpg",
+        "license": "Public domain",
+        "attribution": "Steve Karg",
+        "file": "File:Brick building with glass windows.jpg",
+        "query": "architecture brick building"
+      }
+    },
+    "kb-art-architecture-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-architecture-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Ohio%27s_Oldest_Brick_Building_East_View.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Twopower332.1938",
+        "file": "File:Ohio's Oldest Brick Building East View.jpg",
+        "query": "architecture brick building"
+      }
+    },
+    "kb-art-graphic-1": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-graphic-1.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Russian_poster_WWI_013.jpg",
+        "license": "Public domain",
+        "attribution": "Viktor Vasnetsov",
+        "file": "File:Russian poster WWI 013.jpg",
+        "query": "typography poster"
+      }
+    },
+    "kb-art-graphic-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-graphic-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Letterpress_type_cases_at_Washington_University_in_St._Louis.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Michellecornelison",
+        "file": "File:Letterpress type cases at Washington University in St. Louis.jpg",
+        "query": "letterpress type"
+      }
+    },
+    "kb-art-graphic-3": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-graphic-3.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Poster_Calendar,_1897_MET_DP824544.jpg",
+        "license": "CC0",
+        "attribution": "Louis Rhead",
+        "file": "File:Poster Calendar, 1897 MET DP824544.jpg",
+        "query": "typography poster"
+      }
+    },
+    "kb-art-graphic-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-graphic-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Type_case_with_movable_types_for_letterpress_printing_in_the_Gutenberg_Museum,_Mainz,_Germany_(48988492232).jpg",
+        "license": "CC BY 2.0",
+        "attribution": "dronepicr",
+        "file": "File:Type case with movable types for letterpress printing in the Gutenberg Museum, Mainz, Germany (48988492232).jpg",
+        "query": "letterpress type"
+      }
+    },
+    "kb-art-graphic-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-graphic-5.png",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Lire_le_Chat_Noir_Poster_by_L%C3%A9once_Burret.png",
+        "license": "Public domain",
+        "attribution": "Léonce Burret",
+        "file": "File:Lire le Chat Noir Poster by Léonce Burret.png",
+        "query": "typography poster"
+      }
+    },
+    "kb-art-architecture-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-architecture-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto,_Japan.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Basile Morin",
+        "file": "File:Illuminated white and purple facade of the office building Rohm Semiconductor in Kyoto, Japan.jpg",
+        "query": "architecture building facade"
+      }
+    },
+    "kb-art-graphic-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-art-graphic-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Letterpress_drawers_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Smirkybec",
+        "file": "File:Letterpress drawers 01.jpg",
+        "query": "letterpress type"
+      }
+    }
+  },
+  "music": {
+    "kb-music-instruments-1": {
+      "type": "cover",
+      "src": "/images/constellation/kb-music-instruments-1-cover.jpg",
+      "hash": "061639c1458cc49d03763dfdd936ee1e2c9850f0a681e7f7772e636768aa2f2b",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9067300705",
+        "url": "https://covers.openlibrary.org/b/isbn/9067300705-L.jpg?default=false"
+      }
+    },
+    "kb-music-theory-3": {
+      "type": "title-page",
+      "src": "/images/constellation/kb-music-theory-3-cover.jpg",
+      "hash": "403bf5f9bbdf2a84f6ef019f4899646a789b408b61a5f357dedf8c92ceb07ace",
+      "source": {
+        "provider": "google-books",
+        "label": "Google Books",
+        "isbn": "9789060107119",
+        "url": "https://books.google.com/books/content?vid=ISBN9789060107119&printsec=frontcover&img=1&zoom=1"
+      }
+    },
+    "kb-music-instruments-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-instruments-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Banjo,_England,_c._1860,_oak,_walnut_-_Casadesus_Collection_of_Historic_Musical_Instruments_-_Boston_Symphony_Orchestra_-_20190927_125244.jpg",
+        "license": "Public domain",
+        "attribution": "Daderot",
+        "file": "File:Banjo, England, c. 1860, oak, walnut - Casadesus Collection of Historic Musical Instruments - Boston Symphony Orchestra - 20190927 125244.jpg",
+        "query": "orchestra musical instruments"
+      }
+    },
+    "kb-music-instruments-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-instruments-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Cittern_(Waldzither),_Switzerland,_1800s,_maple,_spruce_-_Casadesus_Collection_of_Historic_Musical_Instruments_-_Boston_Symphony_Orchestra_-_20190927_125146.jpg",
+        "license": "Public domain",
+        "attribution": "Daderot",
+        "file": "File:Cittern (Waldzither), Switzerland, 1800s, maple, spruce - Casadesus Collection of Historic Musical Instruments - Boston Symphony Orchestra - 20190927 125146.jpg",
+        "query": "orchestra musical instruments"
+      }
+    },
+    "kb-music-instruments-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-instruments-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Zither,_unidentified_-_Casadesus_Collection_of_Historic_Musical_Instruments_-_Boston_Symphony_Orchestra_-_20190927_125316.jpg",
+        "license": "Public domain",
+        "attribution": "Daderot",
+        "file": "File:Zither, unidentified - Casadesus Collection of Historic Musical Instruments - Boston Symphony Orchestra - 20190927 125316.jpg",
+        "query": "orchestra musical instruments"
+      }
+    },
+    "kb-music-instruments-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-instruments-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:The_orchestra_and_its_instruments_(1917),_p.297_-_Concert_Italien.jpg",
+        "license": "Public domain",
+        "attribution": "Singleton, Esther, d. 1930",
+        "file": "File:The orchestra and its instruments (1917), p.297 - Concert Italien.jpg",
+        "query": "orchestra musical instruments"
+      }
+    },
+    "kb-music-history-1": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-history-1.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Natalie_Merchant_@_Walt_Disney_Concert_Hall_06_01_2024_(53839397644).jpg",
+        "license": "CC BY 2.0",
+        "attribution": "Justin Higuchi",
+        "file": "File:Natalie Merchant @ Walt Disney Concert Hall 06 01 2024 (53839397644).jpg",
+        "query": "concert hall musicians"
+      }
+    },
+    "kb-music-history-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-history-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Haerts_at_Webster_Hall.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Haertsmusic",
+        "file": "File:Haerts at Webster Hall.jpg",
+        "query": "concert hall musicians"
+      }
+    },
+    "kb-music-history-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-history-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Save_the_Showbox_concert_flyer,_2018.jpg",
+        "license": "Public domain",
+        "attribution": "unknown",
+        "file": "File:Save the Showbox concert flyer, 2018.jpg",
+        "query": "concert hall musicians"
+      }
+    },
+    "kb-music-theory-1": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-theory-1.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Phleng_Chat_Thai_(Piano_Sheet_Music).jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Siam-nationalsong",
+        "file": "File:Phleng Chat Thai (Piano Sheet Music).jpg",
+        "query": "sheet music piano"
+      }
+    },
+    "kb-music-theory-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-theory-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Deep_River_sheet_music_page_one.jpg",
+        "license": "Public domain",
+        "attribution": "Author of the song is unknown, this version arranged by H.T. Burleigh",
+        "file": "File:Deep River sheet music page one.jpg",
+        "query": "sheet music piano"
+      }
+    },
+    "kb-music-theory-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-theory-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Sheet_music_cover_-_FOURTEEN_FATHOMS_DEEP_-_AN_UNDERSEA_TRAGEDY_(1917).jpg",
+        "license": "Public domain",
+        "attribution": "New York : Carl Fischer , publisher.",
+        "file": "File:Sheet music cover - FOURTEEN FATHOMS DEEP - AN UNDERSEA TRAGEDY (1917).jpg",
+        "query": "sheet music piano"
+      }
+    },
+    "kb-music-theory-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-theory-5.png",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Duetto_buffo_di_due_gatti_sheet_music_(Page_2).png",
+        "license": "CC BY 3.0",
+        "attribution": "Dean Shannon",
+        "file": "File:Duetto buffo di due gatti sheet music (Page 2).png",
+        "query": "sheet music piano"
+      }
+    },
+    "kb-music-theory-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-theory-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:A_tuning_fork_placed_on_sheet_music.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Lukasz Kobus, European Commission",
+        "file": "File:A tuning fork placed on sheet music.jpg",
+        "query": "sheet music piano"
+      }
+    },
+    "kb-music-history-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-history-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Concert_Vienna_Mozart_Orchestra.JPG",
+        "license": "Public domain",
+        "attribution": "Mozart83",
+        "file": "File:Concert Vienna Mozart Orchestra.JPG",
+        "query": "classical concert orchestra"
+      }
+    },
+    "kb-music-history-3": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-history-3.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Orchestra_Wellington_in_concert_at_the_MFC.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Jonathan Harker",
+        "file": "File:Orchestra Wellington in concert at the MFC.jpg",
+        "query": "classical concert orchestra"
+      }
+    },
+    "kb-music-history-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-history-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Bandung_Orchestra_Festival_Gala_Concert.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Hanna agustina",
+        "file": "File:Bandung Orchestra Festival Gala Concert.jpg",
+        "query": "classical concert orchestra"
+      }
+    },
+    "kb-music-instruments-3": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-music-instruments-3.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Kinnari_Veena,_by_William_Gibb,_from_Music_and_Musical_Instruments_of_India_and_the_Deccan_by_C_R_Day.jpg",
+        "license": "Public domain",
+        "attribution": "William Gibb",
+        "file": "File:Kinnari Veena, by William Gibb, from Music and Musical Instruments of India and the Deccan by C R Day.jpg",
+        "query": "musical instruments"
+      }
+    }
+  },
+  "literature": {
+    "kb-literature-fiction-1": {
+      "type": "title-page",
+      "src": "/images/constellation/kb-literature-fiction-1-title.jpg",
+      "hash": "8b912e55e793c3f9e15d0ed0f38929af83ff676845fd659878c45ea0f368ad59",
+      "source": {
+        "provider": "google-books",
+        "label": "Google Books",
+        "isbn": "9789061940548",
+        "url": "https://books.google.com/books/content?vid=ISBN9789061940548&printsec=frontcover&img=1&zoom=1"
+      }
+    },
+    "kb-literature-fiction-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-fiction-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:2009_urban-commuter_reading_a_novel.jpg",
+        "license": "CC BY 3.0",
+        "attribution": "Olaf Simons",
+        "file": "File:2009 urban-commuter reading a novel.jpg",
+        "query": "reading a novel"
+      }
+    },
+    "kb-literature-fiction-3": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-fiction-3.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Vani_Author_reading_her_debut_novel_%22The_Recession_Groom%22_at_Oxford_Bookstore_Kolkata.JPG",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Sukanta Pal",
+        "file": "File:Vani Author reading her debut novel \"The Recession Groom\" at Oxford Bookstore Kolkata.JPG",
+        "query": "person reading a novel"
+      }
+    },
+    "kb-literature-fiction-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-fiction-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:A_father_reading_a_novel_with_an_affecting_plot_to_family._Wellcome_L0040392.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "https://wellcomeimages.org/indexplus/obf_images/51/fc/b1f6be7f0c44757cbacec35ffa96.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0040392.html Wellcome Collection gallery (2018-03-21): https://wellcomecollection.org/works/nrmj7pnz CC-BY-4.0",
+        "file": "File:A father reading a novel with an affecting plot to family. Wellcome L0040392.jpg",
+        "query": "reading a novel"
+      }
+    },
+    "kb-literature-fiction-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-fiction-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Joshua_Ferris_reading_from_his_latest_novel,_%22To_Rise_Again_at_a_Decent_Hour%22_(15468086098).jpg",
+        "license": "CC BY 2.0",
+        "attribution": "US Embassy Canada",
+        "file": "File:Joshua Ferris reading from his latest novel, \"To Rise Again at a Decent Hour\" (15468086098).jpg",
+        "query": "reading a novel"
+      }
+    },
+    "kb-literature-fiction-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-fiction-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Delphin_Enjolras_-_Just_Finishing_Reading_a_Novel.jpg",
+        "license": "Public domain",
+        "attribution": "Delphin Enjolras",
+        "file": "File:Delphin Enjolras - Just Finishing Reading a Novel.jpg",
+        "query": "reading a novel"
+      }
+    },
+    "kb-literature-poetry-1": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-poetry-1.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:1861_Taras_Shevchenko_Poetry_1847-1861_Book_cover.jpg",
+        "license": "Public domain",
+        "attribution": "Taras Shevchenko",
+        "file": "File:1861 Taras Shevchenko Poetry 1847-1861 Book cover.jpg",
+        "query": "poetry manuscript"
+      }
+    },
+    "kb-literature-poetry-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-poetry-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Manuscript_of_Persian_poetry_handwritten_of_Shah_Akbar_Abulolai_Danapuri..jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Iamtaiyab",
+        "file": "File:Manuscript of Persian poetry handwritten of Shah Akbar Abulolai Danapuri..jpg",
+        "query": "poetry manuscript"
+      }
+    },
+    "kb-literature-poetry-3": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-poetry-3.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:An_illustrated_manuscript_of_poetry,_Persia,_Qajar,_early_19th_century.jpg",
+        "license": "Public domain",
+        "attribution": "Sotheby's",
+        "file": "File:An illustrated manuscript of poetry, Persia, Qajar, early 19th century.jpg",
+        "query": "poetry manuscript"
+      }
+    },
+    "kb-literature-poetry-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-poetry-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Illustrated_page_from_a_Diwan-i-Rahman_(poetry_collection)_manuscript_of_the_Pashtun_Sufi_poet_Rahman_Baba.jpg",
+        "license": "Public domain",
+        "attribution": "Unknown author Unknown author",
+        "file": "File:Illustrated page from a Diwan-i-Rahman (poetry collection) manuscript of the Pashtun Sufi poet Rahman Baba.jpg",
+        "query": "poetry manuscript"
+      }
+    },
+    "kb-literature-poetry-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-poetry-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Poetry,_Florence_Earle_Coates,_autograph_verse.jpg",
+        "license": "Public domain",
+        "attribution": "Florence Earle Coates",
+        "file": "File:Poetry, Florence Earle Coates, autograph verse.jpg",
+        "query": "poetry manuscript"
+      }
+    },
+    "kb-literature-poetry-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-poetry-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Poem_handwritten_of_Rosal%C3%ADa_de_Castro_in_her_Museum_in_Iria_Flavia,_Padr%C3%B3n,_Galicia,_Spain.jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Iago Pillado",
+        "file": "File:Poem handwritten of Rosalía de Castro in her Museum in Iria Flavia, Padrón, Galicia, Spain.jpg",
+        "query": "handwritten poem"
+      }
+    },
+    "kb-literature-world-1": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-world-1.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Out_of_a_classic_novel.jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Hibabeg",
+        "file": "File:Out of a classic novel.jpg",
+        "query": "classic novels"
+      }
+    },
+    "kb-literature-world-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-world-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Global_world_of_Tatar_literature_(2021-08-03)_09.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Vyacheslav Kirillin",
+        "file": "File:Global world of Tatar literature (2021-08-03) 09.jpg",
+        "query": "world literature"
+      }
+    },
+    "kb-literature-world-3": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-world-3.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Bookshelf_of_Gay_Children%27s_Literature.jpg",
+        "license": "CC0",
+        "attribution": "Czarking0",
+        "file": "File:Bookshelf of Gay Children's Literature.jpg",
+        "query": "literature bookshelf"
+      }
+    },
+    "kb-literature-world-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-world-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:A_bookshelf_full_of_Chris_Ferrie%27s_books.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Csferrie",
+        "file": "File:A bookshelf full of Chris Ferrie's books.jpg",
+        "query": "literature bookshelf"
+      }
+    },
+    "kb-literature-world-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-world-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Bookshelf_for_boys_and_girls_Little_Journeys_into_Bookland_(1912)_(14586364578).jpg",
+        "license": "Public domain",
+        "attribution": "University Society, New York",
+        "file": "File:The Bookshelf for boys and girls Little Journeys into Bookland (1912) (14586364578).jpg",
+        "query": "literature bookshelf"
+      }
+    },
+    "kb-literature-world-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-literature-world-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Shelves_of_titles_at_the_Aboriginal_Studies_Press_bookshop.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Australian Institute of Aboriginal and Torres Strait Islander Studies",
+        "file": "File:Shelves of titles at the Aboriginal Studies Press bookshop.jpg",
+        "query": "bookshop shelves"
+      }
+    }
+  },
+  "science": {
+    "c018": {
+      "type": "title-page",
+      "src": "/images/constellation/c018-title.jpg",
+      "hash": "2d84496688169b8385cce2c615d375016e3a83c20d897990fb620d124ba14348",
+      "source": {
+        "provider": "open-library",
+        "label": "Open Library",
+        "isbn": "9060096398",
+        "url": "https://covers.openlibrary.org/b/isbn/9060096398-L.jpg?default=false"
+      }
+    },
+    "c015": {
+      "type": "illustration",
+      "src": "/images/illustrations/c015.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Pure-mathematics-formul%C3%A6-blackboard.jpg",
+        "license": "Public domain",
+        "attribution": "Wallpoper",
+        "file": "File:Pure-mathematics-formulæ-blackboard.jpg",
+        "query": "mathematics blackboard"
+      }
+    },
+    "c047": {
+      "type": "illustration",
+      "src": "/images/illustrations/c047.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Donation_de_Frederic_II_1_-_Archives_Nationales_-_AE-I-1_n%C2%B01.jpg",
+        "license": "Public domain",
+        "attribution": "This file was provided to Wikimedia Commons by the Archives Nationales as part of a cooperation project with Wikimédia France .",
+        "file": "File:Donation de Frederic II 1 - Archives Nationales - AE-I-1 n°1.jpg",
+        "query": "archive parchment document"
+      }
+    },
+    "kb-science-physics-1": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-physics-1.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:H.-H.-Wills-Physics-Laboratory-tower.jpg",
+        "license": "Public domain",
+        "attribution": "Ben Mills",
+        "file": "File:H.-H.-Wills-Physics-Laboratory-tower.jpg",
+        "query": "physics laboratory"
+      }
+    },
+    "kb-science-physics-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-physics-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Physics_Laboratory_Pen_Resource_University.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Hassy~B",
+        "file": "File:Physics Laboratory Pen Resource University.jpg",
+        "query": "physics laboratory"
+      }
+    },
+    "kb-science-astronomy-1": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-astronomy-1.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Telescope_Will_Show_Us_More_Stars_at_Higher_Resolution%E2%80%94Here%E2%80%99s_What_That_Means_for_Astronomy_(51145914469).jpg",
+        "license": "CC BY 2.0",
+        "attribution": "NASA's James Webb Space Telescope from Greenbelt, MD, USA",
+        "file": "File:NASA’s Webb Telescope Will Show Us More Stars at Higher Resolution—Here’s What That Means for Astronomy (51145914469).jpg",
+        "query": "astronomy telescope stars"
+      }
+    },
+    "kb-science-astronomy-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-astronomy-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:US-ELTP_Giant_Magellan_Telescope_and_Thirty_Meter_Telescope_Laser_Guide_Stars_(US-ELTP-Two-Telescopes-lasers-CC).jpg",
+        "license": "CC BY 4.0",
+        "attribution": "US-ELTP/NOIRLab/NSF/AURA",
+        "file": "File:US-ELTP Giant Magellan Telescope and Thirty Meter Telescope Laser Guide Stars (US-ELTP-Two-Telescopes-lasers-CC).jpg",
+        "query": "astronomy telescope stars"
+      }
+    },
+    "kb-science-astronomy-3": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-astronomy-3.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:The_European_Extremely_Large_Telescope.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "ESO",
+        "file": "File:The European Extremely Large Telescope.jpg",
+        "query": "astronomy telescope stars"
+      }
+    },
+    "kb-science-astronomy-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-astronomy-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:No_fault_in_these_stars-_NSF_brings_astronomy_to_the_public_as_part_of_the_Astronomy_Festival_on_the_Mall_(14627459003).jpg",
+        "license": "Public domain",
+        "attribution": "National Science Foundation",
+        "file": "File:No fault in these stars- NSF brings astronomy to the public as part of the Astronomy Festival on the Mall (14627459003).jpg",
+        "query": "astronomy telescope stars"
+      }
+    },
+    "kb-science-astronomy-6": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-astronomy-6.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Starry_sky_over_the_WIYN_3_5-meter_Telescope_(WIYN-Stars-5184x3456-CC).jpg",
+        "license": "CC BY 4.0",
+        "attribution": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
+        "file": "File:Starry sky over the WIYN 3 5-meter Telescope (WIYN-Stars-5184x3456-CC).jpg",
+        "query": "astronomy telescope stars"
+      }
+    },
+    "c001": {
+      "type": "illustration",
+      "src": "/images/illustrations/c001.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Scientific_Instrument_Makers_Millennium_Measure_2025-09-20.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "The wub",
+        "file": "File:Scientific Instrument Makers Millennium Measure 2025-09-20.jpg",
+        "query": "scientific instrument"
+      }
+    },
+    "kb-science-physics-2": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-physics-2.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:CLOUD_PHYSICS_EXPERIMENT_AT_NASA_PLUM_BROOK_STATION_-_NARA_-_17445198.jpg",
+        "license": "Public domain",
+        "attribution": "Martin Brown",
+        "file": "File:CLOUD PHYSICS EXPERIMENT AT NASA PLUM BROOK STATION - NARA - 17445198.jpg",
+        "query": "physics experiment"
+      }
+    },
+    "kb-science-physics-3": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-physics-3.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:COD_Physics_Students_Collaborate_in_National_Cosmic_Ray_Experiment_2017_5_(37260309130).jpg",
+        "license": "CC BY 2.0",
+        "attribution": "COD Newsroom",
+        "file": "File:COD Physics Students Collaborate in National Cosmic Ray Experiment 2017 5 (37260309130).jpg",
+        "query": "physics experiment"
+      }
+    },
+    "kb-science-physics-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-physics-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Joseph_Hamilton_with_radio_sodium_experiment_97401413.jpeg",
+        "license": "Public domain",
+        "attribution": "Unknown author Unknown author",
+        "file": "File:Joseph Hamilton with radio sodium experiment 97401413.jpeg",
+        "query": "physics experiment"
+      }
+    },
+    "kb-science-physics-5": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-physics-5.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Michelson_morley_experiment_1887.jpg",
+        "license": "Public domain",
+        "attribution": "Case Western Reserve University",
+        "file": "File:Michelson morley experiment 1887.jpg",
+        "query": "physics experiment"
+      }
+    },
+    "kb-science-astronomy-4": {
+      "type": "illustration",
+      "src": "/images/illustrations/kb-science-astronomy-4.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Astronomy_telescope_on_azimutal_mount-Secretan-P5200296-black.jpg",
+        "license": "CC BY-SA 3.0 fr",
+        "attribution": "Rama",
+        "file": "File:Astronomy telescope on azimutal mount-Secretan-P5200296-black.jpg",
+        "query": "astronomy telescope"
+      }
+    }
+  },
+  "technology": {
+    "hello-world": {
+      "type": "illustration",
+      "src": "/images/illustrations/hello-world.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Vintage_Nixdorf_Handheld_Computer,_Model_LK-3000,_Made_in_Malaysia,_Circa_1979_(8713361517).jpg",
+        "license": "CC BY-SA 2.0",
+        "attribution": "Joe Haupt from USA",
+        "file": "File:Vintage Nixdorf Handheld Computer, Model LK-3000, Made in Malaysia, Circa 1979 (8713361517).jpg",
+        "query": "vintage computer programming"
+      }
+    },
+    "keyring": {
+      "type": "illustration",
+      "src": "/images/illustrations/keyring.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:SCELBI_8H_Computer.jpg",
+        "license": "Public domain",
+        "attribution": "Swtpc6800 en:User:Swtpc6800 Michael Holley",
+        "file": "File:SCELBI 8H Computer.jpg",
+        "query": "vintage computer programming"
+      }
+    },
+    "makersplaats": {
+      "type": "illustration",
+      "src": "/images/illustrations/makersplaats.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Vintage_Hewlett-Packard_Model_HP-16C_Progammable_RPN_Calculator,_HP%27s_First_and_Only_Calculator_esp._for_Programmers,_circa_1988_(9330369298).jpg",
+        "license": "CC BY-SA 2.0",
+        "attribution": "Joe Haupt from USA",
+        "file": "File:Vintage Hewlett-Packard Model HP-16C Progammable RPN Calculator, HP's First and Only Calculator esp. for Programmers, circa 1988 (9330369298).jpg",
+        "query": "vintage computer programming"
+      }
+    },
+    "build-together": {
+      "type": "illustration",
+      "src": "/images/illustrations/build-together.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Heathkit_Analog_Computer_Cords.jpg",
+        "license": "Public domain",
+        "attribution": "Swtpc6800 en:User:Swtpc6800 Michael Holley",
+        "file": "File:Heathkit Analog Computer Cords.jpg",
+        "query": "vintage computer programming"
+      }
+    },
+    "electronics": {
+      "type": "illustration",
+      "src": "/images/illustrations/electronics.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:PDP-11_programming_card_(5990976942).jpg",
+        "license": "CC BY 2.0",
+        "attribution": "Marcin Wichary from San Francisco, U.S.A.",
+        "file": "File:PDP-11 programming card (5990976942).jpg",
+        "query": "vintage computer programming"
+      }
+    },
+    "language": {
+      "type": "illustration",
+      "src": "/images/illustrations/language.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg",
+        "license": "CC0",
+        "attribution": "Markus Spiske markusspiske",
+        "file": "File:Code on computer monitor (Unsplash).jpg",
+        "query": "computer programming code"
+      }
+    },
+    "community": {
+      "type": "illustration",
+      "src": "/images/illustrations/community.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Skeleton_programming_code.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Monky2020",
+        "file": "File:Skeleton programming code.jpg",
+        "query": "computer programming code"
+      }
+    },
+    "art-workshop": {
+      "type": "illustration",
+      "src": "/images/illustrations/art-workshop.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Programming_code.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Martin Vorel",
+        "file": "File:Programming code.jpg",
+        "query": "computer programming code"
+      }
+    },
+    "first-code": {
+      "type": "illustration",
+      "src": "/images/illustrations/first-code.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Programming_language_textbooks.jpg",
+        "license": "Public domain",
+        "attribution": "User:K.lee",
+        "file": "File:Programming language textbooks.jpg",
+        "query": "computer programming code"
+      }
+    },
+    "membership": {
+      "type": "illustration",
+      "src": "/images/illustrations/membership.png",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Python_Code.png",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Thraea19",
+        "file": "File:Python Code.png",
+        "query": "computer programming code"
+      }
+    },
+    "game-hour": {
+      "type": "illustration",
+      "src": "/images/illustrations/game-hour.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:20120315_02_Vintage_Computer_Display_(7158335467).jpg",
+        "license": "CC BY 2.0",
+        "attribution": "David Wilson from Oak Park, Illinois, USA",
+        "file": "File:20120315 02 Vintage Computer Display (7158335467).jpg",
+        "query": "vintage computer keyboard"
+      }
+    },
+    "sketch": {
+      "type": "illustration",
+      "src": "/images/illustrations/sketch.png",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Most_popular_programming_languages_on_GitHub.png",
+        "license": "CC0",
+        "attribution": "Wikideas1",
+        "file": "File:Most popular programming languages on GitHub.png",
+        "query": "computer programming code"
+      }
+    },
+    "makersclub": {
+      "type": "illustration",
+      "src": "/images/illustrations/makersclub.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:A_computer_science_classroom_at_Lee_University_in_Cleveland,_Tennessee,_United_States_02.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "Harrison Keely",
+        "file": "File:A computer science classroom at Lee University in Cleveland, Tennessee, United States 02.jpg",
+        "query": "computer science classroom"
+      }
+    },
+    "coderdojo": {
+      "type": "illustration",
+      "src": "/images/illustrations/coderdojo.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Rutgers_classroom_and_its_computer_set.jpg",
+        "license": "CC BY 3.0",
+        "attribution": "Tyler de Noche",
+        "file": "File:Rutgers classroom and its computer set.jpg",
+        "query": "computer science classroom"
+      }
+    },
+    "digicafe": {
+      "type": "illustration",
+      "src": "/images/illustrations/digicafe.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Khoury_College_of_Computer_Sciences.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Edward Orde",
+        "file": "File:Khoury College of Computer Sciences.jpg",
+        "query": "computer science classroom"
+      }
+    },
+    "storytelling": {
+      "type": "illustration",
+      "src": "/images/illustrations/storytelling.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:YunTech_Computer_Classroom_20220612.jpg",
+        "license": "CC BY 4.0",
+        "attribution": "S099001",
+        "file": "File:YunTech Computer Classroom 20220612.jpg",
+        "query": "computer science classroom"
+      }
+    },
+    "ebooks": {
+      "type": "illustration",
+      "src": "/images/illustrations/ebooks.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as_(DLSU-D)_College_Of_Science_building_109_classroom_%E2%80%94_fisheye_view.jpg",
+        "license": "CC0",
+        "attribution": "UndueMarmot",
+        "file": "File:De La Salle University – Dasmariñas (DLSU-D) College Of Science building 109 classroom — fisheye view.jpg",
+        "query": "computer science classroom"
+      }
+    },
+    "laser": {
+      "type": "illustration",
+      "src": "/images/illustrations/laser.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Computer_Lab_of_MIST.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Bodimist",
+        "file": "File:Computer Lab of MIST.jpg",
+        "query": "computer science classroom"
+      }
+    },
+    "soldering": {
+      "type": "illustration",
+      "src": "/images/illustrations/soldering.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Rutgers_University_classrooms_07.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Tyler de Noche",
+        "file": "File:Rutgers University classrooms 07.jpg",
+        "query": "computer science classroom"
+      }
+    },
+    "draw-3d": {
+      "type": "illustration",
+      "src": "/images/illustrations/draw-3d.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Student_on_computer.jpg",
+        "license": "CC BY 2.0",
+        "attribution": "woodleywonderworks",
+        "file": "File:Student on computer.jpg",
+        "query": "computer science classroom"
+      }
+    },
+    "code-screen": {
+      "type": "illustration",
+      "src": "/images/illustrations/code-screen.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Digital_carrel_classroom.webp",
+        "license": "CC0",
+        "attribution": "Wikideas1",
+        "file": "File:Digital carrel classroom.webp",
+        "query": "computer science classroom"
+      }
+    },
+    "read-aloud": {
+      "type": "illustration",
+      "src": "/images/illustrations/read-aloud.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Classroom_of_the_future.jpg",
+        "license": "Public domain",
+        "attribution": "Bing Image Creator & Pixelcut",
+        "file": "File:Classroom of the future.jpg",
+        "query": "computer science classroom"
+      }
+    },
+    "quiet-room": {
+      "type": "illustration",
+      "src": "/images/illustrations/quiet-room.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Computers_classroom_2003_Lezoko_herri_eskolan.jpg",
+        "license": "Public domain",
+        "attribution": "Gorkaazk",
+        "file": "File:Computers classroom 2003 Lezoko herri eskolan.jpg",
+        "query": "computer classroom"
+      }
+    },
+    "family-make": {
+      "type": "illustration",
+      "src": "/images/illustrations/family-make.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg",
+        "license": "Public domain",
+        "attribution": "Johnston, Frances Benjamin, 1864-1952, photographer",
+        "file": "File:Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.jpg",
+        "query": "mathematics blackboard"
+      }
+    }
+  },
+  "planting": {
+    "plant-02": {
+      "type": "illustration",
+      "src": "/images/illustrations/plant-02.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Today%27s_harvest_from_the_vegetable_garden-_after_being_two_weeks_on_the_road._(4936406925).jpg",
+        "license": "CC BY 2.0",
+        "attribution": "cogdogblog",
+        "file": "File:Today's harvest from the vegetable garden- after being two weeks on the road. (4936406925).jpg",
+        "query": "vegetable garden harvest"
+      }
+    },
+    "plant-03": {
+      "type": "illustration",
+      "src": "/images/illustrations/plant-03.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Vegetable_Garden_Harvest_(Unsplash).jpg",
+        "license": "CC0",
+        "attribution": "Gemma Evans stayandroam",
+        "file": "File:Vegetable Garden Harvest (Unsplash).jpg",
+        "query": "vegetable garden harvest"
+      }
+    },
+    "plant-18": {
+      "type": "illustration",
+      "src": "/images/illustrations/plant-18.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:2011_Peoples_Garden_Harvest_Festival_flyer_-_Flickr_-_USDAgov.jpg",
+        "license": "Public domain",
+        "attribution": "U.S. Department of Agriculture",
+        "file": "File:2011 Peoples Garden Harvest Festival flyer - Flickr - USDAgov.jpg",
+        "query": "vegetable garden harvest"
+      }
+    },
+    "plant-01": {
+      "type": "illustration",
+      "src": "/images/illustrations/plant-01.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Balcony_flowers.jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Naposia",
+        "file": "File:Balcony flowers.jpg",
+        "query": "balcony plants city"
+      }
+    },
+    "plant-04": {
+      "type": "illustration",
+      "src": "/images/illustrations/plant-04.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Brick_house_with_a_red_porch_and_climbing_plants,_Limoilou,_Quebec_City.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Wilfredo Rodríguez (Wilfredor)",
+        "file": "File:Brick house with a red porch and climbing plants, Limoilou, Quebec City.jpg",
+        "query": "balcony plants city"
+      }
+    },
+    "plant-05": {
+      "type": "illustration",
+      "src": "/images/illustrations/plant-05.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Flower_Garden_Kromeriz.jpg",
+        "license": "Public domain",
+        "attribution": "P.matel",
+        "file": "File:Flower Garden Kromeriz.jpg",
+        "query": "flower garden"
+      }
+    },
+    "plant-09": {
+      "type": "illustration",
+      "src": "/images/illustrations/plant-09.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Nelumno_nucifera_open_flower_-_botanic_garden_adelaide2.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Peripitus",
+        "file": "File:Nelumno nucifera open flower - botanic garden adelaide2.jpg",
+        "query": "flower garden"
+      }
+    },
+    "plant-10": {
+      "type": "illustration",
+      "src": "/images/illustrations/plant-10.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Garden_harvest_072013.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Fran Scher",
+        "file": "File:Garden harvest 072013.jpg",
+        "query": "vegetable garden harvest"
+      }
+    },
+    "plant-12": {
+      "type": "illustration",
+      "src": "/images/illustrations/plant-12.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Singapore_Flower-Dome-and-Cloud-Forest-in-The-Gardens-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "CEphoto, Uwe Aranas",
+        "file": "File:Singapore Flower-Dome-and-Cloud-Forest-in-The-Gardens-01.jpg",
+        "query": "flower garden"
+      }
+    },
+    "plant-16": {
+      "type": "illustration",
+      "src": "/images/illustrations/plant-16.jpg",
+      "source": {
+        "provider": "wikimedia-commons",
+        "label": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Flower_garden_on_Tet_2021.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "P.T.Đ",
+        "file": "File:Flower garden on Tet 2021.jpg",
+        "query": "flower garden"
+      }
     }
   }
 }

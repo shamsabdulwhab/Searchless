@@ -1,9 +1,9 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { community } from "../src/collection/community.js";
-import { languages } from "../src/collection/languages.js";
-import { pictures } from "../src/collection/pictures.js";
-import { planting } from "../src/collection/planting.js";
+import { community } from "../src/collection/community.ts";
+import { languages } from "../src/collection/languages.ts";
+import { pictures } from "../src/collection/pictures.ts";
+import { planting } from "../src/collection/planting.ts";
 
 const root = path.resolve("public/images/gap");
 const headers = {
@@ -102,7 +102,7 @@ for (const query of queries) {
 }
 
 await mkdir(path.resolve("src/collection"), { recursive: true });
-await writeFile(path.resolve("src/collection/gap.js"), `export const gap = ${JSON.stringify(saved, null, 2)};\n`);
+await writeFile(path.resolve("src/collection/gap.ts"), `export const gap = ${JSON.stringify(saved, null, 2)};\n`);
 await writeFile(
   path.join(root, "CREDITS.md"),
   saved.map((item) => `- ${item.src} — ${item.title}. ${item.artist}. ${item.license}. ${item.page}`).join("\n") + "\n"

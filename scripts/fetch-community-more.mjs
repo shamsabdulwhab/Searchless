@@ -7,7 +7,7 @@ const headers = {
 };
 const queries = ["street festival crowd dancing", "farmers market people", "outdoor concert audience picnic"];
 const root = path.resolve("public/images/community");
-const dataPath = path.resolve("src/collection/community.js");
+const dataPath = path.resolve("src/collection/community.ts");
 
 function allowedLicense(name) {
   const text = (name || "").toLowerCase();

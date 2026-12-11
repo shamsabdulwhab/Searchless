@@ -3,7 +3,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import requests from "../src/collection/bookImageRequests.json" with { type: "json" };
-import { COVER_SOURCES, REJECTED_IMAGE_HASHES } from "../src/collection/coverSources.js";
+import { COVER_SOURCES, REJECTED_IMAGE_HASHES } from "../src/collection/coverSources.ts";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const imageDir = path.join(root, "public", "images", "languages", "books");

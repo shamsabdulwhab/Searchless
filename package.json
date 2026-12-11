@@ -5,10 +5,14 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
     "preview": "vite preview",
     "fetch:kb-gardening": "node scripts/fetch-kb-gardening.mjs",
     "fetch:kb-themes": "node scripts/fetch-kb-themes.mjs",
+    "fetch:kb-constellation": "node scripts/fetch-kb-constellation.mjs",
+    "fetch:constellation-images": "node scripts/fetch-constellation-images.mjs",
+    "fetch:illustrations": "node scripts/fetch-illustrations.mjs",
     "fetch:book-images": "node scripts/fetch-book-images.mjs"
   },
   "dependencies": {
@@ -16,7 +20,10 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
     "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.9.3",
     "vite": "^5.4.11"
   }
 }

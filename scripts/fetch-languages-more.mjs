@@ -7,7 +7,7 @@ const headers = {
 };
 const queries = ["chinese calligraphy brush", "japanese calligraphy", "open dictionary pages", "wooden alphabet letters", "bilingual picture book"];
 const root = path.resolve("public/images/languages");
-const dataPath = path.resolve("src/collection/languages.js");
+const dataPath = path.resolve("src/collection/languages.ts");
 
 function allowedLicense(name) {
   const text = (name || "").toLowerCase();

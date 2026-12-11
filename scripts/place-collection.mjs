@@ -1,5 +1,5 @@
 import { writeFile } from "node:fs/promises";
-import { pictures } from "../src/collection/pictures.js";
+import { pictures } from "../src/collection/pictures.ts";
 
 function shortTitle(title) {
   const english = title.match(/label QS:Len,"([^"]+)"/);
@@ -98,5 +98,5 @@ const body = `export const pictures = ${JSON.stringify(placed, null, 2)};\n\nexp
   null,
   2
 )};\n`;
-await writeFile(new URL("../src/collection/pictures.js", import.meta.url), body);
+await writeFile(new URL("../src/collection/pictures.ts", import.meta.url), body);
 console.log("kept", placed.length, "dropped", pictures.length - kept.length, "misses", misses, "overlaps", pairs);

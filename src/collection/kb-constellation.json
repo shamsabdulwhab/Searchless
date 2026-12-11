@@ -1,0 +1,1794 @@
+{
+  "endpoint": "https://data.bibliotheken.nl/sparql",
+  "graph": "http://data.bibliotheken.nl/nbt",
+  "retrieved": "2026-12-10T23:47:45.605Z",
+  "notes": {
+    "programmes": "The public KB bibliographic endpoint has no library programme calendar, so workshop, event, and exhibition cards stay empty rather than showing invented events.",
+    "nbc": "NBC+ covers were not requested. They need NBC_AID and NBC_API_KEY, which are not set.",
+    "descriptions": "A description is stored only when the KB record itself has one."
+  },
+  "themes": {
+    "literature": {
+      "fiction": [
+        {
+          "title": "Roman van den riddere metter mouwen : opnieuw naar de bewaarde bronnen uitgegeven",
+          "year": 1983,
+          "isbn": "9061940540",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p394981391",
+            "title": "Roman van den riddere metter mouwen : opnieuw naar de bewaarde bronnen uitgegeven",
+            "authors": [
+              "Vakgroep Nederlandse Taal- & Letterkunde (Leiden)"
+            ],
+            "subjects": [
+              "Britse ridderromans"
+            ],
+            "responsibility": "Roman van den riddere metter mouwen : opnieuw naar de bewaarde bronnen uitgegeven / met letterkundige inl. door M.J.M. de Haan en L. Jongen ; en annotaties en emendaties door B.C. Damsteegt en M.J. van der Wal ; met medew. van Annemarie Meesen",
+            "description": "Transcriptie en/of scans",
+            "isbn": "9061940540",
+            "year": 1983
+          }
+        },
+        {
+          "title": "Roman van Lancelot",
+          "year": 1986,
+          "isbn": "9021405563",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393339459",
+            "title": "Roman van Lancelot",
+            "authors": [],
+            "subjects": [
+              "Britse ridderromans"
+            ],
+            "responsibility": "Roman van Lancelot / samenst. en vert.: J.P. Bruggink ... [et al. ; red.: F.P. van Oostrom ... et al.]",
+            "description": "Transcriptie en/of scans",
+            "isbn": "9021405563",
+            "year": 1986
+          }
+        },
+        {
+          "title": "De klok van Delft : een romantiesch verhaal",
+          "year": 1846,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393211002",
+            "title": "De klok van Delft : een romantiesch verhaal",
+            "authors": [
+              "Josephus Albertus Alberdingk Thijm"
+            ],
+            "subjects": [
+              "Proza"
+            ],
+            "responsibility": "De klok van Delft : een romantiesch verhaal / door J.A. Alberdingk Thijm",
+            "description": "Transcriptie en/of scans",
+            "year": 1846
+          }
+        },
+        {
+          "title": "De roman van den schaatsenrijder",
+          "year": 1918,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393465438",
+            "title": "De roman van den schaatsenrijder",
+            "authors": [
+              "Cyrillus Gustave Emile Buysse"
+            ],
+            "subjects": [
+              "Proza 1880-heden"
+            ],
+            "responsibility": "De roman van den schaatsenrijder / Cyriel Buysse",
+            "description": "Transcriptie en/of scans",
+            "year": 1918
+          }
+        },
+        {
+          "title": "Karakter : roman van zoon en vader",
+          "year": 1938,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393474828",
+            "title": "Karakter : roman van zoon en vader",
+            "authors": [
+              "Ferdinand Bordewijk"
+            ],
+            "subjects": [
+              "Proza 1880-heden"
+            ],
+            "responsibility": "Karakter : roman van zoon en vader / F. Bordewijk",
+            "description": "Transcriptie en/of scans",
+            "year": 1938
+          }
+        },
+        {
+          "title": "Niet naar de maan gaan : roman",
+          "year": 1964,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393464903",
+            "title": "Niet naar de maan gaan : roman",
+            "authors": [
+              "Johannes Wilhelm Antonius Berghuis"
+            ],
+            "subjects": [
+              "Proza 1880-heden"
+            ],
+            "responsibility": "Niet naar de maan gaan : roman / Hans Berghuis",
+            "description": "Transcriptie en/of scans",
+            "year": 1964
+          }
+        }
+      ],
+      "poetry": [
+        {
+          "title": "Verzamelde stilte : proza en gedichten",
+          "year": 1981,
+          "isbn": "9029012749",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393340333",
+            "title": "Verzamelde stilte : proza en gedichten",
+            "authors": [
+              "Oda Blinder"
+            ],
+            "subjects": [
+              "Verzamelingen"
+            ],
+            "responsibility": "Verzamelde stilte : proza en gedichten / Oda Blinder ; met een naw. van Luc Tournier",
+            "description": "Transcriptie en/of scans",
+            "isbn": "9029012749",
+            "year": 1981
+          }
+        },
+        {
+          "title": "Gedichten van Claude de Clerck (1618-1640)",
+          "year": 1869,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393475670",
+            "title": "Gedichten van Claude de Clerck (1618-1640)",
+            "authors": [
+              "Claudius De Clerck"
+            ],
+            "subjects": [
+              "Poëzie"
+            ],
+            "responsibility": "Gedichten van Claude de Clerck (1618-1640) / uitg. [met inl.] door C.P. Serrure",
+            "description": "Transcriptie en/of scans",
+            "year": 1869
+          }
+        },
+        {
+          "title": "Gedichten van de Borchgrave",
+          "year": 1861,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393465101",
+            "title": "Gedichten van de Borchgrave",
+            "authors": [
+              "Peter Joost De Borchgrave"
+            ],
+            "subjects": [
+              "Poëzie"
+            ],
+            "responsibility": "Gedichten van de Borchgrave / uitg. door zynen kleinzoon J. de Borchgrave",
+            "description": "Transcriptie en/of scans",
+            "year": 1861
+          }
+        },
+        {
+          "title": "Gedichten voor kinderen",
+          "year": 1824,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393340279",
+            "title": "Gedichten voor kinderen",
+            "authors": [
+              "Katharina Wilhelmina Bilderdijk-Schweickhardt"
+            ],
+            "subjects": [
+              "Kinderrijmen"
+            ],
+            "responsibility": "Gedichten voor kinderen / door Vrouwe Katharina Wilhelmina Bilderdijk ; [ill. van R. Vinkeles]",
+            "description": "1e uitg.: 1813",
+            "year": 1824
+          }
+        },
+        {
+          "title": "Het leven en eenige uitgelezen gedichten",
+          "year": 2014,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p39351935X",
+            "title": "Het leven en eenige uitgelezen gedichten",
+            "authors": [
+              "Koninklijke Bibliotheek (Den Haag)"
+            ],
+            "subjects": [
+              "Verzamelingen"
+            ],
+            "responsibility": "Het leven en eenige uitgelezen gedichten / van Mr. W. Bilderdyk ; naar tijdsorde gerangschikt en toegelicht door N.H.Th. ten Berge",
+            "description": "Transcriptie en/of scans",
+            "year": 2014
+          }
+        },
+        {
+          "title": "Jan van Beers' Gedichten",
+          "year": 1876,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393531910",
+            "title": "Jan van Beers' Gedichten",
+            "authors": [
+              "Jan Van Beers"
+            ],
+            "subjects": [
+              "Poëzie"
+            ],
+            "responsibility": "Jan van Beers' Gedichten",
+            "description": "Transcriptie en/of scans",
+            "year": 1876
+          }
+        }
+      ],
+      "world": [
+        {
+          "title": "Een droom werd werkelijkheid : een reis naar de maan in de wereldliteratuur van vóór onze jaartelling tot in de achttiende eeuw",
+          "year": 1989,
+          "isbn": "909002932X",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p053354753",
+            "title": "Een droom werd werkelijkheid : een reis naar de maan in de wereldliteratuur van vóór onze jaartelling tot in de achttiende eeuw",
+            "authors": [
+              "Albertus Wilhelmus Joannes Remmerswaal"
+            ],
+            "subjects": [
+              "reisverhalen",
+              "Algemeen"
+            ],
+            "responsibility": "Een droom werd werkelijkheid : een reis naar de maan in de wereldliteratuur van vóór onze jaartelling tot in de achttiende eeuw / A.W.J. Remmerswaal",
+            "description": "Opl. van 50 genummerde en gesigneerde ex",
+            "isbn": "909002932X",
+            "year": 1989
+          }
+        },
+        {
+          "title": "Lezen, een gebruiksaanwijzing : de wereldliteratuur in vijftig personages",
+          "year": 2015,
+          "isbn": "9789463100427",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p398265224",
+            "title": "Lezen, een gebruiksaanwijzing : de wereldliteratuur in vijftig personages",
+            "authors": [
+              "Dirk Leyman"
+            ],
+            "subjects": [
+              "letterkunde"
+            ],
+            "responsibility": "Lezen, een gebruiksaanwijzing : de wereldliteratuur in vijftig personages / Dirk Leyman ; met tekeningen van Brecht Evens",
+            "isbn": "9789463100427",
+            "year": 2015
+          }
+        },
+        {
+          "title": "Wereldliteratuur en religie : Pascal, Gryphius, Lessing, Hölderlin, Novalis, Kierkegaard, Dostojewski, Kafka",
+          "year": 1986,
+          "isbn": "9030403675",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p863646611",
+            "title": "Wereldliteratuur en religie : Pascal, Gryphius, Lessing, Hölderlin, Novalis, Kierkegaard, Dostojewski, Kafka",
+            "authors": [
+              "Hans Küng"
+            ],
+            "subjects": [
+              "godsdienst",
+              "literatuursociologie",
+              "Godsdienst",
+              "Bellettrie"
+            ],
+            "responsibility": "Wereldliteratuur en religie : Pascal, Gryphius, Lessing, Hölderlin, Novalis, Kierkegaard, Dostojewski, Kafka / Hans Küng en Walter Jens ; [vert. uit het Duits: Ton van der Stap]",
+            "isbn": "9030403675",
+            "year": 1986
+          }
+        },
+        {
+          "title": "Denderende verhalen : per trein door de wereldliteratuur",
+          "year": 1988,
+          "isbn": "9029035218",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p047291818",
+            "title": "Denderende verhalen : per trein door de wereldliteratuur",
+            "authors": [],
+            "subjects": [
+              "Proza"
+            ],
+            "responsibility": "Denderende verhalen : per trein door de wereldliteratuur / met Juan Benet ... [et al. ; vert. door Maarten Steenmeijer ... et al. ]",
+            "isbn": "9029035218",
+            "year": 1988
+          }
+        },
+        {
+          "title": "Geluksbegrip : een verkenningstocht door de wereldliteratuur",
+          "year": 1972,
+          "isbn": "9022852202",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p03734403X",
+            "title": "Geluksbegrip : een verkenningstocht door de wereldliteratuur",
+            "authors": [
+              "H.V. Zimmermann"
+            ],
+            "subjects": [],
+            "responsibility": "Geluksbegrip : een verkenningstocht door de wereldliteratuur / H.V. Zimmermann",
+            "isbn": "9022852202",
+            "year": 1972
+          }
+        },
+        {
+          "title": "Het literair drinkboek : een mousserende bloemlezing uit de wereldliteratuur",
+          "year": 1986,
+          "isbn": "9071442071",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p86513409X",
+            "title": "Het literair drinkboek : een mousserende bloemlezing uit de wereldliteratuur",
+            "authors": [],
+            "subjects": [
+              "drankrecepten",
+              "Drinkgewoonten",
+              "Diverse genres te zamen",
+              "Verhandelingen, essays, e.d."
+            ],
+            "responsibility": "Het literair drinkboek : een mousserende bloemlezing uit de wereldliteratuur / [verz.] door John Müller ; met een beschouwing vooraf van Willem Frederik Hermans ; +25 hartige geheimen van Johannes van Dam",
+            "isbn": "9071442071",
+            "year": 1986
+          }
+        }
+      ]
+    },
+    "culture": {
+      "traditions": [
+        {
+          "title": "Folklore als ingang tot algemeen menselijke ervaringen : gescheidenheid en eenheid tussen persoon en omgeving",
+          "year": 1980,
+          "isbn": "9026503296",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p801416515",
+            "title": "Folklore als ingang tot algemeen menselijke ervaringen : gescheidenheid en eenheid tussen persoon en omgeving",
+            "authors": [
+              "Hubertus Johannes Matthias Hermans"
+            ],
+            "subjects": [
+              "Midwinterhoornblazen",
+              "Kalender- en seizoenfeesten",
+              "Bijzondere onderwerpen",
+              "Volkscultuur"
+            ],
+            "responsibility": "Folklore als ingang tot algemeen menselijke ervaringen : gescheidenheid en eenheid tussen persoon en omgeving / [door] H. J. M. Hermans",
+            "isbn": "9026503296",
+            "year": 1980
+          }
+        },
+        {
+          "title": "Folklore en wetenschap",
+          "year": 1981,
+          "isbn": "906303069X",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p821566008",
+            "title": "Folklore en wetenschap",
+            "authors": [
+              "Kamagurka"
+            ],
+            "subjects": [
+              "Cartoons",
+              "Strips"
+            ],
+            "responsibility": "Folklore en wetenschap / Kamagurka",
+            "description": "Het beleefdste uit Humo",
+            "isbn": "906303069X",
+            "year": 1981
+          }
+        },
+        {
+          "title": "Folklore in het dagelijks leven",
+          "year": 1981,
+          "isbn": "9021828421",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p821137468",
+            "title": "Folklore in het dagelijks leven",
+            "authors": [
+              "Ton de Joode"
+            ],
+            "subjects": [
+              "volkskunde"
+            ],
+            "responsibility": "Folklore in het dagelijks leven / Ton de Joode",
+            "description": "1e dr. als geb. ed.: 1977",
+            "isbn": "9021828421",
+            "year": 1981
+          }
+        },
+        {
+          "title": "Onze folklore",
+          "year": 1980,
+          "isbn": "9010030032",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p801099765",
+            "title": "Onze folklore",
+            "authors": [
+              "Sytse Jan van der Molen"
+            ],
+            "subjects": [
+              "Volksfeesten",
+              "Algemeen",
+              "Volkscultuur",
+              "Volksgebruiken"
+            ],
+            "responsibility": "Onze folklore / S.J. van der Molen [tekst], Paul Vogt [foto's]",
+            "description": "Omslagtitel: Onze folklore het jaar rond",
+            "isbn": "9010030032",
+            "year": 1980
+          }
+        },
+        {
+          "title": "Paardenpraat : rijmen, raadsels, gedichten, bijgeloof en volksgebruiken",
+          "year": 1982,
+          "isbn": "9027411476",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p821354779",
+            "title": "Paardenpraat : rijmen, raadsels, gedichten, bijgeloof en volksgebruiken",
+            "authors": [
+              "Willem Geldof"
+            ],
+            "subjects": [
+              "volkskunde",
+              "paarden",
+              "Motieven, thema's"
+            ],
+            "responsibility": "Paardenpraat : rijmen, raadsels, gedichten, bijgeloof en volksgebruiken / W. Geldof ; [ill. Harry van Lunenburg]",
+            "isbn": "9027411476",
+            "year": 1982
+          }
+        },
+        {
+          "title": "Donkere nacht van de ziel : naar het Ierse volksverhaal van Jack-o'-lantern",
+          "year": 2020,
+          "isbn": "9789082495881",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p432605797",
+            "title": "Donkere nacht van de ziel : naar het Ierse volksverhaal van Jack-o'-lantern",
+            "authors": [
+              "Jessica Raes"
+            ],
+            "subjects": [],
+            "responsibility": "Donkere nacht van de ziel : naar het Ierse volksverhaal van Jack-o'-lantern / Jessica Raes",
+            "isbn": "9789082495881",
+            "year": 2020
+          }
+        }
+      ],
+      "society": [
+        {
+          "title": "Ongelijk maar fair : waarom onze samenleving ongelijker is dan we vrezen, maar rechtvaardiger dan we hopen",
+          "year": 2015,
+          "isbn": "9789401428781",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p39809666X",
+            "title": "Ongelijk maar fair : waarom onze samenleving ongelijker is dan we vrezen, maar rechtvaardiger dan we hopen",
+            "authors": [
+              "Marc De Vos"
+            ],
+            "subjects": [],
+            "responsibility": "Ongelijk maar fair : waarom onze samenleving ongelijker is dan we vrezen, maar rechtvaardiger dan we hopen / Marc De Vos",
+            "isbn": "9789401428781",
+            "year": 2015
+          }
+        },
+        {
+          "title": "Van conflictmaatschappij naar participatiesamenleving : vrijzinnige participatie politiek",
+          "year": 2016,
+          "isbn": "9789463185431",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p401407438",
+            "title": "Van conflictmaatschappij naar participatiesamenleving : vrijzinnige participatie politiek",
+            "authors": [
+              "Jeroen Zandberg"
+            ],
+            "subjects": [],
+            "responsibility": "Van conflictmaatschappij naar participatiesamenleving : vrijzinnige participatie politiek / Jeroen Zandberg",
+            "isbn": "9789463185431",
+            "year": 2016
+          }
+        },
+        {
+          "title": "Wat de samenleving kan betekenen : een bijdrage vanuit de maatschappelijke bestuurskunde (3)",
+          "year": 2015,
+          "isbn": "9789462366435",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p401186377",
+            "title": "Wat de samenleving kan betekenen : een bijdrage vanuit de maatschappelijke bestuurskunde (3)",
+            "authors": [
+              "Gabriël J. M. van den Brink"
+            ],
+            "subjects": [],
+            "responsibility": "Wat de samenleving kan betekenen : een bijdrage vanuit de maatschappelijke bestuurskunde (3) / Gabriël van den Brink",
+            "isbn": "9789462366435",
+            "year": 2015
+          }
+        },
+        {
+          "title": "Rathenau's denkbeelden over onze samenleving",
+          "year": 1930,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p42388381X",
+            "title": "Rathenau's denkbeelden over onze samenleving",
+            "authors": [
+              "Johannes Albert de Koning"
+            ],
+            "subjects": [
+              "christendom en maatschappij"
+            ],
+            "responsibility": "Rathenau's denkbeelden over onze samenleving / door J.A. de Koning",
+            "description": "Ook verschenen als proefschrift Leiden",
+            "year": 1930
+          }
+        },
+        {
+          "title": "Zorgzame kerk : kerkzijn in een participatiesamenleving",
+          "year": 2015,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p398427984",
+            "title": "Zorgzame kerk : kerkzijn in een participatiesamenleving",
+            "authors": [
+              "Protestantse Kerk in Nederland",
+              "Jac Franken"
+            ],
+            "subjects": [
+              "kerk en maatschappij"
+            ],
+            "responsibility": "Zorgzame kerk : kerkzijn in een participatiesamenleving / Jac Franken, Herman Noordegraaf",
+            "description": "Evaluatief verslag van proefprojecten 2014-2015",
+            "year": 2015
+          }
+        },
+        {
+          "title": "De participatiesamenleving landt in de parochiestructuur",
+          "year": 2015,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p398264899",
+            "title": "De participatiesamenleving landt in de parochiestructuur",
+            "authors": [
+              "Maud Lansu"
+            ],
+            "subjects": [],
+            "responsibility": "De participatiesamenleving landt in de parochiestructuur / Maud Lansu",
+            "description": "With appendices",
+            "year": 2015
+          }
+        }
+      ],
+      "heritage": [
+        {
+          "title": "De Bollenstreek : landschap & erfgoed van de bloembollencultuur",
+          "year": 2015,
+          "isbn": "9789081406109",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p398229627",
+            "title": "De Bollenstreek : landschap & erfgoed van de bloembollencultuur",
+            "authors": [
+              "Stichting Cultuur Historisch Genootschap Duin- en Bollenstreek",
+              "M.C.J. Bultink"
+            ],
+            "subjects": [
+              "Duin- en Bollenstreek"
+            ],
+            "responsibility": "De Bollenstreek : landschap & erfgoed van de bloembollencultuur / auteurs-samenstellers: Marca Bultink, Piet Goemans, Peter Nijhof, Jos Warmenhoven, Joop Zwetsloot ; illustraties: Jos Warmenhoven ; eindredactie: Marca Bultink Communicatie|Cultuurhistorie",
+            "isbn": "9789081406109",
+            "year": 2015
+          }
+        },
+        {
+          "title": "De staat van : over erfgoed en archieven 2015",
+          "year": 2015,
+          "isbn": "9789082168532",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p398107467",
+            "title": "De staat van : over erfgoed en archieven 2015",
+            "authors": [
+              "Erfgoedinspectie"
+            ],
+            "subjects": [
+              "archieven",
+              "cultureel erfgoed",
+              "Archieven",
+              "Cultuurgoed"
+            ],
+            "responsibility": "De staat van : over erfgoed en archieven 2015 / redactie Koen Croese",
+            "description": "Alle informatie in deze uitgave komt uit rapporten en de monitorgegevens (2009, 2011, 2013) van de Erfgoedinspectie. Daarnaast is gebruik gemaakt van informatie van de Rijksdienst voor het Cultureel Erfgoed waaronder de erfgoedmonitor en Archis. Voor informatie over de internationale handel zijn gegevens betrokken van de douane",
+            "isbn": "9789082168532",
+            "year": 2015
+          }
+        },
+        {
+          "title": "Een eeuw strijd voor Nederlands cultureel erfgoed : ter herdenking van een eeuw rijksbeleid ten aanzien van musea, oudheidkundig bodemonderzoek en archieven 1875-1975",
+          "year": 1975,
+          "isbn": "9012008409",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393476464",
+            "title": "Een eeuw strijd voor Nederlands cultureel erfgoed : ter herdenking van een eeuw rijksbeleid ten aanzien van musea, oudheidkundig bodemonderzoek en archieven 1875-1975",
+            "authors": [
+              "Frederik Jules Duparc",
+              "Ministerie van Cultuur, Recreatie en Maatschappelijk Werk"
+            ],
+            "subjects": [
+              "cultureel erfgoed",
+              "Archeologie",
+              "Archieven",
+              "Cultuurgoed",
+              "Musea",
+              "Overheidsbeleid",
+              "1850-1900",
+              "1900-2000",
+              "Bescherming monumenten en kunstwerken"
+            ],
+            "responsibility": "Een eeuw strijd voor Nederlands cultureel erfgoed : ter herdenking van een eeuw rijksbeleid ten aanzien van musea, oudheidkundig bodemonderzoek en archieven 1875-1975 / met bijdr. van W. A. van Es",
+            "description": "Ter herdenking van een eeuw rijksbeleid ten aanzien van musea, oudheidkundig bodemonderzoek en archieven 1875-1975, Ministerie van Cultuur, Recreatie en Maatschappelijk Werk",
+            "isbn": "9012008409",
+            "year": 1975
+          }
+        },
+        {
+          "title": "Gemerts erfgoed : in het licht van nu",
+          "year": 2016,
+          "isbn": "9789073621428",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p40137646X",
+            "title": "Gemerts erfgoed : in het licht van nu",
+            "authors": [
+              "Heemkundekring \"De Kommanderij Gemert\""
+            ],
+            "subjects": [
+              "Gemert",
+              "cultureel erfgoed"
+            ],
+            "responsibility": "Gemerts erfgoed : in het licht van nu / samenstelling Paul Verhees ; auteurs Rob de Haas, Ad Otten, Peter van den Elsen, Simon van Wetten, Jan Timmers, Peter Lathouwers, Ruud Wildekamp, Ton Thelen, Alex van Antwerpen ; redactie Wim van der Coelen, Hein van Dooren, Peter van den Elsen, Ad Otten, Paul Verhees en Henk van Weert",
+            "isbn": "9789073621428",
+            "year": 2016
+          }
+        },
+        {
+          "title": "Latijn : cultuurgeschiedenis van een wereldtaal",
+          "year": 2016,
+          "isbn": "9789025302399",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p398405697",
+            "title": "Latijn : cultuurgeschiedenis van een wereldtaal",
+            "authors": [
+              "Jan Bloemendal"
+            ],
+            "subjects": [
+              "Latijnse taalkunde",
+              "Latijn"
+            ],
+            "responsibility": "Latijn : cultuurgeschiedenis van een wereldtaal / Jan Bloemendal",
+            "isbn": "9789025302399",
+            "year": 2016
+          }
+        },
+        {
+          "title": "Limburgs boekjuweel : cultureel erfgoed in Limburgse bibliotheken",
+          "year": 2005,
+          "isbn": "9058420205",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p412653710",
+            "title": "Limburgs boekjuweel : cultureel erfgoed in Limburgse bibliotheken",
+            "authors": [
+              "Jos Stijfs",
+              "Stichting Historische Reeks Maastricht"
+            ],
+            "subjects": [
+              "Limburg",
+              "cultureel erfgoed",
+              "zeldzame en kostbare werken",
+              "Bibliotheekcollecties",
+              "1500-2000",
+              "Zeldzame en kostbare boeken"
+            ],
+            "responsibility": "Limburgs boekjuweel : cultureel erfgoed in Limburgse bibliotheken / Jos Stijfs ; [inl.: Charles van Leeuwen ; beeldred.: Dirk Jansen ; ill.: Dagblad De Limburger, Anton Werker ... et al.]",
+            "isbn": "9058420205",
+            "year": 2005
+          }
+        }
+      ]
+    },
+    "art": {
+      "visual": [
+        {
+          "title": "Dagboekbladen uit Genève ; Kanttekeningen ; Aforismen ; Over beeldende kunst ; Over dans",
+          "year": 1988,
+          "isbn": "9029018097",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p400488574",
+            "title": "Dagboekbladen uit Genève ; Kanttekeningen ; Aforismen ; Over beeldende kunst ; Over dans",
+            "authors": [
+              "Nicolaas Debrot"
+            ],
+            "subjects": [
+              "Bijzondere onderwerpen",
+              "Kunst algemeen (beeldende kunst, literatuur, muziek enz. te zamen)",
+              "Proza 1880-heden"
+            ],
+            "responsibility": "Dagboekbladen uit Genève ; Kanttekeningen ; Aforismen ; Over beeldende kunst ; Over dans / Cola Debrot ; verzorgd door J.J. Oversteegen",
+            "description": "Transcriptie en/of scans",
+            "isbn": "9029018097",
+            "year": 1988
+          }
+        },
+        {
+          "title": "Mijn gedachten : in verhalen, gedichten, kritieken, meningen en schilderkunst",
+          "year": 2016,
+          "isbn": "9789461291868",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p401236889",
+            "title": "Mijn gedachten : in verhalen, gedichten, kritieken, meningen en schilderkunst",
+            "authors": [
+              "J. Koorn"
+            ],
+            "subjects": [
+              "maatschappijkritiek"
+            ],
+            "responsibility": "Mijn gedachten : in verhalen, gedichten, kritieken, meningen en schilderkunst / J. Koorn",
+            "isbn": "9789461291868",
+            "year": 2016
+          }
+        },
+        {
+          "title": "Politiek & schilderkunst : Hendrick De Clerck (1560-1630) en de keizerlijke ambities van de aartshertogen Albrecht en Isabella",
+          "year": 2016,
+          "isbn": "9789401432382",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p401255905",
+            "title": "Politiek & schilderkunst : Hendrick De Clerck (1560-1630) en de keizerlijke ambities van de aartshertogen Albrecht en Isabella",
+            "authors": [
+              "Katharina Maria Juliana Van Cauteren"
+            ],
+            "subjects": [
+              "schilderkunst",
+              "vorsten ; buitenland"
+            ],
+            "responsibility": "Politiek & schilderkunst : Hendrick De Clerck (1560-1630) en de keizerlijke ambities van de aartshertogen Albrecht en Isabella / Katharina Van Cauteren",
+            "isbn": "9789401432382",
+            "year": 2016
+          }
+        },
+        {
+          "title": "Een curieuze collectie : Hollandse schilderkunst uit de zeventiende eeuw",
+          "year": 2015,
+          "isbn": "9789461612656",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p398470189",
+            "title": "Een curieuze collectie : Hollandse schilderkunst uit de zeventiende eeuw",
+            "authors": [
+              "Museum voor Schone Kunsten Gent",
+              "Jos A.L. de Meyere"
+            ],
+            "subjects": [],
+            "responsibility": "Een curieuze collectie : Hollandse schilderkunst uit de zeventiende eeuw / Jos De Meyere",
+            "isbn": "9789461612656",
+            "year": 2015
+          }
+        },
+        {
+          "title": "De schilderkunst van 1400 tot 1800 in Vlaanderen en Holland, Italië, Duitschland, Spanje, Frankrijk en Engeland",
+          "year": 1908,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393538605",
+            "title": "De schilderkunst van 1400 tot 1800 in Vlaanderen en Holland, Italië, Duitschland, Spanje, Frankrijk en Engeland",
+            "authors": [
+              "Max Rooses"
+            ],
+            "subjects": [
+              "Schilderkunst",
+              "1400-1500",
+              "1500-1800",
+              "Verscheidene landen te zamen"
+            ],
+            "responsibility": "De schilderkunst van 1400 tot 1800 in Vlaanderen en Holland, Italië, Duitschland, Spanje, Frankrijk en Engeland / door Max Rooses",
+            "description": "Transcriptie en/of scans",
+            "year": 1908
+          }
+        },
+        {
+          "title": "Het fin-de-siècle in de Nederlandse schilderkunst : de symbolistische beweging 1890-1900",
+          "year": 1955,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393479951",
+            "title": "Het fin-de-siècle in de Nederlandse schilderkunst : de symbolistische beweging 1890-1900",
+            "authors": [
+              "Bettina Henriëtte Spaanstra-Polak"
+            ],
+            "subjects": [
+              "Schilderkunst",
+              "1890-1900",
+              "19e eeuw",
+              "Symbolisme"
+            ],
+            "responsibility": "Het fin-de-siècle in de Nederlandse schilderkunst : de symbolistische beweging 1890-1900 / Bettina Polak",
+            "description": "Gedeeltelijk eerst verschenen als proefschrift o.d.t.: Het symbolisme in de Nederlandse schilderkunst, 1890-1900. - Utrecht, 1953",
+            "year": 1955
+          }
+        }
+      ],
+      "graphic": [
+        {
+          "title": "Benno Wissing : oeuvreprijs 1996 : grafische vormgeving = oeuvre award 1996 : graphic design",
+          "year": 1996,
+          "isbn": "907471918X",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p155497367",
+            "title": "Benno Wissing : oeuvreprijs 1996 : grafische vormgeving = oeuvre award 1996 : graphic design",
+            "authors": [
+              "Stichting Fonds voor Beeldende Kunsten, Vormgeving en Bouwkunst",
+              "Paulus Hendrik Hefting"
+            ],
+            "subjects": [
+              "grafisch ontwerpen",
+              "Vormgeving",
+              "1900-2000"
+            ],
+            "responsibility": "Benno Wissing : oeuvreprijs 1996 : grafische vormgeving = oeuvre award 1996 : graphic design / [tekst: Paul Hefting ; eindred. Kirsten Algera ... et al. ; vert. Mari Shields]",
+            "description": "Titel en tekst ook in het Engels",
+            "isbn": "907471918X",
+            "year": 1996
+          }
+        },
+        {
+          "title": "De grafisch ontwerper en zijn bagage",
+          "year": 1988,
+          "isbn": "907038616X",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p048298344",
+            "title": "De grafisch ontwerper en zijn bagage",
+            "authors": [
+              "Jan Willem Holsbergen"
+            ],
+            "subjects": [
+              "grafisch ontwerpen",
+              "Beroepspraktijk",
+              "Grafische vormgeving",
+              "Algemeen"
+            ],
+            "responsibility": "De grafisch ontwerper en zijn bagage / Jan Willem Holsbergen",
+            "description": "1e dr.: 1980",
+            "isbn": "907038616X",
+            "year": 1988
+          }
+        },
+        {
+          "title": "Grafisch ontwerpen : handboek voor grafisch design en nieuwe media",
+          "year": 2016,
+          "isbn": "9789089985910",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p398062943",
+            "title": "Grafisch ontwerpen : handboek voor grafisch design en nieuwe media",
+            "authors": [
+              "David Dabner"
+            ],
+            "subjects": [
+              "grafisch ontwerpen"
+            ],
+            "responsibility": "Grafisch ontwerpen : handboek voor grafisch design en nieuwe media / David Dabner, Sandra Stewart, Eric Zempol ; vertaling [uit het Engels]: Marry Assenberg, Simone Bassie",
+            "description": "Oorspronkelijke Nederlandse uitgave: 2005",
+            "isbn": "9789089985910",
+            "year": 2016
+          }
+        },
+        {
+          "title": "Grafisch ontwerpen met Corel Draw",
+          "year": 1991,
+          "isbn": "907167780X",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p079230679",
+            "title": "Grafisch ontwerpen met Corel Draw",
+            "authors": [
+              "Line Up Tekstprodukties (Groningen)",
+              "Chris Dickman"
+            ],
+            "subjects": [
+              "CorelDRAW!"
+            ],
+            "responsibility": "Grafisch ontwerpen met Corel Draw / C. Dickman en R. Altman ; [vert. uit het Engels door LINE UP tekstprodukties]",
+            "isbn": "907167780X",
+            "year": 1991
+          }
+        },
+        {
+          "title": "Grafische vormgeving in Nederland : een eeuw",
+          "year": 1995,
+          "isbn": "9074265065",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p13844157X",
+            "title": "Grafische vormgeving in Nederland : een eeuw",
+            "authors": [
+              "C.H.A. Broos"
+            ],
+            "subjects": [
+              "grafisch ontwerpen",
+              "Grafische vormgeving",
+              "1900-2000"
+            ],
+            "responsibility": "Grafische vormgeving in Nederland : een eeuw / Kees Broos, Paul Hefting ; [fotogr. Tom Haartsen ... et al.]",
+            "description": "Uitg. ter gelegenheid van de gelijknamige tentoonstelling in de Beyerd, Breda 14 maart t/m 18 april 1993",
+            "isbn": "9074265065",
+            "year": 1995
+          }
+        },
+        {
+          "title": "In koeien van letters : 50 jaar grafische vormgeving in Vlaanderen",
+          "year": 1997,
+          "isbn": "9074886027",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p172335167",
+            "title": "In koeien van letters : 50 jaar grafische vormgeving in Vlaanderen",
+            "authors": [
+              "Herman Lampaert",
+              "Museum voor Sierkunst en Vormgeving / Gent"
+            ],
+            "subjects": [
+              "Grafische vormgeving",
+              "Typografie"
+            ],
+            "responsibility": "In koeien van letters : 50 jaar grafische vormgeving in Vlaanderen / auteurs van de catalogus: Herman Lampaert en Christian Lapinne",
+            "description": "Tekst ook in het Engels",
+            "isbn": "9074886027",
+            "year": 1997
+          }
+        }
+      ],
+      "architecture": [
+        {
+          "title": "Baksteen : geschiedenis · architectuur · technieken",
+          "year": 2016,
+          "isbn": "9789068686944",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p398475709",
+            "title": "Baksteen : geschiedenis · architectuur · technieken",
+            "authors": [
+              "James W.P. Campbell"
+            ],
+            "subjects": [
+              "bouwkunst",
+              "bouwmaterialen",
+              "Baksteen",
+              "Bouwkunst",
+              "Baksteenarchitectuur"
+            ],
+            "responsibility": "Baksteen : geschiedenis · architectuur · technieken / James W.P. Campbell ; fotografie Will Pryce ; Nederlandse vertaling [uit het Engels]: Auke van den Berg en Rob Kuitenbrouwer (verantwoording, voorwoord, introductie, hoofdstuk 1 en 2), Nicole Seegers (hoofdstuk 3 en 4) en Saskia Steur (hoofdstuk 5, 6 en 7, conclusie, glossarium, bibliografisch essay en index)",
+            "description": "Oorspronkelijke Nederlandse uitgave: Bussum : THOTH ; Tielt : Lannoo, 2003",
+            "isbn": "9789068686944",
+            "year": 2016
+          }
+        },
+        {
+          "title": "De toekomst van architectuur in 100 gebouwen",
+          "year": 2016,
+          "isbn": "9789462983045",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p401437086",
+            "title": "De toekomst van architectuur in 100 gebouwen",
+            "authors": [
+              "TED",
+              "Marc Kushner"
+            ],
+            "subjects": [
+              "bouwkunst"
+            ],
+            "responsibility": "De toekomst van architectuur in 100 gebouwen / Marc Kushner ; onder redactie van Jennifer Krichels ; vertaling [uit het Engels]: Tijmen Roozenboom",
+            "isbn": "9789462983045",
+            "year": 2016
+          }
+        },
+        {
+          "title": "Kollumerland en Nieuw Kruisland : voorafgegaan door Overzicht van de bouwkunst in Noordelijk Oostergo",
+          "year": 1989,
+          "isbn": "9012058805",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p39813622X",
+            "title": "Kollumerland en Nieuw Kruisland : voorafgegaan door Overzicht van de bouwkunst in Noordelijk Oostergo",
+            "authors": [
+              "Herma M. van den Berg",
+              "Rijksdienst voor de monumentenzorg / Zeist"
+            ],
+            "subjects": [
+              "bouwkunst",
+              "Kollumerland",
+              "Nieuwkruisland",
+              "cultureel erfgoed",
+              "Monumenten",
+              "Afzonderlijke provincies"
+            ],
+            "responsibility": "Kollumerland en Nieuw Kruisland : voorafgegaan door Overzicht van de bouwkunst in Noordelijk Oostergo / door Herma M. van den Berg ; met medew. van D.J. van der Meer ; afb. naar tek. door W.J. Berghuis en T. Brouwer ; foto's door A.J. van der Wal en anderen",
+            "description": "Transcriptie en/of scans",
+            "isbn": "9012058805",
+            "year": 1989
+          }
+        },
+        {
+          "title": "Vital architecture : tools for durability = Vitale architectuur : gereedschap voor levensduur",
+          "year": 2016,
+          "isbn": "9789462082830",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p398409048",
+            "title": "Vital architecture : tools for durability = Vitale architectuur : gereedschap voor levensduur",
+            "authors": [
+              "Ruurd Roorda"
+            ],
+            "subjects": [
+              "bouwkunst",
+              "duurzaam bouwen",
+              "Bouwkunst"
+            ],
+            "responsibility": "Vital architecture : tools for durability = Vitale architectuur : gereedschap voor levensduur / Ruurd Roorda, Bas Kegge ; photography: Roel Backaert ; copy editing, tekstredactie: Marianne Lahr (Nederlands), Leo Reijnen (English) ; translation, vertaling: Jean Tee",
+            "isbn": "9789462082830",
+            "year": 2016
+          }
+        },
+        {
+          "title": "Architectuur en al het andere",
+          "year": 2016,
+          "isbn": "9789462082472",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p401171949",
+            "title": "Architectuur en al het andere",
+            "authors": [
+              "Adolf Loos"
+            ],
+            "subjects": [],
+            "responsibility": "Architectuur en al het andere / Adolf Loos ; vertaling [uit het Duits], voorwoord en annotaties Ineke van der Burg ; met essays van Pieter Jan Gijsberts en Hilde Heynen ; samenstelling en inhoudelijke redactie: Pieter Jan Gijsberts en Ineke van der Burg",
+            "isbn": "9789462082472",
+            "year": 2016
+          }
+        },
+        {
+          "title": "Denken in steen, bouwen op papier : een kleine geschiedenis van het architectuurboek",
+          "year": 2016,
+          "isbn": "9789460042775",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p401172074",
+            "title": "Denken in steen, bouwen op papier : een kleine geschiedenis van het architectuurboek",
+            "authors": [
+              "Jeroen Goudeau"
+            ],
+            "subjects": [],
+            "responsibility": "Denken in steen, bouwen op papier : een kleine geschiedenis van het architectuurboek / Jeroen Goudeau",
+            "description": "\"Verschenen als begeleidende catalogus bij de tentoonstelling 'Bouwen op papier' in Museum Het Valkhof, Nijmegen, 23 januari-29 mei 2016\"--colophon.",
+            "isbn": "9789460042775",
+            "year": 2016
+          }
+        }
+      ]
+    },
+    "music": {
+      "instruments": [
+        {
+          "title": "Anti qua musica : het 'open' muziekinstrument in kunst en antikunst",
+          "year": 1989,
+          "isbn": "9067300705",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p054502144",
+            "title": "Anti qua musica : het 'open' muziekinstrument in kunst en antikunst",
+            "authors": [
+              "Haags Gemeentemuseum"
+            ],
+            "subjects": [
+              "muziekinstrumenten",
+              "Beeldende kunsten",
+              "Muziekinstrumenten",
+              "Haags Gemeentemuseum",
+              "1900-2000"
+            ],
+            "responsibility": "Anti qua musica : het 'open' muziekinstrument in kunst en antikunst / onder red. van Dick Raaijmakers",
+            "description": "Uitg. bij de tentoonstelling in het Haags Gemeentemuseum",
+            "isbn": "9067300705",
+            "year": 1989
+          }
+        },
+        {
+          "title": "Handboek van de muziekinstrumenten",
+          "year": 1985,
+          "isbn": "9003978654",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p861360443",
+            "title": "Handboek van de muziekinstrumenten",
+            "authors": [
+              "Alexander Buchner",
+              "Werkvoorziening Kempenland (Bergeyk)"
+            ],
+            "subjects": [
+              "muziekinstrumenten",
+              "Muziekinstrumenten"
+            ],
+            "responsibility": "Handboek van de muziekinstrumenten / Alexander Buchner ; voor Nederland vert. door Werkvoorziening Kempenland ; [pentek. van Ivan Kafka]",
+            "description": "Oorspr. uitg.: Praha : Artia, 1981",
+            "isbn": "9003978654",
+            "year": 1985
+          }
+        },
+        {
+          "title": "Muziek met de computer : interface schakelingen tussen elektronische muziekinstrumenten, synthesizers en computers",
+          "year": 1987,
+          "isbn": "9060822714",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p037651447",
+            "title": "Muziek met de computer : interface schakelingen tussen elektronische muziekinstrumenten, synthesizers en computers",
+            "authors": [
+              "Robert Arthur Penfold"
+            ],
+            "subjects": [
+              "computerprogramma's ; muziek",
+              "Computermuziek"
+            ],
+            "responsibility": "Muziek met de computer : interface schakelingen tussen elektronische muziekinstrumenten, synthesizers en computers / R.A. Penfold ; [vert. uit het Engels door Jos Verstraten]",
+            "isbn": "9060822714",
+            "year": 1987
+          }
+        },
+        {
+          "title": "Hoor ik dat goed zo? : luisterlessen over muziekinstrumenten",
+          "year": 1988,
+          "isbn": "9001897401",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p046277986",
+            "title": "Hoor ik dat goed zo? : luisterlessen over muziekinstrumenten",
+            "authors": [
+              "Toon Verbeek"
+            ],
+            "subjects": [],
+            "responsibility": "Hoor ik dat goed zo? : luisterlessen over muziekinstrumenten / Toon Verbeek ; [ill. Nico Visscher]",
+            "isbn": "9001897401",
+            "year": 1988
+          }
+        },
+        {
+          "title": "Exotische en oude Europese muziekinstrumenten in de muziekafdeling van het Haagse Gemeentemuseum",
+          "year": 1955,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p042353130",
+            "title": "Exotische en oude Europese muziekinstrumenten in de muziekafdeling van het Haagse Gemeentemuseum",
+            "authors": [
+              "A.W. Ligtvoet"
+            ],
+            "subjects": [
+              "Musea",
+              "Muziekinstrumenten",
+              "Orkesten",
+              "Haags Gemeentemuseum",
+              "1500-1800",
+              "1800-1900",
+              "Orgel, harmonium, algemeen"
+            ],
+            "responsibility": "Exotische en oude Europese muziekinstrumenten in de muziekafdeling van het Haagse Gemeentemuseum / toegelicht door A.W. Ligtvoet",
+            "year": 1955
+          }
+        },
+        {
+          "title": "Gids buiten-europese muziekinstrumenten",
+          "year": 1962,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p094311099",
+            "title": "Gids buiten-europese muziekinstrumenten",
+            "authors": [
+              "Haags Gemeentemuseum"
+            ],
+            "subjects": [
+              "muziekinstrumenten",
+              "Musea",
+              "Muziekinstrumenten",
+              "Haags Gemeentemuseum"
+            ],
+            "responsibility": "Gids buiten-europese muziekinstrumenten / [ter verantwoording A.W. Ligtvoet]",
+            "year": 1962
+          }
+        }
+      ],
+      "history": [
+        {
+          "title": "De stripgeschiedenis van de popmuziek",
+          "year": 1987,
+          "isbn": "9032065076",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p042479444",
+            "title": "De stripgeschiedenis van de popmuziek",
+            "authors": [
+              "Serge Dutfoy"
+            ],
+            "subjects": [
+              "popmuziek"
+            ],
+            "responsibility": "De stripgeschiedenis van de popmuziek / [tek.: Serge Dutfoy ; tekst: Michael Sadler ; rockologie: Dominique Farran ; kleur: Sophie Bernès ; vert. uit het Frans: Bies van Ede]",
+            "isbn": "9032065076",
+            "year": 1987
+          }
+        },
+        {
+          "title": "Geschiedenis van de westerse muziek",
+          "year": 2017,
+          "isbn": "9789045032610",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p401236331",
+            "title": "Geschiedenis van de westerse muziek",
+            "authors": [
+              "Donald J. Grout"
+            ],
+            "subjects": [],
+            "responsibility": "Geschiedenis van de westerse muziek / Donald J. Grout en Claude V. Palisca",
+            "isbn": "9789045032610",
+            "year": 2017
+          }
+        },
+        {
+          "title": "Semper sempre : de geschiedenis van een muziekgezelschap",
+          "year": 1981,
+          "isbn": "9062276318",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p042614910",
+            "title": "Semper sempre : de geschiedenis van een muziekgezelschap",
+            "authors": [],
+            "subjects": [
+              "Muziekverenigingen",
+              "Studenten",
+              "1900-2000"
+            ],
+            "responsibility": "Semper sempre : de geschiedenis van een muziekgezelschap / onder red. van Jan Geert Bollemeijer, praeses ... [et al.]",
+            "isbn": "9062276318",
+            "year": 1981
+          }
+        },
+        {
+          "title": "\" Opwekking tot beoefening van muziek en zang\" : uit de geschiedenis van de Kamper Muziekschool 1839-1989",
+          "year": 1989,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p054184096",
+            "title": "\" Opwekking tot beoefening van muziek en zang\" : uit de geschiedenis van de Kamper Muziekschool 1839-1989",
+            "authors": [
+              "Gemeentelijke Muziekschool (Kampen)",
+              "Frits David Zeiler"
+            ],
+            "subjects": [
+              "muziekonderwijs",
+              "Kampen",
+              "Plaatsen"
+            ],
+            "responsibility": "\" Opwekking tot beoefening van muziek en zang\" : uit de geschiedenis van de Kamper Muziekschool 1839-1989 / F.D. Zeiler",
+            "year": 1989
+          }
+        },
+        {
+          "title": "De muziekuitgeverij A. A. Noske (1896-1926) : een bijdrage tot dertig jaar Nederlandse muziekgeschiedenis",
+          "year": 1987,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p043746993",
+            "title": "De muziekuitgeverij A. A. Noske (1896-1926) : een bijdrage tot dertig jaar Nederlandse muziekgeschiedenis",
+            "authors": [
+              "Elbert van Zoeren"
+            ],
+            "subjects": [
+              "muziekgeschiedenis",
+              "Muziekuitgeverijen",
+              "Muziekuitgeverij A.A. Noske",
+              "Verhandelingen",
+              "Notenschrift, palaeografie en modern"
+            ],
+            "responsibility": "De muziekuitgeverij A. A. Noske (1896-1926) : een bijdrage tot dertig jaar Nederlandse muziekgeschiedenis / door Elbert van Zoeren",
+            "description": "Proefschrift Utrecht",
+            "year": 1987
+          }
+        },
+        {
+          "title": "Inleiding tot de muziekgeschiedenis",
+          "year": 1947,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p053683544",
+            "title": "Inleiding tot de muziekgeschiedenis",
+            "authors": [
+              "Casper Höweler"
+            ],
+            "subjects": [
+              "Muziek"
+            ],
+            "responsibility": "Inleiding tot de muziekgeschiedenis / door Casper Höweler",
+            "description": "1e dr.: 1928",
+            "year": 1947
+          }
+        }
+      ],
+      "theory": [
+        {
+          "title": "Algemene muziekleer",
+          "year": 1982,
+          "isbn": "9027454043",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p820966002",
+            "title": "Algemene muziekleer",
+            "authors": [
+              "Theo Willemze"
+            ],
+            "subjects": [
+              "muziektheorie",
+              "Muziektheorie"
+            ],
+            "responsibility": "Algemene muziekleer / Theo Willemze",
+            "description": "1e dr., 1964",
+            "isbn": "9027454043",
+            "year": 1982
+          }
+        },
+        {
+          "title": "Eenvoudige algemene muziekleer",
+          "year": 1990,
+          "isbn": "9071673014",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p086666045",
+            "title": "Eenvoudige algemene muziekleer",
+            "authors": [
+              "Bernard Nelleke"
+            ],
+            "subjects": [
+              "muziektheorie",
+              "Muziektheorie"
+            ],
+            "responsibility": "Eenvoudige algemene muziekleer / Bernard Nelleke",
+            "description": "1e dr.: 1981",
+            "isbn": "9071673014",
+            "year": 1990
+          }
+        },
+        {
+          "title": "Eenvoudige muziekleer",
+          "year": 1991,
+          "isbn": "906010711X",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p086723332",
+            "title": "Eenvoudige muziekleer",
+            "authors": [
+              "Hendrikus Schouten"
+            ],
+            "subjects": [
+              "muziektheorie"
+            ],
+            "responsibility": "Eenvoudige muziekleer / Hennie Schouten",
+            "description": "Oorspr. uitg. verschenen in 2 dl.: Amsterdam : Alsbach, 1929",
+            "isbn": "906010711X",
+            "year": 1991
+          }
+        },
+        {
+          "title": "Horen & zien : algemene muziekleer",
+          "year": 1990,
+          "isbn": "9061683130",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p057949107",
+            "title": "Horen & zien : algemene muziekleer",
+            "authors": [
+              "Joost Langeveld"
+            ],
+            "subjects": [
+              "muziektheorie",
+              "Muziektheorie"
+            ],
+            "responsibility": "Horen & zien : algemene muziekleer / Joost Langeveld",
+            "isbn": "9061683130",
+            "year": 1990
+          }
+        },
+        {
+          "title": "Kompakte muziekleer voor de \"lichte\" muziek",
+          "year": 1990,
+          "isbn": "9080036951",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p063739909",
+            "title": "Kompakte muziekleer voor de \"lichte\" muziek",
+            "authors": [
+              "W.M. van Winsen"
+            ],
+            "subjects": [
+              "muziektheorie"
+            ],
+            "responsibility": "Kompakte muziekleer voor de \"lichte\" muziek / door Wanja van Winsen",
+            "isbn": "9080036951",
+            "year": 1990
+          }
+        },
+        {
+          "title": "Algemeene muziekleer",
+          "year": 1927,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p86129520X",
+            "title": "Algemeene muziekleer",
+            "authors": [
+              "Johannes Worp"
+            ],
+            "subjects": [
+              "Muziektheorie"
+            ],
+            "responsibility": "Algemeene muziekleer / J. Worp ; herz. en uitgebr. door S. van Milligen",
+            "description": "1e dr. 1875",
+            "year": 1927
+          }
+        }
+      ]
+    },
+    "science": {
+      "physics": [
+        {
+          "title": "Het toeval van de werkelijkheid : een halve eeuw natuurkunde",
+          "year": 1983,
+          "isbn": "9029095040",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p393341062",
+            "title": "Het toeval van de werkelijkheid : een halve eeuw natuurkunde",
+            "authors": [
+              "Hendrik Brugt Gerhard Casimir"
+            ],
+            "subjects": [
+              "natuurkunde",
+              "Nieuwe tijd"
+            ],
+            "responsibility": "Het toeval van de werkelijkheid : een halve eeuw natuurkunde / H.B.G. Casimir ; [vert. uit het Engels door de auteur]",
+            "description": "Transcriptie en/of scans",
+            "isbn": "9029095040",
+            "year": 1983
+          }
+        },
+        {
+          "title": "Zeven korte beschouwingen over natuurkunde",
+          "year": 2016,
+          "isbn": "9789035143821",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p401462463",
+            "title": "Zeven korte beschouwingen over natuurkunde",
+            "authors": [
+              "Carlo Rovelli"
+            ],
+            "subjects": [
+              "Natuurkunde",
+              "Opstellen"
+            ],
+            "responsibility": "Zeven korte beschouwingen over natuurkunde / Carlo Rovelli ; vertaald door Patty Krone en Yond Boeke",
+            "isbn": "9789035143821",
+            "year": 2016
+          }
+        },
+        {
+          "title": "Natuurkunde voor kinderen der hoogste klasse eener lagere school",
+          "year": 1829,
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p399165355",
+            "title": "Natuurkunde voor kinderen der hoogste klasse eener lagere school",
+            "authors": [
+              "Pieter Johannes Prinsen"
+            ],
+            "subjects": [
+              "Natuurkunde",
+              "Algemene vakdidactiek"
+            ],
+            "responsibility": "Natuurkunde voor kinderen der hoogste klasse eener lagere school / door P.J. Prinsen",
+            "description": "Saakes 9 (1829), p. 24",
+            "year": 1829
+          }
+        },
+        {
+          "title": "Newton : natuurkunde voor de bovenbouwVwo: Keuzekaternen:",
+          "year": 2015,
+          "isbn": "9789006612639",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p398256802",
+            "title": "Newton : natuurkunde voor de bovenbouwVwo: Keuzekaternen:",
+            "authors": [],
+            "subjects": [],
+            "responsibility": "Newton : natuurkunde voor de bovenbouwVwo: Keuzekaternen: ",
+            "isbn": "9789006612639",
+            "year": 2015
+          }
+        },
+        {
+          "title": "Polaris : natuurkunde + scheikundeGymnasium/Vwo+: Practica en werkbladen:",
+          "year": 2019,
+          "isbn": "9789492862440",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p423680757",
+            "title": "Polaris : natuurkunde + scheikundeGymnasium/Vwo+: Practica en werkbladen:",
+            "authors": [],
+            "subjects": [],
+            "responsibility": "Polaris : natuurkunde + scheikundeGymnasium/Vwo+: Practica en werkbladen: ",
+            "isbn": "9789492862440",
+            "year": 2019
+          }
+        },
+        {
+          "title": "Polaris : natuurkunde + scheikundeHavo/Vwo:",
+          "year": 2019,
+          "isbn": "9789492862402",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p423680285",
+            "title": "Polaris : natuurkunde + scheikundeHavo/Vwo:",
+            "authors": [],
+            "subjects": [],
+            "responsibility": "Polaris : natuurkunde + scheikundeHavo/Vwo: ",
+            "isbn": "9789492862402",
+            "year": 2019
+          }
+        }
+      ],
+      "astronomy": [
+        {
+          "title": "Handboek sterrenkunde",
+          "year": 2022,
+          "isbn": "9789059567115",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p437488640",
+            "title": "Handboek sterrenkunde",
+            "authors": [
+              "Govert Schilling"
+            ],
+            "subjects": [
+              "Heelal",
+              "Sterrenkunde"
+            ],
+            "responsibility": "Handboek sterrenkunde / Govert Schilling ; kaarten Wil Tirion ; illustraties Jeannette Bos ; redactie Liesbeth Kuitenbrouwer",
+            "description": "1e druk: Abcoude : Fontaine Uitgevers, 2003",
+            "isbn": "9789059567115",
+            "year": 2022
+          }
+        },
+        {
+          "title": "Het groot Guinness astronomieboek",
+          "year": 1984,
+          "isbn": "9024508053",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p841446180",
+            "title": "Het groot Guinness astronomieboek",
+            "authors": [
+              "Patrick Moore"
+            ],
+            "subjects": [
+              "astronomie"
+            ],
+            "responsibility": "Het groot Guinness astronomieboek / Patrick Moore ; vert. en bew. [uit het Engels] door Govert Schilling",
+            "isbn": "9024508053",
+            "year": 1984
+          }
+        },
+        {
+          "title": "Moderne sterrenkunde : studieboek behorende bij de Teleaccursus",
+          "year": 1982,
+          "isbn": "9065330194",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p841534608",
+            "title": "Moderne sterrenkunde : studieboek behorende bij de Teleaccursus",
+            "authors": [
+              "Stichting Teleac",
+              "Niek de Kort"
+            ],
+            "subjects": [
+              "astronomie"
+            ],
+            "responsibility": "Moderne sterrenkunde : studieboek behorende bij de Teleaccursus / samenstelling en redactie: Niek de Kort ; tekstredactie Eugène de Smet ; eindredactie prof. dr. H. van der Laan",
+            "description": "1e druk: 1981",
+            "isbn": "9065330194",
+            "year": 1982
+          }
+        },
+        {
+          "title": "Sterrenkunde in de geschiedenis",
+          "year": 1979,
+          "isbn": "9060478142",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p80154601X",
+            "title": "Sterrenkunde in de geschiedenis",
+            "authors": [
+              "Titus Adrianus Thomas Spoelstra"
+            ],
+            "subjects": [
+              "Sterrenkunde"
+            ],
+            "responsibility": "Sterrenkunde in de geschiedenis / Dr. T.A.Th. Spoelstra",
+            "isbn": "9060478142",
+            "year": 1979
+          }
+        },
+        {
+          "title": "Sterrenkunde voor jonge mensen met haast",
+          "year": 2019,
+          "isbn": "9789057125317",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p424272504",
+            "title": "Sterrenkunde voor jonge mensen met haast",
+            "authors": [
+              "Neil deGrasse Tyson"
+            ],
+            "subjects": [
+              "astronomie"
+            ],
+            "responsibility": "Sterrenkunde voor jonge mensen met haast / Neil deGrasse Tyson met Gregory Mone ; vertaling [uit het Engels]: Yannick Fritschy",
+            "isbn": "9789057125317",
+            "year": 2019
+          }
+        },
+        {
+          "title": "Jaarboek sterrenkunde 2021",
+          "year": 2020,
+          "isbn": "9789464040029",
+          "catalogue": {
+            "source": "Koninklijke Bibliotheek, Nederlandse Bibliografie",
+            "endpoint": "https://data.bibliotheken.nl/sparql",
+            "id": "http://data.bibliotheken.nl/id/nbt/p423666681",
+            "title": "Jaarboek sterrenkunde 2021",
+            "authors": [
+              "Govert Schilling"
+            ],
+            "subjects": [],
+            "responsibility": "Jaarboek sterrenkunde 2021 / Govert Schilling",
+            "description": "De ronde sterrenkaarten voor dit boek zijn gemaakt door Wil Tirion",
+            "isbn": "9789464040029",
+            "year": 2020
+          }
+        }
+      ]
+    }
+  }
+}

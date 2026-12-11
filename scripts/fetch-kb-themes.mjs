@@ -1,10 +1,10 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { community } from "../src/collection/community.js";
-import { languages } from "../src/collection/languages.js";
-import { pictures } from "../src/collection/pictures.js";
-import { offerings } from "../src/scrolling/offerings.js";
+import { community } from "../src/collection/community.ts";
+import { languages } from "../src/collection/languages.ts";
+import { pictures } from "../src/collection/pictures.ts";
+import { offerings } from "../src/scrolling/offerings.ts";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const endpoint = "https://data.bibliotheken.nl/sparql";
