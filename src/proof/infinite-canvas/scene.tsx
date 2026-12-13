@@ -260,7 +260,7 @@ function Chunk({
   return (
     <group>
       {planes.map((plane) => {
-        const mediaItem = media[plane.mediaIndex % media.length];
+        const mediaItem = media[((plane.mediaIndex % media.length) + media.length) % media.length];
 
         if (!mediaItem) {
           return null;

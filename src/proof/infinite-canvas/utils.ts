@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { hashString, seededRandom } from "../utils";
-import { CHUNK_SIZE } from "./constants";
+import { CHUNK_SIZE, RENDER_DISTANCE } from "./constants";
 import type { PlaneData } from "./types";
 
 const MAX_PLANE_CACHE = 256;
@@ -42,12 +42,18 @@ export const getMediaDimensions = (media: HTMLImageElement | undefined) => {
   return { width, height };
 };
 
+const PLANES_PER_CHUNK = 5;
+const VISIBLE_WINDOW = RENDER_DISTANCE * 2 + 1;
+const STRIDE_Z = PLANES_PER_CHUNK;
+const STRIDE_Y = STRIDE_Z * VISIBLE_WINDOW;
+const STRIDE_X = STRIDE_Y * VISIBLE_WINDOW;
+const INDEX_OFFSET = 1_000_000;
+
 export const generateChunkPlanes = (cx: number, cy: number, cz: number): PlaneData[] => {
   const planes: PlaneData[] = [];
   const seed = hashString(`${cx},${cy},${cz}`);
 
-  // ITEMS_PER_CHUNK = 5
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < PLANES_PER_CHUNK; i++) {
     const s = seed + i * 1000;
     const r = (n: number) => seededRandom(s + n);
     const size = 12 + r(4) * 8;
@@ -60,7 +66,7 @@ export const generateChunkPlanes = (cx: number, cy: number, cz: number): PlaneDa
         cz * CHUNK_SIZE + r(2) * CHUNK_SIZE
       ),
       scale: new THREE.Vector3(size, size, 1),
-      mediaIndex: Math.floor(r(5) * 1_000_000),
+      mediaIndex: (cx + INDEX_OFFSET) * STRIDE_X + (cy + INDEX_OFFSET) * STRIDE_Y + (cz + INDEX_OFFSET) * STRIDE_Z + i,
     });
   }
 

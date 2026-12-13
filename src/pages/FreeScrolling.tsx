@@ -809,6 +809,26 @@ const LEGEND_FILTERS = [
   { kind: "event", label: "Events & Activities" },
   { kind: "exhibition", label: "Exhibitions" },
 ];
+const THEME_ORDER = ["history", "culture", "languages", "art", "literature", "science", "music", "planting", "technology"];
+const THEME_FILTERS = THEME_ORDER.flatMap((id) => {
+  const caption = themeMap.captions.find((item) => item.id === id);
+  if (!caption) return [];
+  return [{ id, name: caption.name || id }];
+});
+const LANGUAGE_SUBTHEMES = new Set(["grammatica", "andere", "nederlands"]);
+
+function subcaptionTheme(id: string) {
+  if (LANGUAGE_SUBTHEMES.has(id)) return "languages";
+  const split = id.lastIndexOf("-");
+  return split > 0 ? id.slice(0, split) : id;
+}
+
+function matchesBrowseFilters(item: LibraryPicture, themeFilter: string | null, kindFilter: string | null) {
+  if (themeFilter && item.theme !== themeFilter) return false;
+  const kind = item.catalogueUnavailable ? "" : (item.contentType || "book");
+  if (kindFilter && kind !== kindFilter) return false;
+  return true;
+}
 
 function FilterMark({ kind }: { kind: string }) {
   if (kind === "all") {
@@ -919,7 +939,17 @@ function flightImageStyle(item: FlightItem, phase: string) {
   };
 }
 
-function TimeExplore({ onSelect, origins }: { onSelect: (picture: SheetPicture) => void; origins: Record<string, Origin> | null }) {
+function TimeExplore({
+  onSelect,
+  origins,
+  kindFilter,
+  themeFilter,
+}: {
+  onSelect: (picture: SheetPicture) => void;
+  origins: Record<string, Origin> | null;
+  kindFilter: string | null;
+  themeFilter: string | null;
+}) {
   const axisRef = useRef<HTMLDivElement>(null);
   const flightReady = useRef(false);
   const [band, setBand] = useState(0);
@@ -927,7 +957,11 @@ function TimeExplore({ onSelect, origins }: { onSelect: (picture: SheetPicture) 
   const [settled, setSettled] = useState(false);
   const [motion, setMotion] = useState<{ phase: string; items: FlightItem[]; labels: FlightLabel[] }>({ phase: "from", items: [], labels: [] });
   const zoom = useCanvasZoom({ min: 0.5, max: 4, step: 0.012, buttonFactor: 1.65 });
-  const periodColumns = useMemo(() => (band ? layoutPeriodBands(timePictures, band) : []), [band]);
+  const pictures = useMemo(
+    () => timePictures.filter((picture) => matchesBrowseFilters(picture, themeFilter, kindFilter)),
+    [kindFilter, themeFilter]
+  );
+  const periodColumns = useMemo(() => (band ? layoutPeriodBands(pictures, band) : []), [band, pictures]);
 
   useLayoutEffect(() => {
     const viewport = zoom.viewportRef.current;
@@ -955,7 +989,7 @@ function TimeExplore({ onSelect, origins }: { onSelect: (picture: SheetPicture) 
     const items: FlightItem[] = [];
     axis.querySelectorAll(".time-dot").forEach((node) => {
       if (!(node instanceof HTMLElement)) return;
-      const picture = timePictures.find((item) => item.id === node.dataset.id);
+      const picture = pictures.find((item) => item.id === node.dataset.id);
       const to = node.getBoundingClientRect();
       if (!picture || to.width < 1) return;
       const from = origins[picture.id];
@@ -990,7 +1024,7 @@ function TimeExplore({ onSelect, origins }: { onSelect: (picture: SheetPicture) 
       });
     });
     setMotion({ phase: "from", items, labels });
-  }, [band, origins]);
+  }, [band, origins, pictures]);
 
   useLayoutEffect(() => {
     if (motion.phase !== "from" || motion.items.length === 0) return undefined;
@@ -1245,7 +1279,7 @@ export default function FreeScrolling() {
   const [perspective, setPerspective] = useState<"theme" | "type" | "period">("theme");
   const [periodOrigins, setPeriodOrigins] = useState<Record<string, Origin> | null>(null);
   const [kindFilter, setKindFilter] = useState<string | null>(null);
-  const [legendOpen, setLegendOpen] = useState(true);
+  const [themeFilter, setThemeFilter] = useState<string | null>(null);
   const viewRef = useRef(view);
 
   const paintWorld = () => {
@@ -1397,6 +1431,47 @@ export default function FreeScrolling() {
     return () => window.removeEventListener("keydown", onKey);
   }, [selected]);
 
+  function focusTheme(id: string | null) {
+    const stage = stageRef.current;
+    if (!stage) return;
+    const rect = stage.getBoundingClientRect();
+    if (!id) {
+      moveWorld({
+        x: rect.width / 2 - focus.cx * 0.34,
+        y: rect.height / 2 - focus.cy * 0.34,
+        scale: 0.34,
+      });
+      return;
+    }
+    const members = themeMap.items.filter((item) => item.theme === id);
+    if (!members.length) return;
+    const box = groupBounds(members);
+    const cx = (box.left + box.right) / 2;
+    const cy = (box.top + box.bottom) / 2;
+    const spanW = Math.max(1, box.right - box.left);
+    const spanH = Math.max(1, box.bottom - box.top);
+    const panel = stage.parentElement?.querySelector(".scroll-filters");
+    const panelBottom = panel instanceof HTMLElement ? panel.getBoundingClientRect().bottom - rect.top + 20 : 170;
+    const roomW = Math.max(160, rect.width - 32);
+    const roomH = Math.max(120, rect.height - panelBottom - 16);
+    const fit = Math.min(roomW / (spanW + 48), roomH / (spanH + 48));
+    const scale = clampScale(Math.min(0.95, fit));
+    moveWorld({
+      scale,
+      x: rect.width / 2 - cx * scale,
+      y: panelBottom + (rect.height - panelBottom) / 2 - cy * scale,
+    });
+  }
+
+  function chooseTheme(id: string | null) {
+    const next = id != null && themeFilter === id ? null : id;
+    setThemeFilter(next);
+    if (perspective === "theme") focusTheme(next);
+  }
+
+  const browseItems = perspective === "period" ? timePictures : themeMap.items;
+  const browseCount = browseItems.filter((item) => matchesBrowseFilters(item, themeFilter, kindFilter)).length;
+
   function atPerspective(picture: LibraryPicture): LibraryPicture {
     const found = perspective === "theme" ? (picture.bookImage?.src ? picture.bookImage : bookImageFor(picture.id)) : null;
     const base = found
@@ -1420,6 +1495,8 @@ export default function FreeScrolling() {
         : { ...base };
       if (!next.displayBookImage && next.catalogue && (next.contentType || "book") === "book") next.coverUnavailable = true;
       const kind = next.catalogueUnavailable ? "" : (next.contentType || "book");
+      const themeId = placed?.theme || next.theme || "";
+      if (themeFilter && themeId !== themeFilter) return { ...next, filteredOut: true };
       if (kindFilter && kind !== kindFilter) return { ...next, filteredOut: true };
       return { ...next, filteredOut: false };
     }
@@ -1452,7 +1529,10 @@ export default function FreeScrolling() {
             role="tab"
             aria-selected={perspective === "theme"}
             className={perspective === "theme" ? "is-active" : ""}
-            onClick={() => setPerspective("theme")}
+            onClick={() => {
+              setPerspective("theme");
+              if (themeFilter) focusTheme(themeFilter);
+            }}
           >
             Theme
           </button>
@@ -1501,6 +1581,7 @@ export default function FreeScrolling() {
         <div ref={worldRef} className="scroll-world">
           <div className={`constellation-layer${perspective === "theme" ? " is-on" : ""}`} aria-hidden={perspective !== "theme" || undefined}>
           {themeMap.captions.map((caption) => (
+            themeFilter && caption.id !== themeFilter ? null : (
             <p
               key={caption.id}
               className="collage-caption theme-map-caption"
@@ -1509,8 +1590,10 @@ export default function FreeScrolling() {
               <span>{caption.name}</span>
               {caption.description}
             </p>
+            )
           ))}
           {!kindFilter && themeMap.subcaptions.map((caption) => (
+            themeFilter && subcaptionTheme(caption.id || "") !== themeFilter ? null : (
             <p
               key={caption.id}
               className="language-subtheme"
@@ -1518,6 +1601,7 @@ export default function FreeScrolling() {
             >
               {caption.label}
             </p>
+            )
           ))}
           </div>
           <div className={`constellation-layer${perspective === "type" ? " is-on" : ""}`}>
@@ -1611,52 +1695,66 @@ export default function FreeScrolling() {
         />
       )}
 
-      {perspective === "period" && <TimeExplore onSelect={setSelected} origins={periodOrigins} />}
+      {perspective === "period" && (
+        <TimeExplore onSelect={setSelected} origins={periodOrigins} kindFilter={kindFilter} themeFilter={themeFilter} />
+      )}
 
-      {perspective === "theme" && (
-        <div className={`scroll-ui scroll-legend${legendOpen ? " is-open" : ""}`}>
-          <div className="scroll-legend-panel" inert={!legendOpen}>
-            <div className="scroll-legend-row" role="group" aria-label="Content types">
+      {(perspective === "theme" || perspective === "period") && (
+        <aside className="scroll-ui scroll-filters" aria-label="Filters">
+          <section>
+            <p className="scroll-filters-label">Themes</p>
+            <div className="scroll-filters-group" role="group" aria-label="Themes">
+              <button
+                type="button"
+                aria-pressed={themeFilter == null}
+                className={themeFilter == null ? "is-selected" : ""}
+                onClick={() => chooseTheme(null)}
+              >
+                All
+              </button>
+              {THEME_FILTERS.map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  aria-pressed={themeFilter === item.id}
+                  className={themeFilter === item.id ? "is-selected" : ""}
+                  onClick={() => chooseTheme(item.id)}
+                >
+                  {item.name}
+                </button>
+              ))}
+            </div>
+          </section>
+          <section>
+            <p className="scroll-filters-label">Works</p>
+            <div className="scroll-filters-group scroll-filters-works" role="group" aria-label="Works">
               <button
                 type="button"
                 data-kind="all"
-                title="All"
                 aria-pressed={kindFilter == null}
                 className={kindFilter == null ? "is-selected" : ""}
                 onClick={() => setKindFilter(null)}
               >
                 <FilterMark kind="all" />
-                <span className="scroll-legend-label">All</span>
+                All
               </button>
               {LEGEND_FILTERS.map((item) => (
                 <button
                   key={item.kind}
                   type="button"
                   data-kind={item.kind}
-                  title={item.label}
                   aria-pressed={kindFilter === item.kind}
                   className={kindFilter === item.kind ? "is-selected" : ""}
-                  onClick={() => setKindFilter(item.kind)}
+                  onClick={() => setKindFilter((current) => (current === item.kind ? null : item.kind))}
                 >
                   <FilterMark kind={item.kind} />
-                  <span className="scroll-legend-label">{item.label}</span>
+                  {item.label}
                 </button>
               ))}
             </div>
-          </div>
-          <button
-            type="button"
-            className="scroll-legend-toggle"
-            aria-expanded={legendOpen}
-            aria-label={legendOpen ? "Collapse content filter" : "Expand content filter"}
-            title={legendOpen ? "Collapse content filter" : "Expand content filter"}
-            onClick={() => setLegendOpen((open) => !open)}
-          >
-            <svg viewBox="0 0 16 16" aria-hidden="true">
-              <path d="M4 6.2 8 10.2 12 6.2" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </button>
-        </div>
+          </section>
+          {browseCount === 0 && <p className="scroll-filters-empty">No works match these filters.</p>}
+        </aside>
       )}
 
       {selected && (
