@@ -282,15 +282,18 @@ export function useCanvasZoom({ min = 0.5, max = 4, step = 0.012, buttonFactor =
 
 export function CanvasZoomControls({ onZoomIn, onZoomOut, onReset, atMin, atMax, atOverview }: { onZoomIn: () => void; onZoomOut: () => void; onReset: () => void; atMin: boolean; atMax: boolean; atOverview: boolean }) {
   return (
-    <div className="canvas-zoom" data-zoom-ignore role="group" aria-label="Zoom">
+    <div className="canvas-zoom scroll-ui" data-zoom-ignore role="group" aria-label="Zoom">
       <button type="button" onClick={onZoomIn} disabled={atMax} aria-label="Zoom in">
         +
       </button>
       <button type="button" onClick={onZoomOut} disabled={atMin} aria-label="Zoom out">
         −
       </button>
-      <button type="button" onClick={onReset} disabled={atOverview} aria-label="Reset zoom">
-        Reset
+      <button type="button" onClick={onReset} disabled={atOverview} aria-label="Reset view">
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <path d="M13 8a5 5 0 1 1-1.4-3.4" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+          <path d="M12.8 2.6v3.1H9.7" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
       </button>
     </div>
   );

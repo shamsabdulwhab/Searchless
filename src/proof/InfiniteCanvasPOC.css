@@ -2,6 +2,10 @@
   position: fixed;
   z-index: 1;
   inset: 0;
+}
+
+.infinite-canvas-poc.is-in-library {
+  position: absolute;
   background: #f7f4ee;
   color: #161616;
   font-family: ui-monospace, monospace;

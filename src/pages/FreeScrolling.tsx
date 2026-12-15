@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 import type { BookImage, Bounds, CatalogueRecord, LibraryPicture, Rect } from "../types";
 import { CanvasZoomControls, useCanvasZoom } from "../scrolling/canvasZoom";
 import { community } from "../collection/community";
@@ -823,55 +823,36 @@ function subcaptionTheme(id: string) {
   return split > 0 ? id.slice(0, split) : id;
 }
 
-function matchesBrowseFilters(item: LibraryPicture, themeFilter: string | null, kindFilter: string | null) {
-  if (themeFilter && item.theme !== themeFilter) return false;
+function matchesBrowseFilters(item: LibraryPicture, interests: string[], kindFilter: string | null) {
+  if (interests.length && !interests.includes(item.theme || "")) return false;
   const kind = item.catalogueUnavailable ? "" : (item.contentType || "book");
   if (kindFilter && kind !== kindFilter) return false;
   return true;
 }
 
-function FilterMark({ kind }: { kind: string }) {
-  if (kind === "all") {
+function VizIcon({ name }: { name: "theme" | "gallery" | "period" }) {
+  if (name === "gallery") {
     return (
-      <svg className="scroll-legend-icon" viewBox="0 0 16 16" aria-hidden="true">
-        <rect x="1.6" y="1.6" width="5.4" height="5.4" rx="1.3" fill="#7eb6ea" />
-        <rect x="9" y="1.6" width="5.4" height="5.4" rx="1.3" fill="#d97775" />
-        <rect x="1.6" y="9" width="5.4" height="5.4" rx="1.3" fill="#f28c28" />
-        <rect x="9" y="9" width="5.4" height="5.4" rx="1.3" fill="#6fbfa0" />
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <rect x="4" y="1.8" width="8" height="12.4" rx="1.4" fill="none" stroke="currentColor" strokeWidth="1.3" />
+        <path d="M4 10.2 6.4 7.8l1.7 1.6 1.3-1.1L12 11.2" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinejoin="round" />
       </svg>
     );
   }
-  if (kind === "workshop") {
+  if (name === "period") {
     return (
-      <svg className="scroll-legend-icon" viewBox="0 0 16 16" aria-hidden="true">
-        <circle cx="5.7" cy="4.7" r="1.6" fill="none" stroke="currentColor" strokeWidth="1.3" />
-        <circle cx="10.4" cy="5.2" r="1.25" fill="none" stroke="currentColor" strokeWidth="1.3" />
-        <path d="M2.8 12.4c.45-1.9 1.7-2.8 2.9-2.8s2.45.9 2.9 2.8" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
-        <path d="M8.7 12.4c.3-1.35 1.15-2 2.05-2 1 0 1.8.7 2.15 2" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
-      </svg>
-    );
-  }
-  if (kind === "event") {
-    return (
-      <svg className="scroll-legend-icon" viewBox="0 0 16 16" aria-hidden="true">
-        <rect x="2.4" y="3.4" width="11.2" height="10" rx="1.5" fill="none" stroke="currentColor" strokeWidth="1.3" />
-        <path d="M2.4 6.4h11.2M5.3 2.2v2.3M10.7 2.2v2.3" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
-      </svg>
-    );
-  }
-  if (kind === "exhibition") {
-    return (
-      <svg className="scroll-legend-icon" viewBox="0 0 16 16" aria-hidden="true">
-        <rect x="2.2" y="3" width="11.6" height="10" rx="1.3" fill="none" stroke="currentColor" strokeWidth="1.3" />
-        <circle cx="5.7" cy="6.1" r="0.85" fill="currentColor" />
-        <path d="M3.2 11.3 5.8 8.5l2 1.7 1.6-1.4 3.3 2.8" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" strokeLinecap="round" />
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <path d="M2.2 8h11.6" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
+        <path d="M8 5.2v5.6" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
       </svg>
     );
   }
   return (
-    <svg className="scroll-legend-icon" viewBox="0 0 16 16" aria-hidden="true">
-      <path d="M8 3.1C6.7 2.3 5.2 1.9 3.5 1.9H2.4v9.3h1.5c1.5 0 2.8.4 4.1 1.2 1.3-.8 2.6-1.2 4.1-1.2h1.5V1.9h-1.5C10.8 1.9 9.3 2.3 8 3.1z" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" />
-      <path d="M8 3.1v9.3" fill="none" stroke="currentColor" strokeWidth="1.3" />
+    <svg viewBox="0 0 16 16" aria-hidden="true">
+      <rect x="2" y="2" width="5" height="5" rx="1.2" fill="none" stroke="currentColor" strokeWidth="1.3" />
+      <rect x="9" y="2" width="5" height="5" rx="1.2" fill="none" stroke="currentColor" strokeWidth="1.3" />
+      <rect x="2" y="9" width="5" height="5" rx="1.2" fill="none" stroke="currentColor" strokeWidth="1.3" />
+      <rect x="9" y="9" width="5" height="5" rx="1.2" fill="none" stroke="currentColor" strokeWidth="1.3" />
     </svg>
   );
 }
@@ -943,12 +924,12 @@ function TimeExplore({
   onSelect,
   origins,
   kindFilter,
-  themeFilter,
+  interests,
 }: {
   onSelect: (picture: SheetPicture) => void;
   origins: Record<string, Origin> | null;
   kindFilter: string | null;
-  themeFilter: string | null;
+  interests: string[];
 }) {
   const axisRef = useRef<HTMLDivElement>(null);
   const flightReady = useRef(false);
@@ -958,8 +939,8 @@ function TimeExplore({
   const [motion, setMotion] = useState<{ phase: string; items: FlightItem[]; labels: FlightLabel[] }>({ phase: "from", items: [], labels: [] });
   const zoom = useCanvasZoom({ min: 0.5, max: 4, step: 0.012, buttonFactor: 1.65 });
   const pictures = useMemo(
-    () => timePictures.filter((picture) => matchesBrowseFilters(picture, themeFilter, kindFilter)),
-    [kindFilter, themeFilter]
+    () => timePictures.filter((picture) => matchesBrowseFilters(picture, interests, kindFilter)),
+    [kindFilter, interests]
   );
   const periodColumns = useMemo(() => (band ? layoutPeriodBands(pictures, band) : []), [band, pictures]);
 
@@ -1279,7 +1260,7 @@ export default function FreeScrolling() {
   const [perspective, setPerspective] = useState<"theme" | "type" | "period">("theme");
   const [periodOrigins, setPeriodOrigins] = useState<Record<string, Origin> | null>(null);
   const [kindFilter, setKindFilter] = useState<string | null>(null);
-  const [themeFilter, setThemeFilter] = useState<string | null>(null);
+  const [interests, setInterests] = useState<string[]>([]);
   const viewRef = useRef(view);
 
   const paintWorld = () => {
@@ -1431,11 +1412,11 @@ export default function FreeScrolling() {
     return () => window.removeEventListener("keydown", onKey);
   }, [selected]);
 
-  function focusTheme(id: string | null) {
+  function focusInterests(ids: string[]) {
     const stage = stageRef.current;
     if (!stage) return;
     const rect = stage.getBoundingClientRect();
-    if (!id) {
+    if (!ids.length) {
       moveWorld({
         x: rect.width / 2 - focus.cx * 0.34,
         y: rect.height / 2 - focus.cy * 0.34,
@@ -1443,34 +1424,78 @@ export default function FreeScrolling() {
       });
       return;
     }
-    const members = themeMap.items.filter((item) => item.theme === id);
+    const members = themeMap.items.filter((item) => item.theme && ids.includes(item.theme));
     if (!members.length) return;
     const box = groupBounds(members);
     const cx = (box.left + box.right) / 2;
     const cy = (box.top + box.bottom) / 2;
     const spanW = Math.max(1, box.right - box.left);
     const spanH = Math.max(1, box.bottom - box.top);
-    const panel = stage.parentElement?.querySelector(".scroll-filters");
-    const panelBottom = panel instanceof HTMLElement ? panel.getBoundingClientRect().bottom - rect.top + 20 : 170;
-    const roomW = Math.max(160, rect.width - 32);
-    const roomH = Math.max(120, rect.height - panelBottom - 16);
+    const roomW = Math.max(160, rect.width - 48);
+    const roomH = Math.max(120, rect.height - 48);
     const fit = Math.min(roomW / (spanW + 48), roomH / (spanH + 48));
     const scale = clampScale(Math.min(0.95, fit));
     moveWorld({
       scale,
       x: rect.width / 2 - cx * scale,
-      y: panelBottom + (rect.height - panelBottom) / 2 - cy * scale,
+      y: rect.height / 2 - cy * scale,
     });
   }
 
-  function chooseTheme(id: string | null) {
-    const next = id != null && themeFilter === id ? null : id;
-    setThemeFilter(next);
-    if (perspective === "theme") focusTheme(next);
+  function zoomTheme(factor: number) {
+    const stage = stageRef.current;
+    if (!stage) return;
+    const rect = stage.getBoundingClientRect();
+    const px = rect.width / 2;
+    const py = rect.height / 2;
+    const current = viewRef.current;
+    const scale = clampScale(current.scale * factor);
+    const ratio = current.scale ? scale / current.scale : 1;
+    moveWorld({
+      scale,
+      x: px - (px - current.x) * ratio,
+      y: py - (py - current.y) * ratio,
+    });
+  }
+
+  function openView(next: "theme" | "type" | "period") {
+    if (next === perspective) return;
+    if (next === "period") {
+      const origins: Record<string, Origin> = {};
+      document.querySelectorAll(".scroll-picture").forEach((node) => {
+        if (!(node instanceof HTMLElement)) return;
+        const id = node.dataset.id;
+        if (!id) return;
+        const rect = node.getBoundingClientRect();
+        origins[id] = { x: rect.left, y: rect.top, w: rect.width, h: rect.height, hidden: node.classList.contains("is-filtered-out") };
+      });
+      setPeriodOrigins(origins);
+      setPerspective("period");
+      return;
+    }
+    setPerspective(next);
+    if (next === "theme" && interests.length) focusInterests(interests);
+  }
+
+  function onViewKey(event: ReactKeyboardEvent<HTMLDivElement>) {
+    const order = ["theme", "type", "period"] as const;
+    const index = order.indexOf(perspective);
+    const step = event.key === "ArrowDown" ? 1 : event.key === "ArrowUp" ? -1 : 0;
+    if (!step) return;
+    event.preventDefault();
+    const next = order[(index + step + order.length) % order.length];
+    openView(next);
+    window.requestAnimationFrame(() => document.getElementById(`viz-${next}`)?.focus());
+  }
+
+  function chooseInterest(id: string | null) {
+    const next = id == null ? [] : interests.includes(id) ? interests.filter((item) => item !== id) : [...interests, id];
+    setInterests(next);
+    if (perspective === "theme") focusInterests(next);
   }
 
   const browseItems = perspective === "period" ? timePictures : themeMap.items;
-  const browseCount = browseItems.filter((item) => matchesBrowseFilters(item, themeFilter, kindFilter)).length;
+  const browseCount = browseItems.filter((item) => matchesBrowseFilters(item, interests, kindFilter)).length;
 
   function atPerspective(picture: LibraryPicture): LibraryPicture {
     const found = perspective === "theme" ? (picture.bookImage?.src ? picture.bookImage : bookImageFor(picture.id)) : null;
@@ -1496,7 +1521,7 @@ export default function FreeScrolling() {
       if (!next.displayBookImage && next.catalogue && (next.contentType || "book") === "book") next.coverUnavailable = true;
       const kind = next.catalogueUnavailable ? "" : (next.contentType || "book");
       const themeId = placed?.theme || next.theme || "";
-      if (themeFilter && themeId !== themeFilter) return { ...next, filteredOut: true };
+      if (interests.length && !interests.includes(themeId)) return { ...next, filteredOut: true };
       if (kindFilter && kind !== kindFilter) return { ...next, filteredOut: true };
       return { ...next, filteredOut: false };
     }
@@ -1517,58 +1542,86 @@ export default function FreeScrolling() {
     return spot ? { ...themed, x: spot.x, y: spot.y, filteredOut: false } : { ...themed, filteredOut: false };
   }
 
+  const showFilters = perspective === "theme" || perspective === "period";
+  const views = [
+    { id: "theme" as const, label: "Theme", icon: "theme" as const },
+    { id: "type" as const, label: "Gallery", icon: "gallery" as const },
+    { id: "period" as const, label: "Period", icon: "period" as const },
+  ];
+
   return (
     <div className={`free-scroll${perspective === "period" ? " is-period" : ""}${perspective === "type" ? " is-type" : ""}`}>
-      <header className="scroll-ui scroll-top">
-        <div>
-          <p className="scroll-kicker">Searchless Library</p>
-        </div>
-        <div className="scroll-tabs" role="tablist" aria-label="Grouping">
-          <button
-            type="button"
-            role="tab"
-            aria-selected={perspective === "theme"}
-            className={perspective === "theme" ? "is-active" : ""}
-            onClick={() => {
-              setPerspective("theme");
-              if (themeFilter) focusTheme(themeFilter);
-            }}
-          >
-            Theme
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={perspective === "type"}
-            className={perspective === "type" ? "is-active" : ""}
-            onClick={() => setPerspective("type")}
-          >
-            Gallery
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={perspective === "period"}
-            className={perspective === "period" ? "is-active" : ""}
-            onClick={() => {
-              if (perspective === "period") return;
-              const next: Record<string, Origin> = {};
-              document.querySelectorAll(".scroll-picture").forEach((node) => {
-                if (!(node instanceof HTMLElement)) return;
-                const id = node.dataset.id;
-                if (!id) return;
-                const rect = node.getBoundingClientRect();
-                next[id] = { x: rect.left, y: rect.top, w: rect.width, h: rect.height, hidden: node.classList.contains("is-filtered-out") };
-              });
-              setPeriodOrigins(next);
-              setPerspective("period");
-            }}
-          >
-            Period
-          </button>
-        </div>
-      </header>
-
+      <div className="library-frame">
+        <p className="scroll-kicker">Searchless Library</p>
+        <div className="library-body">
+          <aside className="library-sidebar scroll-ui" aria-label="Library">
+            <section className="library-section">
+              <p className="library-label" id="library-views-label">Visualisation</p>
+              <div className="library-tabs" role="tablist" aria-labelledby="library-views-label" aria-orientation="vertical" onKeyDown={onViewKey}>
+                {views.map((view) => (
+                  <button
+                    key={view.id}
+                    id={`viz-${view.id}`}
+                    type="button"
+                    role="tab"
+                    aria-selected={perspective === view.id}
+                    tabIndex={perspective === view.id ? 0 : -1}
+                    className={perspective === view.id ? "is-active" : ""}
+                    onClick={() => openView(view.id)}
+                  >
+                    <VizIcon name={view.icon} />
+                    {view.label}
+                  </button>
+                ))}
+              </div>
+            </section>
+            {showFilters && (
+              <>
+                <section className="library-section">
+                  <p className="library-label" id="library-interests-label">Interests</p>
+                  <div className="library-interests" role="group" aria-labelledby="library-interests-label">
+                    <button
+                      type="button"
+                      aria-pressed={interests.length === 0}
+                      className={interests.length === 0 ? "is-selected" : ""}
+                      onClick={() => chooseInterest(null)}
+                    >
+                      All interests
+                    </button>
+                    {THEME_FILTERS.map((item) => (
+                      <button
+                        key={item.id}
+                        type="button"
+                        aria-pressed={interests.includes(item.id)}
+                        className={interests.includes(item.id) ? "is-selected" : ""}
+                        onClick={() => chooseInterest(item.id)}
+                      >
+                        {item.name}
+                      </button>
+                    ))}
+                  </div>
+                </section>
+                <section className="library-section">
+                  <p className="library-label" id="library-kinds-label">Content types</p>
+                  <div className="library-kinds" role="group" aria-labelledby="library-kinds-label">
+                    {LEGEND_FILTERS.map((item) => (
+                      <label key={item.kind} className="library-kind" data-kind={item.kind}>
+                        <span className="library-swatch" aria-hidden="true" />
+                        <span>{item.label}</span>
+                        <input
+                          type="checkbox"
+                          checked={kindFilter == null || kindFilter === item.kind}
+                          onChange={() => setKindFilter((current) => (current === item.kind ? null : item.kind))}
+                        />
+                      </label>
+                    ))}
+                  </div>
+                </section>
+                {browseCount === 0 && <p className="library-empty">No works match these filters.</p>}
+              </>
+            )}
+          </aside>
+          <div className="library-canvas">
       <div
         ref={stageRef}
         className={`scroll-stage${dragging ? " is-dragging" : ""}`}
@@ -1581,7 +1634,7 @@ export default function FreeScrolling() {
         <div ref={worldRef} className="scroll-world">
           <div className={`constellation-layer${perspective === "theme" ? " is-on" : ""}`} aria-hidden={perspective !== "theme" || undefined}>
           {themeMap.captions.map((caption) => (
-            themeFilter && caption.id !== themeFilter ? null : (
+            interests.length > 0 && !interests.includes(caption.id || "") ? null : (
             <p
               key={caption.id}
               className="collage-caption theme-map-caption"
@@ -1593,7 +1646,7 @@ export default function FreeScrolling() {
             )
           ))}
           {!kindFilter && themeMap.subcaptions.map((caption) => (
-            themeFilter && subcaptionTheme(caption.id || "") !== themeFilter ? null : (
+            interests.length > 0 && !interests.includes(subcaptionTheme(caption.id || "")) ? null : (
             <p
               key={caption.id}
               className="language-subtheme"
@@ -1696,65 +1749,18 @@ export default function FreeScrolling() {
       )}
 
       {perspective === "period" && (
-        <TimeExplore onSelect={setSelected} origins={periodOrigins} kindFilter={kindFilter} themeFilter={themeFilter} />
+        <TimeExplore onSelect={setSelected} origins={periodOrigins} kindFilter={kindFilter} interests={interests} />
       )}
 
-      {(perspective === "theme" || perspective === "period") && (
-        <aside className="scroll-ui scroll-filters" aria-label="Filters">
-          <section>
-            <p className="scroll-filters-label">Themes</p>
-            <div className="scroll-filters-group" role="group" aria-label="Themes">
-              <button
-                type="button"
-                aria-pressed={themeFilter == null}
-                className={themeFilter == null ? "is-selected" : ""}
-                onClick={() => chooseTheme(null)}
-              >
-                All
-              </button>
-              {THEME_FILTERS.map((item) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  aria-pressed={themeFilter === item.id}
-                  className={themeFilter === item.id ? "is-selected" : ""}
-                  onClick={() => chooseTheme(item.id)}
-                >
-                  {item.name}
-                </button>
-              ))}
-            </div>
-          </section>
-          <section>
-            <p className="scroll-filters-label">Works</p>
-            <div className="scroll-filters-group scroll-filters-works" role="group" aria-label="Works">
-              <button
-                type="button"
-                data-kind="all"
-                aria-pressed={kindFilter == null}
-                className={kindFilter == null ? "is-selected" : ""}
-                onClick={() => setKindFilter(null)}
-              >
-                <FilterMark kind="all" />
-                All
-              </button>
-              {LEGEND_FILTERS.map((item) => (
-                <button
-                  key={item.kind}
-                  type="button"
-                  data-kind={item.kind}
-                  aria-pressed={kindFilter === item.kind}
-                  className={kindFilter === item.kind ? "is-selected" : ""}
-                  onClick={() => setKindFilter((current) => (current === item.kind ? null : item.kind))}
-                >
-                  <FilterMark kind={item.kind} />
-                  {item.label}
-                </button>
-              ))}
-            </div>
-          </section>
-          {browseCount === 0 && <p className="scroll-filters-empty">No works match these filters.</p>}
-        </aside>
+      {perspective === "theme" && (
+        <CanvasZoomControls
+          onZoomIn={() => zoomTheme(1.28)}
+          onZoomOut={() => zoomTheme(1 / 1.28)}
+          onReset={() => focusInterests(interests)}
+          atMin={view.scale <= MIN_SCALE + 0.001}
+          atMax={view.scale >= MAX_SCALE - 0.001}
+          atOverview={interests.length === 0 && view.scale > 0.32 && view.scale < 0.36}
+        />
       )}
 
       {selected && (
@@ -1787,6 +1793,9 @@ export default function FreeScrolling() {
           </div>
         </div>
       )}
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
